@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --magenta: #D6246E; --berry: #8A1446; --pink: #FF5C93; --peach: #FFB59A; --blush: #FFD9E4;
+    --gold: #E8B661; --gold-2: #F7D58C; --ink: #2E0F1E; --cream: #FFF4F1;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; height: 1350px; overflow: hidden; font-family: Inter, sans-serif; color: var(--ink); position: relative;
+    background:
+      radial-gradient(520px 520px at 92% 18%, rgba(255,92,147,.55), transparent 70%),
+      radial-gradient(620px 520px at 8% 92%, rgba(255,181,154,.75), transparent 70%),
+      radial-gradient(500px 420px at 55% 55%, rgba(255,217,228,.9), transparent 70%),
+      linear-gradient(160deg, #FFE9EF 0%, #FFF4F1 45%, #FFE3D6 100%); }
+
+  /* blobs decorativos */
+  .blob { position: absolute; border-radius: 50%; filter: blur(2px); }
+  .b1 { width: 260px; height: 260px; right: -70px; top: -60px; background: linear-gradient(135deg, var(--pink), var(--magenta)); opacity: .9; }
+  .b2 { width: 160px; height: 160px; left: -70px; top: 780px; background: linear-gradient(135deg, var(--peach), #FF8A80); opacity: .7; }
+  .ring { position: absolute; border-radius: 50%; border: 3px dashed rgba(214,36,110,.35); }
+
+  .brand { position: absolute; top: 64px; left: 80px; display: flex; align-items: center; gap: 16px; }
+  .mono { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--magenta), var(--berry));
+    display: grid; place-items: center; color: #fff; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 30px;
+    box-shadow: 0 8px 20px rgba(138,20,70,.35); border: 3px solid var(--gold-2); }
+  .brand b { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 48px; color: var(--berry); letter-spacing: .3px; line-height: 1; }
+  .brand small { display: block; font-size: 15px; letter-spacing: 7px; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-top: 4px; }
+
+  .tag { position: absolute; top: 168px; left: 80px; background: linear-gradient(90deg, var(--magenta), var(--pink)); color: #fff;
+    font-weight: 800; font-size: 22px; letter-spacing: 3px; text-transform: uppercase; padding: 12px 24px; border-radius: 40px;
+    box-shadow: 0 8px 18px rgba(214,36,110,.35); }
+  h1 { position: absolute; top: 236px; left: 80px; width: 580px; font-family: 'Playfair Display', serif; font-weight: 800;
+    font-size: 96px; line-height: 1; color: var(--ink); }
+  h1 em { font-style: italic; font-weight: 700; background: linear-gradient(90deg, var(--magenta), var(--pink) 60%, #FF8A5C);
+    -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .swoosh { position: absolute; top: 528px; left: 84px; width: 380px; }
+  .sub { position: absolute; top: 590px; left: 80px; width: 520px; font-size: 30px; line-height: 1.4; color: #5E2A3F; }
+  .sub b { color: var(--magenta); }
+
+  /* selo */
+  .seal { position: absolute; top: 96px; right: 430px; width: 150px; height: 150px; z-index: 5; transform: rotate(-12deg); }
+  .seal .burst { position: absolute; inset: 0; }
+  .seal .txt { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: var(--ink);
+    font-weight: 800; font-size: 16px; line-height: 1.1; text-transform: uppercase; }
+  .seal .txt span { display: block; font-family: 'Playfair Display', serif; font-size: 28px; line-height: 1; margin: 3px 0 1px; text-transform: none; color: var(--berry); }
+
+  /* celular */
+  .phone { position: absolute; top: 175px; right: 64px; width: 360px; height: 720px; border-radius: 56px;
+    background: linear-gradient(145deg, #3A1A28, #170A10); padding: 14px; z-index: 3;
+    box-shadow: 0 50px 90px rgba(138,20,70,.40), 0 12px 24px rgba(0,0,0,.18); transform: rotate(7deg); }
+  .screen { width: 100%; height: 100%; border-radius: 44px; overflow: hidden; background: var(--cream); position: relative; }
+  .notch { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 110px; height: 28px; background: #170A10; border-radius: 20px; z-index: 2; }
+  .app-top { background: linear-gradient(155deg, var(--pink) 0%, var(--magenta) 45%, var(--berry) 100%); color: #fff; padding: 62px 24px 28px; position: relative; overflow: hidden; }
+  .app-top::after { content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%; right: -80px; top: -60px; background: rgba(255,255,255,.14); }
+  .app-top small { font-size: 15px; opacity: .9; font-weight: 600; letter-spacing: 1px; }
+  .app-top .hello { font-family: 'Playfair Display', serif; font-size: 27px; font-weight: 700; margin-top: 2px; }
+  .saldo { margin-top: 18px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.3); border-radius: 22px; padding: 16px 18px; position: relative; z-index: 1; }
+  .saldo small { font-size: 13px; text-transform: uppercase; letter-spacing: 2px; }
+  .saldo b { display: block; font-size: 46px; font-weight: 800; margin-top: 2px; }
+  .saldo i { font-style: normal; font-size: 13.5px; opacity: .95; }
+  .app-body { padding: 18px 18px; display: grid; gap: 12px; }
+  .item { display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 18px; padding: 12px 14px; box-shadow: 0 4px 12px rgba(138,20,70,.08); }
+  .ico { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; flex: none; }
+  .ico svg { width: 24px; height: 24px; stroke: #fff; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+  .c1 { background: linear-gradient(135deg, var(--gold-2), var(--gold)); }
+  .c2 { background: linear-gradient(135deg, var(--pink), var(--magenta)); }
+  .c3 { background: linear-gradient(135deg, var(--peach), #FF7A6B); }
+  .item b { display: block; font-size: 16.5px; }
+  .item span { font-size: 13.5px; color: #8A5B6C; }
+  .progress { margin: 4px 4px 0; }
+  .progress small { font-size: 13px; color: #8A5B6C; font-weight: 600; }
+  .bar { height: 12px; border-radius: 8px; background: var(--blush); margin-top: 6px; overflow: hidden; }
+  .bar i { display: block; width: 72%; height: 100%; border-radius: 8px; background: linear-gradient(90deg, var(--pink), var(--magenta)); }
+
+  /* maquiagem decorativa */
+  .deco { position: absolute; z-index: 4; filter: drop-shadow(0 14px 18px rgba(138,20,70,.28)); }
+
+  /* benefícios */
+  .perks { position: absolute; left: 80px; right: 80px; top: 952px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; z-index: 2; }
+  .perk { background: rgba(255,255,255,.88); border-radius: 28px; padding: 24px 22px; box-shadow: 0 10px 26px rgba(138,20,70,.12); border-top: 5px solid transparent; }
+  .perk:nth-child(1) { border-top-color: var(--gold); }
+  .perk:nth-child(2) { border-top-color: var(--magenta); }
+  .perk:nth-child(3) { border-top-color: #FF7A6B; }
+  .perk .ico { width: 58px; height: 58px; border-radius: 18px; margin-bottom: 12px; }
+  .perk .ico svg { width: 30px; height: 30px; }
+  .perk b { display: block; font-size: 28px; line-height: 1.1; }
+  .perk span { display: block; font-size: 20px; color: #7A4A5C; margin-top: 6px; line-height: 1.3; }
+
+  .cta { position: absolute; left: 80px; right: 80px; bottom: 64px; height: 96px; border-radius: 50px; z-index: 2;
+    background: linear-gradient(90deg, var(--berry), var(--magenta)); color: #fff; display: flex; align-items: center;
+    justify-content: space-between; padding: 0 14px 0 44px; box-shadow: 0 14px 30px rgba(138,20,70,.35); }
+  .cta b { font-size: 33px; font-weight: 800; }
+  .cta span { background: #fff; color: var(--berry); border-radius: 40px; padding: 18px 30px; font-size: 25px; font-weight: 800; }
+
+  .spark { position: absolute; z-index: 4; }
+  .spark svg { width: 100%; height: 100%; }
+  .dot { position: absolute; border-radius: 50%; z-index: 1; }
+</style>
+</head>
+<body>
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="ring" style="width:520px;height:520px;right:-40px;top:150px"></div>
+
+  <!-- confete -->
+  <div class="dot" style="width:14px;height:14px;background:#E8B661;top:120px;left:560px"></div>
+  <div class="dot" style="width:10px;height:10px;background:#FF5C93;top:470px;left:620px"></div>
+  <div class="dot" style="width:16px;height:16px;background:#FFB59A;top:900px;left:120px"></div>
+  <div class="dot" style="width:12px;height:12px;background:#D6246E;top:905px;left:520px"></div>
+  <div class="dot" style="width:9px;height:9px;background:#E8B661;top:60px;left:900px"></div>
+
+  <!-- brilhos -->
+  <div class="spark" style="top:228px;left:628px;width:40px;height:40px"><svg viewBox="0 0 24 24"><path fill="#E8B661" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
+  <div class="spark" style="top:540px;left:560px;width:24px;height:24px"><svg viewBox="0 0 24 24"><path fill="#FF5C93" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
+  <div class="spark" style="top:860px;left:990px;width:30px;height:30px"><svg viewBox="0 0 24 24"><path fill="#E8B661" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
+  <div class="spark" style="top:40px;left:720px;width:22px;height:22px"><svg viewBox="0 0 24 24"><path fill="#D6246E" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
+
+  <div class="brand"><div class="mono">L</div><div><b>Lachic Make</b><small>beauty store</small></div></div>
+  <div class="tag">Novidade no app</div>
+  <h1>Sua beleza agora dá <em>cashback</em></h1>
+  <svg class="swoosh" viewBox="0 0 380 30"><path d="M4 22 C 90 4, 220 2, 376 14" stroke="#FF5C93" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
+  <p class="sub">Baixe o app da <b>Lachic Make</b> e ganhe <b>dinheiro de volta</b> em todas as suas compras.</p>
+
+  <!-- selo -->
+  <div class="seal">
+    <svg class="burst" viewBox="0 0 100 100"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7D58C"/><stop offset="1" stop-color="#E8B661"/></linearGradient></defs>
+      <path fill="url(#g)" d="M50 0l7.6 11.2 13-4.1 1.7 13.5 13.4 2.4-4.6 12.8L92 44l-9.1 10 6.1 12.2-13.1 3.6-.6 13.6-13.4-2.2L57 93.9 50 82.3 43 93.9l-4.9-12.7-13.4 2.2-.6-13.6-13.1-3.6L17.1 54 8 44l11.1-8.2-4.6-12.8 13.4-2.4L28.6 7l13 4.1z"/></svg>
+    <div class="txt"><div>Ganhe<span>R$</span>de volta</div></div>
+  </div>
+
+  <!-- batom -->
+  <svg class="deco" style="top:700px;left:470px;width:100px;height:220px;transform:rotate(-58deg)" viewBox="0 0 60 130">
+    <defs><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#C9923F"/><stop offset=".45" stop-color="#F7D58C"/><stop offset="1" stop-color="#B87F30"/></linearGradient>
+      <linearGradient id="lip" x1="0" x2="1"><stop offset="0" stop-color="#B0123F"/><stop offset=".5" stop-color="#FF3D7F"/><stop offset="1" stop-color="#A30F3A"/></linearGradient></defs>
+    <path d="M17 10 L43 2 L43 40 L17 40 Z" fill="url(#lip)"/>
+    <rect x="13" y="38" width="34" height="26" rx="3" fill="url(#gold)"/>
+    <rect x="9" y="62" width="42" height="64" rx="6" fill="#2E0F1E"/>
+    <rect x="9" y="62" width="42" height="7" fill="url(#gold)"/>
+  </svg>
+
+  <!-- pincel -->
+  <svg class="deco" style="top:20px;left:820px;width:90px;height:250px;transform:rotate(38deg);z-index:2" viewBox="0 0 40 150">
+    <defs><linearGradient id="bristle" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB59A"/><stop offset=".6" stop-color="#F5E1D6"/><stop offset="1" stop-color="#3A1A28"/></linearGradient></defs>
+    <path d="M20 0 C 38 10, 38 38, 30 50 L10 50 C 2 38, 2 10, 20 0Z" fill="url(#bristle)"/>
+    <rect x="9" y="48" width="22" height="22" rx="2" fill="url(#gold)"/>
+    <path d="M10 70 L30 70 L24 148 L16 148 Z" fill="#D6246E"/>
+  </svg>
+
+  <!-- gloss / esmalte -->
+  <svg class="deco" style="top:770px;left:955px;width:90px;height:124px;transform:rotate(16deg)" viewBox="0 0 60 82">
+    <defs><linearGradient id="nail" x1="0" x2="1"><stop offset="0" stop-color="#FF5C93"/><stop offset="1" stop-color="#C21857"/></linearGradient></defs>
+    <rect x="20" y="0" width="20" height="30" rx="4" fill="#2E0F1E"/>
+    <rect x="17" y="26" width="26" height="8" rx="2" fill="url(#gold)"/>
+    <path d="M8 40 Q8 32 16 32 L44 32 Q52 32 52 40 L52 72 Q52 82 42 82 L18 82 Q8 82 8 72Z" fill="url(#nail)"/>
+    <path d="M14 42 Q14 38 18 38 L20 38 L20 70 L18 70 Q14 70 14 66Z" fill="#fff" opacity=".35"/>
+  </svg>
+
+  <div class="phone"><div class="screen">
+    <div class="notch"></div>
+    <div class="app-top">
+      <small>LACHIC MAKE</small>
+      <div class="hello">Olá, linda! ✨</div>
+      <div class="saldo"><small>Seu cashback</small><b>R$ 25,90</b><i>disponível para a próxima compra</i></div>
+    </div>
+    <div class="app-body">
+      <div class="item"><div class="ico c1"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></div>
+        <div><b>Pontos e prêmios</b><span>Troque por mimos</span></div></div>
+      <div class="item"><div class="ico c2"><svg viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01"/></svg></div>
+        <div><b>Cupons exclusivos</b><span>Só para quem tem o app</span></div></div>
+      <div class="item"><div class="ico c3"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 4.8 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.5l7-1z"/></svg></div>
+        <div><b>Sorteios</b><span>Concorra a kits de beleza</span></div></div>
+      <div class="progress"><small>Faltam 120 pontos para seu próximo mimo 💝</small><div class="bar"><i></i></div></div>
+    </div>
+  </div></div>
+
+  <div class="perks">
+    <div class="perk"><div class="ico c1"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg></div>
+      <b>Cashback</b><span>Dinheiro de volta em toda compra</span></div>
+    <div class="perk"><div class="ico c2"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></div>
+      <b>Pontos</b><span>Troque por prêmios e mimos</span></div>
+    <div class="perk"><div class="ico c3"><svg viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01"/></svg></div>
+      <b>Cupons</b><span>Ofertas exclusivas no app</span></div>
+  </div>
+
+  <div class="cta"><b>Baixe grátis e comece a ganhar</b><span>Link na bio</span></div>
+</body>
+</html>
