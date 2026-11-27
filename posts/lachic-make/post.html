@@ -5,43 +5,41 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;1,600;1,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --magenta: #D6246E; --berry: #8A1446; --pink: #FF5C93; --peach: #FFB59A; --blush: #FFD9E4;
-    --gold: #E8B661; --gold-2: #F7D58C; --ink: #2E0F1E; --cream: #FFF4F1;
+    --magenta: #E4318F; --berry: #7A2A84; --pink: #F462AE; --peach: #D7A6F0; --blush: #FBDDEE;
+    --gold: #E8B661; --gold-2: #F7D58C; --ink: #2A0F2E; --cream: #FFF6FA;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { width: 1080px; height: 1350px; overflow: hidden; font-family: Inter, sans-serif; color: var(--ink); position: relative;
     background:
-      radial-gradient(520px 520px at 92% 18%, rgba(255,92,147,.55), transparent 70%),
-      radial-gradient(620px 520px at 8% 92%, rgba(255,181,154,.75), transparent 70%),
-      radial-gradient(500px 420px at 55% 55%, rgba(255,217,228,.9), transparent 70%),
-      linear-gradient(160deg, #FFE9EF 0%, #FFF4F1 45%, #FFE3D6 100%); }
+      radial-gradient(520px 520px at 92% 18%, rgba(244,98,174,.55), transparent 70%),
+      radial-gradient(620px 520px at 8% 92%, rgba(215,166,240,.75), transparent 70%),
+      radial-gradient(500px 420px at 55% 55%, rgba(251,221,238,.9), transparent 70%),
+      linear-gradient(160deg, #FFE8F3 0%, #FFF6FA 45%, #F1E2FA 100%); }
 
   /* blobs decorativos */
   .blob { position: absolute; border-radius: 50%; filter: blur(2px); }
-  .b1 { width: 260px; height: 260px; right: -70px; top: -60px; background: linear-gradient(135deg, var(--pink), var(--magenta)); opacity: .9; }
-  .b2 { width: 160px; height: 160px; left: -70px; top: 780px; background: linear-gradient(135deg, var(--peach), #FF8A80); opacity: .7; }
-  .ring { position: absolute; border-radius: 50%; border: 3px dashed rgba(214,36,110,.35); }
+  .b1 { width: 260px; height: 260px; right: -70px; top: -60px; background: linear-gradient(135deg, #FBD3EA, #E9C2F6); opacity: .95; }
+  .b2 { width: 160px; height: 160px; left: -70px; top: 780px; background: linear-gradient(135deg, var(--peach), #B455C9); opacity: .7; }
+  .ring { position: absolute; border-radius: 50%; border: 3px dashed rgba(228,49,143,.35); }
 
-  .brand { position: absolute; top: 64px; left: 80px; display: flex; align-items: center; gap: 16px; }
-  .mono { width: 64px; height: 64px; border-radius: 50%; background: linear-gradient(135deg, var(--magenta), var(--berry));
-    display: grid; place-items: center; color: #fff; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 30px;
-    box-shadow: 0 8px 20px rgba(138,20,70,.35); border: 3px solid var(--gold-2); }
-  .brand b { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 48px; color: var(--berry); letter-spacing: .3px; line-height: 1; }
-  .brand small { display: block; font-size: 15px; letter-spacing: 7px; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-top: 4px; }
-
-  .tag { position: absolute; top: 168px; left: 80px; background: linear-gradient(90deg, var(--magenta), var(--pink)); color: #fff;
+  .brand { position: absolute; top: 44px; left: 80px; width: 176px; height: 176px; border-radius: 40px;
+    background: radial-gradient(120% 120% at 20% 0%, #9D3A9A 0%, #5B1D63 55%, #2A0F2E 100%);
+    display: grid; place-items: center; box-shadow: 0 16px 34px rgba(122,42,132,.40); border: 3px solid rgba(247,213,140,.9); }
+  .brand img { width: 150px; height: 150px; object-fit: contain; }
+  .butterfly { position: absolute; z-index: 4; filter: drop-shadow(0 10px 14px rgba(122,42,132,.30)); }
+  .tag { position: absolute; top: 112px; left: 284px; background: linear-gradient(90deg, var(--magenta), var(--pink)); color: #fff;
     font-weight: 800; font-size: 22px; letter-spacing: 3px; text-transform: uppercase; padding: 12px 24px; border-radius: 40px;
-    box-shadow: 0 8px 18px rgba(214,36,110,.35); }
+    box-shadow: 0 8px 18px rgba(228,49,143,.35); }
   h1 { position: absolute; top: 236px; left: 80px; width: 580px; font-family: 'Playfair Display', serif; font-weight: 800;
     font-size: 96px; line-height: 1; color: var(--ink); }
-  h1 em { font-style: italic; font-weight: 700; background: linear-gradient(90deg, var(--magenta), var(--pink) 60%, #FF8A5C);
+  h1 em { font-style: italic; font-weight: 700; background: linear-gradient(90deg, var(--magenta), var(--pink) 60%, #B455C9);
     -webkit-background-clip: text; background-clip: text; color: transparent; }
   .swoosh { position: absolute; top: 528px; left: 84px; width: 380px; }
-  .sub { position: absolute; top: 590px; left: 80px; width: 520px; font-size: 30px; line-height: 1.4; color: #5E2A3F; }
+  .sub { position: absolute; top: 590px; left: 80px; width: 520px; font-size: 30px; line-height: 1.4; color: #5A2A5E; }
   .sub b { color: var(--magenta); }
 
   /* selo */
-  .seal { position: absolute; top: 96px; right: 430px; width: 150px; height: 150px; z-index: 5; transform: rotate(-12deg); }
+  .seal { position: absolute; top: 352px; left: 486px; width: 150px; height: 150px; z-index: 5; transform: rotate(-12deg); }
   .seal .burst { position: absolute; inset: 0; }
   .seal .txt { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; color: var(--ink);
     font-weight: 800; font-size: 16px; line-height: 1.1; text-transform: uppercase; }
@@ -50,11 +48,12 @@
   /* celular */
   .phone { position: absolute; top: 175px; right: 64px; width: 360px; height: 720px; border-radius: 56px;
     background: linear-gradient(145deg, #3A1A28, #170A10); padding: 14px; z-index: 3;
-    box-shadow: 0 50px 90px rgba(138,20,70,.40), 0 12px 24px rgba(0,0,0,.18); transform: rotate(7deg); }
+    box-shadow: 0 50px 90px rgba(122,42,132,.40), 0 12px 24px rgba(0,0,0,.18); transform: rotate(7deg); }
   .screen { width: 100%; height: 100%; border-radius: 44px; overflow: hidden; background: var(--cream); position: relative; }
   .notch { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 110px; height: 28px; background: #170A10; border-radius: 20px; z-index: 2; }
   .app-top { background: linear-gradient(155deg, var(--pink) 0%, var(--magenta) 45%, var(--berry) 100%); color: #fff; padding: 62px 24px 28px; position: relative; overflow: hidden; }
   .app-top::after { content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%; right: -80px; top: -60px; background: rgba(255,255,255,.14); }
+  .app-top img { position: absolute; right: 22px; top: 58px; width: 54px; z-index: 1; filter: brightness(0) invert(1); opacity: .9; }
   .app-top small { font-size: 15px; opacity: .9; font-weight: 600; letter-spacing: 1px; }
   .app-top .hello { font-family: 'Playfair Display', serif; font-size: 27px; font-weight: 700; margin-top: 2px; }
   .saldo { margin-top: 18px; background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.3); border-radius: 22px; padding: 16px 18px; position: relative; z-index: 1; }
@@ -62,36 +61,36 @@
   .saldo b { display: block; font-size: 46px; font-weight: 800; margin-top: 2px; }
   .saldo i { font-style: normal; font-size: 13.5px; opacity: .95; }
   .app-body { padding: 18px 18px; display: grid; gap: 12px; }
-  .item { display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 18px; padding: 12px 14px; box-shadow: 0 4px 12px rgba(138,20,70,.08); }
+  .item { display: flex; align-items: center; gap: 12px; background: #fff; border-radius: 18px; padding: 12px 14px; box-shadow: 0 4px 12px rgba(122,42,132,.08); }
   .ico { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; flex: none; }
   .ico svg { width: 24px; height: 24px; stroke: #fff; fill: none; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
   .c1 { background: linear-gradient(135deg, var(--gold-2), var(--gold)); }
   .c2 { background: linear-gradient(135deg, var(--pink), var(--magenta)); }
-  .c3 { background: linear-gradient(135deg, var(--peach), #FF7A6B); }
+  .c3 { background: linear-gradient(135deg, var(--peach), #A64FC4); }
   .item b { display: block; font-size: 16.5px; }
-  .item span { font-size: 13.5px; color: #8A5B6C; }
+  .item span { font-size: 13.5px; color: #86607F; }
   .progress { margin: 4px 4px 0; }
-  .progress small { font-size: 13px; color: #8A5B6C; font-weight: 600; }
+  .progress small { font-size: 13px; color: #86607F; font-weight: 600; }
   .bar { height: 12px; border-radius: 8px; background: var(--blush); margin-top: 6px; overflow: hidden; }
   .bar i { display: block; width: 72%; height: 100%; border-radius: 8px; background: linear-gradient(90deg, var(--pink), var(--magenta)); }
 
   /* maquiagem decorativa */
-  .deco { position: absolute; z-index: 4; filter: drop-shadow(0 14px 18px rgba(138,20,70,.28)); }
+  .deco { position: absolute; z-index: 4; filter: drop-shadow(0 14px 18px rgba(122,42,132,.28)); }
 
   /* benefícios */
   .perks { position: absolute; left: 80px; right: 80px; top: 952px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; z-index: 2; }
-  .perk { background: rgba(255,255,255,.88); border-radius: 28px; padding: 24px 22px; box-shadow: 0 10px 26px rgba(138,20,70,.12); border-top: 5px solid transparent; }
+  .perk { background: rgba(255,255,255,.88); border-radius: 28px; padding: 24px 22px; box-shadow: 0 10px 26px rgba(122,42,132,.12); border-top: 5px solid transparent; }
   .perk:nth-child(1) { border-top-color: var(--gold); }
   .perk:nth-child(2) { border-top-color: var(--magenta); }
-  .perk:nth-child(3) { border-top-color: #FF7A6B; }
+  .perk:nth-child(3) { border-top-color: #A64FC4; }
   .perk .ico { width: 58px; height: 58px; border-radius: 18px; margin-bottom: 12px; }
   .perk .ico svg { width: 30px; height: 30px; }
   .perk b { display: block; font-size: 28px; line-height: 1.1; }
-  .perk span { display: block; font-size: 20px; color: #7A4A5C; margin-top: 6px; line-height: 1.3; }
+  .perk span { display: block; font-size: 20px; color: #76507A; margin-top: 6px; line-height: 1.3; }
 
   .cta { position: absolute; left: 80px; right: 80px; bottom: 64px; height: 96px; border-radius: 50px; z-index: 2;
     background: linear-gradient(90deg, var(--berry), var(--magenta)); color: #fff; display: flex; align-items: center;
-    justify-content: space-between; padding: 0 14px 0 44px; box-shadow: 0 14px 30px rgba(138,20,70,.35); }
+    justify-content: space-between; padding: 0 14px 0 44px; box-shadow: 0 14px 30px rgba(122,42,132,.35); }
   .cta b { font-size: 33px; font-weight: 800; }
   .cta span { background: #fff; color: var(--berry); border-radius: 40px; padding: 18px 30px; font-size: 25px; font-weight: 800; }
 
@@ -106,7 +105,7 @@
   <div class="ring" style="width:520px;height:520px;right:-40px;top:150px"></div>
 
   <!-- confete -->
-  <div class="dot" style="width:14px;height:14px;background:#E8B661;top:120px;left:560px"></div>
+  <div class="dot" style="width:14px;height:14px;background:#E8B661;top:205px;left:610px"></div>
   <div class="dot" style="width:10px;height:10px;background:#FF5C93;top:470px;left:620px"></div>
   <div class="dot" style="width:16px;height:16px;background:#FFB59A;top:900px;left:120px"></div>
   <div class="dot" style="width:12px;height:12px;background:#D6246E;top:905px;left:520px"></div>
@@ -118,7 +117,7 @@
   <div class="spark" style="top:860px;left:990px;width:30px;height:30px"><svg viewBox="0 0 24 24"><path fill="#E8B661" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
   <div class="spark" style="top:40px;left:720px;width:22px;height:22px"><svg viewBox="0 0 24 24"><path fill="#D6246E" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
 
-  <div class="brand"><div class="mono">L</div><div><b>Lachic Make</b><small>beauty store</small></div></div>
+  <div class="brand"><img src="logo-lachic.png" alt="Lachic Make e Acessórios"></div>
   <div class="tag">Novidade no app</div>
   <h1>Sua beleza agora dá <em>cashback</em></h1>
   <svg class="swoosh" viewBox="0 0 380 30"><path d="M4 22 C 90 4, 220 2, 376 14" stroke="#FF5C93" stroke-width="7" fill="none" stroke-linecap="round"/></svg>
@@ -137,22 +136,19 @@
       <linearGradient id="lip" x1="0" x2="1"><stop offset="0" stop-color="#B0123F"/><stop offset=".5" stop-color="#FF3D7F"/><stop offset="1" stop-color="#A30F3A"/></linearGradient></defs>
     <path d="M17 10 L43 2 L43 40 L17 40 Z" fill="url(#lip)"/>
     <rect x="13" y="38" width="34" height="26" rx="3" fill="url(#gold)"/>
-    <rect x="9" y="62" width="42" height="64" rx="6" fill="#2E0F1E"/>
+    <rect x="9" y="62" width="42" height="64" rx="6" fill="#2A0F2E"/>
     <rect x="9" y="62" width="42" height="7" fill="url(#gold)"/>
   </svg>
 
-  <!-- pincel -->
-  <svg class="deco" style="top:20px;left:820px;width:90px;height:250px;transform:rotate(38deg);z-index:2" viewBox="0 0 40 150">
-    <defs><linearGradient id="bristle" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB59A"/><stop offset=".6" stop-color="#F5E1D6"/><stop offset="1" stop-color="#3A1A28"/></linearGradient></defs>
-    <path d="M20 0 C 38 10, 38 38, 30 50 L10 50 C 2 38, 2 10, 20 0Z" fill="url(#bristle)"/>
-    <rect x="9" y="48" width="22" height="22" rx="2" fill="url(#gold)"/>
-    <path d="M10 70 L30 70 L24 148 L16 148 Z" fill="#D6246E"/>
-  </svg>
+  <!-- borboletas da marca -->
+  <img class="butterfly" src="borboleta.png" style="top:24px;left:880px;width:150px;transform:rotate(14deg)">
+  <img class="butterfly" src="borboleta.png" style="top:500px;left:560px;width:70px;transform:rotate(-18deg);opacity:.9">
+  <img class="butterfly" src="borboleta.png" style="top:890px;left:40px;width:64px;transform:rotate(-10deg);opacity:.85">
 
   <!-- gloss / esmalte -->
   <svg class="deco" style="top:770px;left:955px;width:90px;height:124px;transform:rotate(16deg)" viewBox="0 0 60 82">
     <defs><linearGradient id="nail" x1="0" x2="1"><stop offset="0" stop-color="#FF5C93"/><stop offset="1" stop-color="#C21857"/></linearGradient></defs>
-    <rect x="20" y="0" width="20" height="30" rx="4" fill="#2E0F1E"/>
+    <rect x="20" y="0" width="20" height="30" rx="4" fill="#2A0F2E"/>
     <rect x="17" y="26" width="26" height="8" rx="2" fill="url(#gold)"/>
     <path d="M8 40 Q8 32 16 32 L44 32 Q52 32 52 40 L52 72 Q52 82 42 82 L18 82 Q8 82 8 72Z" fill="url(#nail)"/>
     <path d="M14 42 Q14 38 18 38 L20 38 L20 70 L18 70 Q14 70 14 66Z" fill="#fff" opacity=".35"/>
@@ -161,7 +157,7 @@
   <div class="phone"><div class="screen">
     <div class="notch"></div>
     <div class="app-top">
-      <small>LACHIC MAKE</small>
+      <img src="borboleta.png" alt=""><small>LACHIC MAKE</small>
       <div class="hello">Olá, linda! ✨</div>
       <div class="saldo"><small>Seu cashback</small><b>R$ 25,90</b><i>disponível para a próxima compra</i></div>
     </div>
