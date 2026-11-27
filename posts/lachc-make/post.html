@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rose: #C9566E; --rose-dark: #8E2F47; --blush: #F6DCDF; --nude: #FBEFEA; --gold: #C8A36A; --ink: #3A1D26;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1080px; height: 1350px; overflow: hidden; font-family: Inter, sans-serif; color: var(--ink);
+    background: radial-gradient(900px 700px at 85% 10%, #F3C9D0 0%, transparent 60%),
+                radial-gradient(800px 600px at 0% 100%, #F7E1D5 0%, transparent 60%), var(--nude); position: relative; }
+  .brand { position: absolute; top: 70px; left: 80px; display: flex; align-items: baseline; gap: 14px; }
+  .brand b { font-family: 'Playfair Display', serif; font-size: 46px; letter-spacing: .5px; color: var(--rose-dark); }
+  .brand span { font-size: 18px; letter-spacing: 6px; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+  .tag { position: absolute; top: 160px; left: 80px; background: var(--rose); color: #fff; font-weight: 700; font-size: 22px;
+    letter-spacing: 3px; text-transform: uppercase; padding: 12px 22px; border-radius: 40px; }
+  h1 { position: absolute; top: 240px; left: 80px; width: 560px; font-family: 'Playfair Display', serif; font-weight: 700;
+    font-size: 92px; line-height: 1.02; color: var(--ink); }
+  h1 em { font-style: italic; font-weight: 500; color: var(--rose); }
+  .sub { position: absolute; top: 575px; left: 80px; width: 520px; font-size: 30px; line-height: 1.4; color: #6B4450; }
+
+  /* celular */
+  .phone { position: absolute; top: 170px; right: 70px; width: 360px; height: 720px; border-radius: 56px; background: #1E1216;
+    padding: 14px; box-shadow: 0 40px 80px rgba(142,47,71,.30), 0 10px 20px rgba(0,0,0,.12); transform: rotate(6deg); }
+  .screen { width: 100%; height: 100%; border-radius: 44px; overflow: hidden; background: #fff; position: relative; }
+  .notch { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); width: 110px; height: 28px; background: #1E1216; border-radius: 20px; z-index: 2; }
+  .app-top { background: linear-gradient(160deg, var(--rose) 0%, var(--rose-dark) 100%); color: #fff; padding: 64px 26px 30px; }
+  .app-top small { font-size: 15px; opacity: .85; }
+  .app-top .hello { font-family: 'Playfair Display', serif; font-size: 26px; margin-top: 2px; }
+  .saldo { margin-top: 22px; background: rgba(255,255,255,.16); border-radius: 22px; padding: 18px 20px; }
+  .saldo small { font-size: 14px; text-transform: uppercase; letter-spacing: 2px; opacity: .9; }
+  .saldo b { display: block; font-size: 44px; font-weight: 700; margin-top: 4px; }
+  .saldo i { font-style: normal; font-size: 14px; opacity: .9; }
+  .app-body { padding: 22px 22px; display: grid; gap: 14px; }
+  .item { display: flex; align-items: center; gap: 14px; background: var(--nude); border-radius: 18px; padding: 14px 16px; }
+  .ico { width: 46px; height: 46px; border-radius: 14px; background: var(--blush); display: grid; place-items: center; flex: none; }
+  .ico svg { width: 24px; height: 24px; stroke: var(--rose-dark); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .item b { display: block; font-size: 17px; }
+  .item span { font-size: 14px; color: #8A6470; }
+
+  /* benefícios */
+  .perks { position: absolute; left: 80px; right: 80px; top: 960px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .perk { background: rgba(255,255,255,.75); border: 1px solid rgba(201,86,110,.18); border-radius: 26px; padding: 26px 24px; }
+  .perk .ico { width: 58px; height: 58px; border-radius: 18px; margin-bottom: 14px; }
+  .perk .ico svg { width: 30px; height: 30px; }
+  .perk b { display: block; font-size: 27px; line-height: 1.15; }
+  .perk span { display: block; font-size: 20px; color: #8A6470; margin-top: 6px; line-height: 1.3; }
+
+  .cta { position: absolute; left: 80px; right: 80px; bottom: 70px; height: 92px; border-radius: 50px;
+    background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: space-between; padding: 0 16px 0 44px; }
+  .cta b { font-size: 32px; font-weight: 700; }
+  .cta span { background: var(--rose); border-radius: 40px; padding: 18px 30px; font-size: 24px; font-weight: 600; }
+
+  .spark { position: absolute; width: 26px; height: 26px; }
+  .spark svg { width: 100%; height: 100%; fill: var(--gold); }
+</style>
+</head>
+<body>
+  <div class="brand"><b>Lachc Make</b><span>beauty</span></div>
+  <div class="tag">Novidade</div>
+  <h1>Sua beleza agora dá <em>cashback</em></h1>
+  <p class="sub">Baixe o app da Lachc Make e ganhe dinheiro de volta em todas as suas compras.</p>
+
+  <div class="spark" style="top:250px;left:620px"><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
+  <div class="spark" style="top:610px;left:600px;width:18px;height:18px"><svg viewBox="0 0 24 24"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
+
+  <div class="phone"><div class="screen">
+    <div class="notch"></div>
+    <div class="app-top">
+      <small>Lachc Make</small>
+      <div class="hello">Olá, linda!</div>
+      <div class="saldo"><small>Seu cashback</small><b>R$ 25,90</b><i>disponível para a próxima compra</i></div>
+    </div>
+    <div class="app-body">
+      <div class="item"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></div>
+        <div><b>Pontos e prêmios</b><span>Troque por mimos</span></div></div>
+      <div class="item"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01"/></svg></div>
+        <div><b>Cupons exclusivos</b><span>Só para quem tem o app</span></div></div>
+      <div class="item"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 4.8 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.5l7-1z"/></svg></div>
+        <div><b>Sorteios</b><span>Concorra a kits de beleza</span></div></div>
+    </div>
+  </div></div>
+
+  <div class="perks">
+    <div class="perk"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg></div>
+      <b>Cashback</b><span>Dinheiro de volta em toda compra</span></div>
+    <div class="perk"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/></svg></div>
+      <b>Pontos</b><span>Troque por prêmios e mimos</span></div>
+    <div class="perk"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8zM7 7h.01"/></svg></div>
+      <b>Cupons</b><span>Ofertas exclusivas no app</span></div>
+  </div>
+
+  <div class="cta"><b>Baixe grátis e comece a ganhar</b><span>Link na bio</span></div>
+</body>
+</html>
