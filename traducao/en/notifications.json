@@ -1,0 +1,101 @@
+{
+  "title": "Notifications",
+  "bell": "Notifications",
+  "bellUnread": "{count, plural, one {Notifications, # unread} other {Notifications, # unread}}",
+  "markAll": "Mark all as read",
+  "unread": "Unread",
+  "empty": "Nothing yet. Bookings, new leads and account news will show up here.",
+  "loadFailed": "Could not load your notifications.",
+  "retry": "Try again",
+  "older": "Show older",
+  "settings": "Notification settings",
+  "someone": "Someone",
+  "usage": {
+    "calls": "calls",
+    "whatsapp": "WhatsApp messages"
+  },
+  "types": {
+    "appointmentBooked": "{name} booked an appointment for {at}",
+    "appointmentCanceled": "The appointment with {name} on {at} was canceled",
+    "appointmentReminder": "Coming up: {name}, {at}",
+    "leadCreated": "New lead: {name}",
+    "leadQualified": "{score, plural, =0 {Qualified lead: {name}} other {Qualified lead: {name} (score #)}}",
+    "campaignCompleted": "Campaign finished: {name}",
+    "transferFailed": "A caller could not be transferred to {name}",
+    "whatsappDisconnected": "WhatsApp number {name} is disconnected. {reason}",
+    "inboundCall": "Incoming call from {name}",
+    "callCompleted": "Call finished: {name}",
+    "supportReply": "Support replied to \"{subject}\"",
+    "paymentReceived": "Payment of {amount} received. Your {plan} plan is active until {at}",
+    "planExpiring": "{days, plural, one {Your {plan} plan ends within a day} other {Your {plan} plan ends in # days}}",
+    "planExpired": "Your {plan} plan has ended. You're on the free limits now",
+    "usageLimit": "{state, select, full {You've used all {limit} {what} for this month} other {You've used {used} of {limit} {what} this month}}",
+    "adminSignup": "New customer: {name} ({email})",
+    "adminTicket": "New support ticket from {name}: {subject}",
+    "adminTicketReply": "{name} replied to \"{subject}\"",
+    "adminPurchase": "{name} paid {amount} for {plan}",
+    "other": "New activity on your account"
+  },
+  "preferences": {
+    "title": "In the app",
+    "description": "Choose what the bell at the top of the page tells you about.",
+    "always": "Plan, payment and support messages always show.",
+    "saved": "Saved",
+    "saveFailed": "Could not save that. Try again.",
+    "loadFailed": "Could not load your notification settings. Refresh the page to try again.",
+    "minutes": "{count} minutes before",
+    "hours": "{count, plural, one {# hour before} other {# hours before}}",
+    "days": "{count, plural, one {# day before} other {# days before}}",
+    "events": {
+      "appointmentBooked": {
+        "label": "Appointment booked",
+        "desc": "An agent or a visitor booked a time"
+      },
+      "appointmentCanceled": {
+        "label": "Appointment canceled",
+        "desc": "A booked time was canceled"
+      },
+      "leadCreated": {
+        "label": "New lead",
+        "desc": "Someone new called, wrote or filled in a form"
+      },
+      "leadQualified": {
+        "label": "Lead qualified",
+        "desc": "The AI marked a lead as qualified"
+      },
+      "campaignCompleted": {
+        "label": "Campaign finished",
+        "desc": "Every lead in a campaign was called"
+      },
+      "transferFailed": {
+        "label": "Transfer failed",
+        "desc": "A caller could not reach a person"
+      },
+      "whatsappDisconnected": {
+        "label": "WhatsApp disconnected",
+        "desc": "A number stopped answering"
+      },
+      "inboundCall": {
+        "label": "Incoming call",
+        "desc": "Every call that comes in"
+      },
+      "callCompleted": {
+        "label": "Call finished",
+        "desc": "Every call that ends"
+      }
+    }
+  },
+  "reminders": {
+    "title": "Appointment reminders",
+    "description": "Be told before an appointment starts, and remind your clients by email.",
+    "noMail": "This platform can't send email yet, so only the in-app reminder works for now.",
+    "bell": "Remind me in the app",
+    "bellHint": "Shows in the bell at the top of the page.",
+    "email": "Remind me by email",
+    "emailHint": "Goes to the recipient email below, or the one you sign in with.",
+    "lead": "When to remind me",
+    "client": "Remind my clients by email",
+    "clientHint": "Sent only to leads with an email address. Their replies come to your sign-in email.",
+    "clientLead": "When to remind clients"
+  }
+}

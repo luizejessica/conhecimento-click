@@ -1,0 +1,82 @@
+{
+  "title": "Base de conhecimento",
+  "subtitle": "Guarde e gerencie as informações da empresa para os seus agentes de IA",
+  "create": {
+    "trigger": "Criar base de conhecimento",
+    "manual": "Digitar manualmente",
+    "fromWebsite": "A partir de um site"
+  },
+  "view": {
+    "cards": "Cartões",
+    "list": "Lista"
+  },
+  "badges": {
+    "basicInfo": "Informações básicas",
+    "faqs": "{count, plural, one {# pergunta frequente} other {# perguntas frequentes}}",
+    "faqsLabel": "Perguntas frequentes",
+    "otherInfo": "Outras informações"
+  },
+  "card": {
+    "fallbackDescription": "Contém dados específicos da empresa para os agentes de IA.",
+    "created": "Criada em {date}",
+    "edit": "Editar",
+    "delete": "Excluir"
+  },
+  "table": {
+    "name": "Nome da base",
+    "sections": "Seções",
+    "faqs": "Perguntas frequentes",
+    "createdAt": "Criada em",
+    "actions": "Ações",
+    "items": "{count, plural, one {# item} other {# itens}}"
+  },
+  "empty": {
+    "title": "Nenhuma base de conhecimento ainda",
+    "description": "Guarde informações da empresa, perguntas frequentes e mais para dar contexto extra aos seus agentes de IA."
+  },
+  "dialog": {
+    "editTitle": "Editar base de conhecimento",
+    "createTitle": "Criar base de conhecimento",
+    "description": "Guarde informações reutilizáveis que seus agentes de IA podem usar durante as chamadas.",
+    "importNotes": "Observações da importação",
+    "nameLabel": "Nome da base de conhecimento",
+    "namePlaceholder": "ex.: Informações gerais da empresa",
+    "descriptionLabel": "Descrição (interna)",
+    "descriptionPlaceholder": "Breve descrição do que estas informações abrangem",
+    "basicInfoLabel": "Informações básicas",
+    "basicInfoPlaceholder": "Descreva sua empresa, serviços, horário de atendimento etc.",
+    "faqsLabel": "Perguntas frequentes",
+    "addFaq": "Adicionar pergunta",
+    "questionLabel": "Pergunta {number}",
+    "questionPlaceholder": "ex.: Qual é a política de reembolso?",
+    "answerLabel": "Resposta",
+    "answerPlaceholder": "ex.: Oferecemos garantia de devolução do dinheiro em 30 dias...",
+    "noFaqs": "Nenhuma pergunta adicionada ainda. Clique em \"Adicionar pergunta\" para começar.",
+    "otherInfoLabel": "Outras informações",
+    "otherInfoPlaceholder": "Qualquer contexto adicional, tabelas de preços ou conhecimento específico...",
+    "updating": "Atualizando...",
+    "creating": "Criando...",
+    "save": "Salvar base de conhecimento",
+    "create": "Criar base de conhecimento"
+  },
+  "fromWebsite": {
+    "title": "Importar de um site",
+    "description": "Vamos buscar a página e usar IA para sugerir informações básicas, perguntas frequentes e outros campos. O resultado depende do site; sempre revise antes de salvar. É necessária uma chave de API do OpenRouter em Configurações.",
+    "urlLabel": "Endereço do site",
+    "generating": "Gerando…",
+    "generate": "Gerar rascunho"
+  },
+  "toast": {
+    "loadFailed": "Falha ao carregar as bases de conhecimento",
+    "deleted": "Base de conhecimento excluída com sucesso",
+    "deleteFailed": "Falha ao excluir a base de conhecimento",
+    "updated": "Base de conhecimento atualizada com sucesso!",
+    "created": "Base de conhecimento criada com sucesso!",
+    "generic": "Algo deu errado",
+    "urlRequired": "Digite o endereço de um site",
+    "urlInvalid": "Digite um endereço válido (ex.: https://exemplo.com)",
+    "urlScheme": "Só são permitidos endereços http e https",
+    "draftFailed": "Não foi possível gerar o rascunho",
+    "draftReady": "Rascunho pronto. Revise e salve sua base de conhecimento"
+  }
+}

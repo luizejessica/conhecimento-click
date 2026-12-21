@@ -1,0 +1,135 @@
+{
+  "title": "Leads",
+  "subtitle": "Gestão centralizada dos seus {count} contatos e potenciais clientes.",
+  "searchPlaceholder": "Pesquisar por nome ou telefone...",
+  "filter": {
+    "button": "Filtrar",
+    "withCount": "Etiquetas ({count})",
+    "byTags": "Filtrar por etiquetas",
+    "noTags": "Nenhuma etiqueta criada ainda",
+    "columns": "Colunas",
+    "visibleFields": "Campos visíveis",
+    "clear": "Limpar"
+  },
+  "empty": {
+    "noMatchTitle": "Nenhum lead encontrado",
+    "noMatchDescription": "Nenhum lead corresponde à pesquisa ou às etiquetas selecionadas.",
+    "clearFilters": "Limpar todos os filtros",
+    "noLeadsTitle": "Nenhum lead ainda",
+    "noLeadsDescription": "Você ainda não adicionou nenhum lead. Comece adicionando o primeiro ou importando de um arquivo CSV."
+  },
+  "table": {
+    "name": "Nome",
+    "phone": "Telefone",
+    "tags": "Etiquetas",
+    "addedOn": "Adicionado em",
+    "addTag": "Adicionar etiqueta",
+    "actions": "Ações",
+    "editRecord": "Editar registro",
+    "removeLead": "Remover lead"
+  },
+  "selection": {
+    "count": "{count, plural, one {# lead selecionado} other {# leads selecionados}}",
+    "deselectAll": "Desmarcar todos",
+    "manageTags": "Gerenciar etiquetas",
+    "editRecord": "Editar registro",
+    "deleteSelected": "Excluir selecionados"
+  },
+  "add": {
+    "trigger": "Adicionar lead",
+    "title": "Adicionar novo lead",
+    "description": "Preencha os dados do lead abaixo. Clique em salvar quando terminar.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "João Silva",
+    "phoneLabel": "Telefone",
+    "tagsLabel": "Etiquetas (separadas por vírgula)",
+    "tagsPlaceholder": "cliente, prioridade-alta, vip"
+  },
+  "edit": {
+    "title": "Editar lead",
+    "description": "Atualize os dados do lead abaixo. Clique em salvar quando terminar.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "João Silva",
+    "phoneLabel": "Telefone",
+    "tagsLabel": "Etiquetas (separadas por vírgula)",
+    "tagsPlaceholder": "cliente, prioridade-alta, vip"
+  },
+  "bulkTag": {
+    "title": "Adicionar etiquetas em massa",
+    "description": "{count, plural, one {Adicionar etiquetas a # lead selecionado.} other {Adicionar etiquetas a # leads selecionados.}}",
+    "tagsLabel": "Etiquetas (separadas por vírgula)",
+    "tagsPlaceholder": "prioridade, retorno, t1"
+  },
+  "customFields": {
+    "title": "Campos personalizados (opcional)",
+    "addField": "Adicionar campo",
+    "namePlaceholder": "Nome do campo (ex.: data_agendamento)",
+    "valuePlaceholder": "Valor (ex.: 10 de julho às 15h)"
+  },
+  "importCsv": {
+    "trigger": "Importar CSV",
+    "title": "Importar leads de um CSV",
+    "description": "Envie um arquivo CSV com as colunas: name, phone, company (opcional). Escreva os telefones com o código do país, por exemplo +55 11 91234 5678.",
+    "fileLabel": "Arquivo CSV",
+    "selected": "Selecionado:",
+    "tagsLabel": "Adicionar etiquetas a todos (separadas por vírgula)",
+    "tagsPlaceholder": "novos-leads, campanha-1",
+    "issues": {
+      "noPhoneColumn": "O arquivo não tem a coluna \"phone\", então nenhum lead seria importado. Nomeie a coluna como phone (em minúsculas).",
+      "rowsWithoutPhone": "{count, plural, one {# linha está} other {# linhas estão}} sem telefone e {count, plural, one {será ignorada} other {serão ignoradas}}."
+    }
+  },
+  "toast": {
+    "fetchFailed": "Falha ao buscar os leads",
+    "deleted": "Leads excluídos com sucesso",
+    "deleteFailed": "Falha ao excluir os leads",
+    "added": "Lead adicionado com sucesso!",
+    "addFailed": "Falha ao adicionar o lead",
+    "updated": "Lead atualizado com sucesso!",
+    "updateFailed": "Falha ao atualizar o lead",
+    "tagRequired": "Digite pelo menos uma etiqueta",
+    "tagsAdded": "{count, plural, one {Etiquetas adicionadas a # lead} other {Etiquetas adicionadas a # leads}}",
+    "tagsFailed": "Falha ao adicionar as etiquetas",
+    "selectCsv": "Selecione um arquivo CSV",
+    "noValidLeads": "Nenhum lead válido encontrado no CSV",
+    "imported": "{count, plural, one {# lead importado com sucesso!} other {# leads importados com sucesso!}}",
+    "importFailed": "Falha ao importar os leads",
+    "parseError": "Erro ao ler o CSV: {message}",
+    "quickSyncFailed": "Falha na sincronização rápida",
+    "syncFailed": "Falha ao sincronizar os leads",
+    "sheetsDisconnected": "Google Planilhas desconectado",
+    "disconnectFailed": "Falha ao desconectar",
+    "fetchSheetsFailed": "Falha ao buscar as planilhas",
+    "userNotFound": "Usuário não encontrado. Faça login novamente."
+  },
+  "googleSheets": {
+    "syncing": "Sincronizando...",
+    "defaultLabel": "Google Planilhas",
+    "title": "Sincronização com o Google Planilhas",
+    "description": "Importe seus leads e mantenha-os sincronizados com o Google Planilhas.",
+    "connectTitle": "Conectar o Google Planilhas",
+    "connectDescription": "Conecte sua conta para importar leads direto das suas planilhas e mantê-los sincronizados.",
+    "connectNow": "Conectar agora",
+    "quickSyncReady": "Sincronização rápida pronta",
+    "lastSynced": "Última sincronização: {date}",
+    "previouslyConnected": "Conectado anteriormente a <b>{sheet}</b>. Novos leads serão adicionados automaticamente e os existentes serão ignorados.",
+    "syncNow": "Sincronizar novos leads agora",
+    "orStartFresh": "Ou comece do zero",
+    "selectSpreadsheet": "Selecionar planilha",
+    "selectSheet": "Selecionar aba",
+    "chooseSheet": "Escolha uma aba",
+    "configureMapping": "Configurar mapeamento de colunas",
+    "back": "Voltar",
+    "mappingHint": "Digite os nomes das colunas exatamente como aparecem no cabeçalho (linha 1).",
+    "nameColumn": "Coluna do nome",
+    "namePlaceholder": "ex.: Nome completo",
+    "phoneColumn": "Coluna do telefone",
+    "phonePlaceholder": "ex.: Telefone",
+    "companyColumn": "Empresa (opcional)",
+    "companyPlaceholder": "ex.: Empresa",
+    "saveForQuickSync": "Salvar estas configurações para a sincronização rápida com um clique",
+    "initialSync": "Fazer a sincronização inicial",
+    "connectedToGoogle": "Conectado ao Google",
+    "disconnect": "Desconectar conta"
+  }
+}

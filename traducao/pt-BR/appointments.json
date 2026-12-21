@@ -1,0 +1,60 @@
+{
+  "title": "Agendamentos",
+  "subtitle": "Gerencie as sessões agendadas e defina sua disponibilidade.",
+  "tabs": {
+    "appointments": "Agendamentos",
+    "availability": "Disponibilidade e horários"
+  },
+  "card": {
+    "client": "Cliente",
+    "agent": "Agente: {name}",
+    "deletedAgent": "Agente excluído",
+    "complete": "Concluir",
+    "cancel": "Cancelar",
+    "edit": "Editar"
+  },
+  "table": {
+    "dateTime": "Data e hora",
+    "lead": "Lead",
+    "phone": "Telefone",
+    "agent": "Agente",
+    "status": "Status",
+    "actions": "Ações",
+    "editTitle": "Editar agendamento",
+    "completeTitle": "Marcar como concluído",
+    "cancelTitle": "Cancelar agendamento",
+    "empty": "Nenhum agendamento encontrado."
+  },
+  "edit": {
+    "trigger": "Editar",
+    "title": "Editar agendamento",
+    "description": "Atualize os dados do agendamento. As alterações são sincronizadas com o Google Agenda, se estiver conectado.",
+    "dateTimeLabel": "Data e hora",
+    "durationLabel": "Duração (minutos)",
+    "clientNameLabel": "Nome do cliente",
+    "clientNamePlaceholder": "Maria Silva",
+    "phoneLabel": "Telefone",
+    "notesLabel": "Observações",
+    "notesPlaceholder": "Observações opcionais sobre este agendamento",
+    "save": "Salvar alterações"
+  },
+  "availability": {
+    "title": "Horário de trabalho",
+    "description": "Defina seus horários disponíveis durante a semana.",
+    "save": "Salvar alterações",
+    "noSlots": "Nenhuma disponibilidade definida",
+    "addSlot": "Adicionar horário"
+  },
+  "toast": {
+    "loadFailed": "Falha ao carregar os agendamentos",
+    "statusUpdated": "Agendamento {status}",
+    "statusFailed": "Falha ao atualizar o status",
+    "pickDateTime": "Escolha uma data e um horário",
+    "invalidDateTime": "Data ou horário inválido",
+    "updated": "Agendamento atualizado",
+    "updateFailed": "Falha ao atualizar o agendamento",
+    "slotsLoadFailed": "Falha ao carregar os horários disponíveis",
+    "availabilityUpdated": "Disponibilidade atualizada com sucesso",
+    "availabilityFailed": "Falha ao salvar a disponibilidade"
+  }
+}

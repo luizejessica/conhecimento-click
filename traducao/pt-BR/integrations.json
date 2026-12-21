@@ -1,0 +1,634 @@
+{
+  "title": "Integrações",
+  "description": "Os apps com que a sua conta trabalha e os apps que os seus agentes podem usar durante uma chamada.",
+  "info": "Os apps da sua conta enviam alertas e sincronizam dados. Os servidores do diretório de apps dão ferramentas aos agentes: durante uma chamada, o agente pode consultar e fazer alterações neles, usando só as ferramentas que você ativar.",
+  "addCustom": "Adicionar servidor MCP personalizado",
+  "loadFailed": "Não foi possível carregar suas integrações.",
+  "signInIncomplete": "O login não foi concluído.",
+  "connected": "Conectado",
+  "notReady": "Não está pronto",
+  "native": {
+    "heading": "Apps da sua conta",
+    "info": "Alertas, exportações e sincronizações da sua conta. Eles funcionam sozinhos; os agentes não os acionam durante as chamadas.",
+    "active": "Ativo",
+    "items": {
+      "n8n": { "name": "n8n", "description": "Automação de fluxos de trabalho" },
+      "api-access": { "name": "Acesso à API", "description": "Chave de API pessoal" },
+      "whatsapp": { "name": "Alertas no WhatsApp", "description": "Alertas e lembretes para clientes" },
+      "slack": { "name": "Slack", "description": "Notificações em canais" },
+      "hubspot": { "name": "HubSpot CRM", "description": "Sincronização de contatos de leads" },
+      "google-calendar": { "name": "Google Agenda", "description": "Sincronização de agendamentos" },
+      "google-sheets": { "name": "Google Planilhas", "description": "Importação e sincronização de leads" }
+    }
+  },
+  "servers": {
+    "heading": "Servidores MCP conectados",
+    "toolsOn": "<n>{enabled}</n> de {total} ferramentas ativadas",
+    "noAgents": "Nenhum agente",
+    "toolsRead": "Ferramentas lidas {when}"
+  },
+  "status": {
+    "pending": "Pendente",
+    "ready": "Pronto",
+    "needs_auth": "Fazer login",
+    "error": "Erro"
+  },
+  "risk": {
+    "readOnly": "Somente leitura",
+    "writes": "Altera dados",
+    "destructive": "Destrutiva"
+  },
+  "meetings": {
+    "heading": "Reuniões",
+    "info": "Os agentes entram em reuniões do Zoom, Google Meet e Teams pela sua própria conta Attendee, que cobra de você as horas de bot.",
+    "name": "Reuniões",
+    "line": "Attendee · Zoom, Google Meet, Teams",
+    "tagline": "Participe de reuniões no Zoom, Google Meet e Teams"
+  },
+  "directory": {
+    "heading": "Diretório de apps",
+    "info": "Apps com servidor MCP oficial, prontos para conectar. Para qualquer outro, adicione um servidor MCP personalizado.",
+    "searchApps": "Pesquisar apps",
+    "customTitle": "Qualquer outro servidor MCP",
+    "customHint": "Cole a URL MCP remota de qualquer app ou do seu próprio backend. Cabeçalhos e login OAuth funcionam.",
+    "customLine": "Qualquer app ou backend, pela URL MCP",
+    "noMatch": "Nenhum app encontrado. Adicione como servidor MCP personalizado, se ele tiver um."
+  },
+  "catalog": {
+    "category": {
+      "all": "Todos",
+      "crm": "CRM",
+      "booking": "Agendamento",
+      "support": "Suporte",
+      "payments": "Pagamentos",
+      "marketing": "Marketing",
+      "team": "Equipe",
+      "automation": "Automação",
+      "smartHome": "Casa inteligente",
+      "search": "Pesquisa"
+    },
+    "auth": {
+      "none": "Sem login",
+      "oauth": "Fazer login",
+      "ownApp": "Precisa do seu próprio app",
+      "apiKey": "Chave de API"
+    },
+    "status": {
+      "beta": "Beta",
+      "preview": "Prévia"
+    }
+  },
+  "connect": {
+    "notInDirectoryTitle": "Esse app não está no diretório",
+    "notInDirectory": "Escolha um em Integrações.",
+    "back": "Integrações",
+    "unreachable": "Não foi possível acessar o servidor.",
+    "connectFailed": "Não foi possível conectar.",
+    "docsLink": "Documentação MCP do {app}",
+    "stepConnect": "Conectar {app}",
+    "stepChooseTools": "Escolher ferramentas",
+    "stepAddToAgent": "Adicionar a um agente",
+    "connectHeading": "Conectar {app}",
+    "server": "Servidor",
+    "oauthLine": "Você vai entrar no {app} e aprovar o acesso. O {appName} se registra no {app} automaticamente, então não é preciso configurar nada antes.",
+    "noKeyNeeded": "Não precisa de conta nem de chave.",
+    "keysEncrypted": "As chaves são criptografadas e nunca mais são exibidas.",
+    "ownClientLine": "O {app} não permite que apps se registrem sozinhos, então conecte por um app seu. Leva alguns minutos e é feito só uma vez.",
+    "redirectUrl": "URL de redirecionamento",
+    "redirectUrlLoading": "Carregando…",
+    "scopesAskedFor": "Escopos solicitados: <code>{scope}</code>",
+    "clientId": "Client id",
+    "clientSecret": "Client secret",
+    "setupGuide": "Guia de configuração do {app}",
+    "signInTo": "Entrar no {app}",
+    "connectApp": "Conectar {app}",
+    "whatAgentsCanDo": "O que os agentes podem fazer com ele",
+    "recommendedInfo": "As ferramentas mais necessárias para um agente de telefone são ativadas quando você conecta. Você pode alterá-las depois.",
+    "readOnlyInfo": "As ferramentas que o app marca como somente leitura são ativadas quando você conecta. Escolha as demais depois.",
+    "confirmInfo": "Antes de usar uma ferramenta que altera dados, o agente pede confirmação a quem está na ligação.",
+    "readFrom": "Lido de {server} agora mesmo",
+    "toolCount": "{count, plural, one {# ferramenta} other {# ferramentas}}",
+    "readingAgain": "{tools} · lendo novamente…",
+    "examplesNote": "Exemplos da documentação do {app}. Não é a lista em tempo real.",
+    "examplesNoteCount": "Exemplos da documentação do {app}, de cerca de {count}. Não é a lista em tempo real.",
+    "oauthToolsLine": "O {app} só lista as ferramentas depois que você faz login. A lista completa é lida do {app} assim que o login é concluído, e você escolhe na próxima tela.",
+    "fillFormLine": "Preencha o formulário e a lista de ferramentas é lida do {app} antes de você conectar.",
+    "readingTools": "Lendo as ferramentas do {app}…",
+    "readToolsFailed": "Não foi possível ler as ferramentas do {app}.",
+    "tryingAgain": "{message} Tentando novamente…",
+    "liveUnavailable": "A lista de ferramentas em tempo real não está disponível. Estes são exemplos da documentação do app."
+  },
+  "server": {
+    "authNone": "Nenhuma",
+    "authNoneHint": "Um servidor público, ou um cuja URL já leva a chave.",
+    "authHeaders": "Chave de API / cabeçalhos",
+    "authHeadersHint": "Um token que o servidor espera em todas as requisições.",
+    "authOauth": "Login OAuth",
+    "authOauthHint": "Você entra no app e aprova o acesso.",
+    "loadFailed": "Não foi possível carregar este servidor.",
+    "oauthConnected": "Conectado. As ferramentas do servidor foram lidas.",
+    "signInIncomplete": "O login não foi concluído.",
+    "saved": "Salvo.",
+    "savedConnectNext": "Salvo. Agora conecte: faça login para que o {appName} possa usar este servidor.",
+    "saveFailed": "Não foi possível salvar este servidor.",
+    "readTools": "{count, plural, one {# ferramenta lida.} other {# ferramentas lidas.}}",
+    "refreshFailed": "Não foi possível atualizar.",
+    "signInStartFailed": "Não foi possível iniciar o login.",
+    "toolAccessSaved": "Acesso às ferramentas salvo. As chamadas iniciadas a partir de agora já usam essa configuração.",
+    "toolAccessFailed": "Não foi possível salvar o acesso às ferramentas.",
+    "deleteTitle": "Excluir {name}?",
+    "deleteDescription": "Os agentes não poderão mais usar as ferramentas dele. Esta ação não pode ser desfeita.",
+    "deleteDescriptionUsed": "{count, plural, one {# agente usa este servidor e vai perder as ferramentas dele.} other {# agentes usam este servidor e vão perder as ferramentas dele.}} Esta ação não pode ser desfeita.",
+    "deleteConfirmLabel": "Excluir servidor",
+    "deleteFailed": "Não foi possível excluir este servidor.",
+    "deleted": "{name} excluído.",
+    "back": "Integrações",
+    "newTitle": "Adicionar servidor MCP personalizado",
+    "description": "Quais ferramentas dele os agentes podem usar durante uma chamada.",
+    "docsLink": "Documentação MCP do {app}",
+    "newDescription": "Cole o endpoint MCP remoto do app.",
+    "newInfo": "As ferramentas são lidas assim que você salva. Os apps mais populares já vêm configurados na página Integrações.",
+    "stepConnect": "Conectar",
+    "stepChooseTools": "Escolher ferramentas",
+    "stepAddToAgent": "Adicionar a um agente",
+    "signInToConnect": "Faça login para conectar",
+    "notConnected": "Não conectado",
+    "needsAuthLine": "Este servidor pede que você faça login antes de o {appName} poder usá-lo.",
+    "notReachedLine": "O servidor ainda não foi acessado.",
+    "connect": "Conectar",
+    "retry": "Tentar novamente",
+    "readyOnly": "Os agentes só usam servidores com status Pronto.",
+    "name": "Nome",
+    "nameHint": "O agente recebe este nome, então use o que uma pessoa diria na ligação.",
+    "url": "URL do servidor MCP",
+    "urlHint": "O endpoint MCP remoto do app (Streamable HTTP ou SSE).",
+    "authentication": "Autenticação",
+    "header": "Cabeçalho",
+    "value": "Valor",
+    "savedKeepBlank": "Salvo. Deixe em branco para manter.",
+    "removeHeader": "Remover cabeçalho",
+    "addHeader": "Adicionar cabeçalho",
+    "encrypted": "Os valores são criptografados e nunca mais são exibidos.",
+    "oauthHelp": "Salve, clique em Conectar e faça login no app. A maioria dos servidores registra o {appName} automaticamente; para os que não registram, adicione abaixo o client id do seu próprio app.",
+    "showAdvanced": "Mostrar avançado",
+    "hideAdvanced": "Ocultar avançado",
+    "clientId": "Client id",
+    "clientSecret": "Client secret",
+    "scopes": "Escopos",
+    "scopesPlaceholder": "Padrão do servidor",
+    "redirectUrl": "URL de redirecionamento",
+    "transport": "Transporte",
+    "transportHint": "Automático tenta Streamable HTTP e depois SSE. Só altere se o servidor exigir um deles.",
+    "transportAuto": "Automático",
+    "save": "Salvar",
+    "saveAndConnect": "Salvar e conectar",
+    "reconnect": "Reconectar",
+    "tools": "Ferramentas",
+    "toolsInfo": "Só as ferramentas ativadas são oferecidas aos agentes. Antes de usar uma ferramenta que altera dados, o agente pede confirmação a quem está na ligação.",
+    "switchedOn": "<n>{enabled}</n> de {total} ativadas",
+    "readAt": "Lido {when}",
+    "refreshTools": "Atualizar ferramentas",
+    "noTools": "Nenhuma ferramenta ainda. Conecte o servidor e depois atualize.",
+    "noReadOnly": "Este servidor não marca nenhuma ferramenta como somente leitura, então nenhuma foi ativada para você. Escolha as que os agentes podem usar.",
+    "readOnlyOnly": "Só leitura",
+    "all": "Todas",
+    "none": "Nenhuma",
+    "saveToolAccess": "Salvar acesso às ferramentas",
+    "onCount": "{enabled} de {total} ativadas",
+    "agentsUsing": "Agentes que usam",
+    "agentsUsingNone": "Nenhum ainda. Abra um agente e escolha este servidor em Apps conectados.",
+    "deleteServer": "Excluir servidor"
+  },
+  "apps": {
+    "hubspot": {
+      "tagline": "Plataforma de marketing, vendas e atendimento",
+      "blurb": "Encontre quem ligou no seu CRM, registre a chamada e crie ou atualize contatos, negócios e tarefas.",
+      "note": "Contas com Dados Sensíveis ativado não conseguem registrar chamadas, notas, tarefas ou reuniões pelo MCP.",
+      "steps": {
+        "1": "No HubSpot, abra Development, depois MCP Auth Apps, e crie um app.",
+        "2": "Adicione a URL de redirecionamento abaixo ao app.",
+        "3": "Copie o client id e o client secret do app para os campos abaixo."
+      },
+      "tools": {
+        "search_crm_objects": "Pesquisar contatos, empresas e negócios, por exemplo pelo telefone.",
+        "get_crm_objects": "Ler registros pelo id.",
+        "manage_crm_objects": "Criar ou atualizar contatos, negócios, chamadas, notas, tarefas e reuniões.",
+        "search_owners": "Encontrar o responsável por um registro.",
+        "search_properties": "Listar os campos de um tipo de registro.",
+        "query_crm_data": "Responder perguntas sobre os dados do CRM.",
+        "search_conversations": "Pesquisar conversas da caixa de entrada.",
+        "get_user_details": "Quem está conectado e em qual conta."
+      }
+    },
+    "salesforce": {
+      "tagline": "CRM para equipes de vendas e atendimento",
+      "blurb": "Consulte e atualize qualquer registro do Salesforce durante uma chamada, com pesquisa SOQL e SOSL.",
+      "steps": {
+        "1": "No Setup do Salesforce, crie um External Client App com OAuth ativado.",
+        "2": "Dê a ele os escopos mcp_api e refresh_token e adicione a URL de redirecionamento abaixo como URL de callback.",
+        "3": "Copie a consumer key (client id) e o consumer secret para os campos abaixo."
+      },
+      "tools": {
+        "find": "Pesquisar registros, por exemplo pelo telefone.",
+        "soqlQuery": "Executar uma consulta SOQL.",
+        "getObjectSchema": "Ler os campos de um objeto.",
+        "createSobjectRecord": "Criar um registro, como um lead, tarefa ou caso.",
+        "updateSobjectRecord": "Atualizar um registro."
+      }
+    },
+    "gohighlevel": {
+      "tagline": "CRM e marketing para agências",
+      "blurb": "Encontre e atualize contatos, leia eventos da agenda, mova oportunidades e envie mensagens em uma subconta.",
+      "note": "Este servidor ainda não tem ferramenta para marcar agendamentos.",
+      "help": "Crie um Private Integration Token na subconta com os escopos de contatos, agendas, oportunidades e conversas.",
+      "fields": {
+        "token": { "label": "Private Integration Token", "hint": "Settings, depois Private Integrations, na subconta." },
+        "locationId": { "label": "Location id", "hint": "O id da subconta, em Settings, depois Business Profile." }
+      },
+      "tools": {
+        "contacts_get-contacts": "Pesquisar contatos.",
+        "contacts_get-contact": "Ler um contato.",
+        "contacts_upsert-contact": "Criar ou atualizar um contato.",
+        "contacts_add-tags": "Adicionar etiquetas a um contato.",
+        "calendars_get-calendar-events": "Ler eventos da agenda.",
+        "opportunities_search-opportunity": "Pesquisar oportunidades.",
+        "opportunities_update-opportunity": "Mover ou atualizar uma oportunidade.",
+        "conversations_send-a-new-message": "Enviar um SMS ou e-mail para um contato."
+      }
+    },
+    "pipedrive": {
+      "tagline": "CRM de funil de vendas",
+      "blurb": "Encontre pessoas pelo telefone, adicione leads e negócios e registre chamadas e notas.",
+      "tools": {
+        "searchPersons": "Encontrar uma pessoa, por exemplo pelo telefone.",
+        "getPerson": "Ler uma pessoa.",
+        "addPerson": "Adicionar uma pessoa.",
+        "addLead": "Adicionar um lead.",
+        "addDeal": "Adicionar um negócio.",
+        "addActivity": "Registrar uma chamada ou agendar uma reunião.",
+        "addNote": "Adicionar uma nota.",
+        "searchDeals": "Pesquisar negócios."
+      }
+    },
+    "close": {
+      "tagline": "CRM para equipes de vendas internas",
+      "blurb": "Pesquise leads, leia contatos e crie leads, notas, tarefas e oportunidades.",
+      "note": "Conectado com acesso de leitura e escrita segura. Atualizar registros existentes exige o escopo destrutivo do Close, que não é solicitado.",
+      "tools": {
+        "lead_search": "Pesquisar leads.",
+        "fetch_lead": "Ler um lead.",
+        "fetch_contact": "Ler um contato.",
+        "create_lead": "Criar um lead.",
+        "create_note": "Adicionar uma nota.",
+        "create_task": "Criar uma tarefa de acompanhamento.",
+        "create_opportunity": "Criar uma oportunidade."
+      }
+    },
+    "attio": {
+      "tagline": "CRM flexível para equipes modernas",
+      "blurb": "Leia e atualize registros, listas, notas e tarefas no Attio.",
+      "tools": {
+        "Records": "Pesquisar, ler, criar e atualizar pessoas, empresas e negócios.",
+        "Notes": "Adicionar notas a um registro.",
+        "Tasks": "Criar e ler tarefas.",
+        "Lists": "Ler e adicionar a listas."
+      }
+    },
+    "monday": {
+      "tagline": "Quadros de gestão de trabalho",
+      "blurb": "Encontre itens em um quadro, crie itens e atualize as colunas deles.",
+      "note": "A conta precisa ter o app “monday MCP” instalado pelo marketplace do monday.",
+      "tools": {
+        "get_board_items_by_name": "Encontrar itens em um quadro.",
+        "get_board_schema": "Ler as colunas e grupos de um quadro.",
+        "create_item": "Criar um item.",
+        "change_item_column_values": "Atualizar as colunas de um item.",
+        "create_update": "Publicar uma atualização em um item."
+      }
+    },
+    "apollo": {
+      "tagline": "Prospecção de vendas e dados de contato",
+      "blurb": "Consulte e enriqueça contatos, registre chamadas e crie tarefas e negócios no Apollo.",
+      "tools": {
+        "apollo_contacts_search": "Pesquisar seus contatos.",
+        "apollo_people_match": "Enriquecer os dados de uma pessoa. Gasta créditos do Apollo.",
+        "apollo_contacts_create": "Criar um contato.",
+        "apollo_contacts_update": "Atualizar um contato.",
+        "apollo_phone_calls_create": "Registrar uma chamada.",
+        "apollo_tasks_create": "Criar uma tarefa.",
+        "apollo_deals_create": "Criar um negócio."
+      }
+    },
+    "zoho": {
+      "tagline": "CRM da suíte Zoho",
+      "blurb": "Leia e grave registros do Zoho CRM por um servidor que você configura no Zoho MCP.",
+      "note": "As chamadas de ferramenta usam seus créditos de API do Zoho.",
+      "fields": {
+        "url": { "label": "URL do servidor Zoho MCP", "hint": "Crie um servidor em mcp.zoho.com com as ferramentas do Zoho CRM e copie a URL. A URL contém a chave, então mantenha-a em sigilo." }
+      },
+      "tools": {
+        "Data Operations": "Criar, ler, atualizar e pesquisar registros em qualquer módulo.",
+        "Data Insights": "Perguntas somente leitura sobre os dados do CRM."
+      }
+    },
+    "calcom": {
+      "tagline": "Agendamento de código aberto",
+      "blurb": "Veja horários livres e marque, remarque ou cancele reuniões enquanto a pessoa está na linha.",
+      "tools": {
+        "get_event_types": "Listar os tipos de reunião que você oferece.",
+        "get_availability": "Encontrar horários livres.",
+        "create_booking": "Marcar uma reunião.",
+        "reschedule_booking": "Remarcar um agendamento.",
+        "cancel_booking": "Cancelar um agendamento.",
+        "get_bookings": "Encontrar os agendamentos de quem ligou."
+      }
+    },
+    "calendly": {
+      "tagline": "Links de agendamento de reuniões",
+      "blurb": "Veja horários disponíveis, marque um convidado em um horário ou envie um link de agendamento de uso único.",
+      "note": "Não há ferramenta para remarcar; o agente cancela e marca de novo.",
+      "tools": {
+        "event_types-list_event_types": "Listar seus tipos de evento.",
+        "event_types-list_event_type_available_times": "Encontrar horários disponíveis.",
+        "meetings-create_invitee": "Marcar um horário. Só nos planos pagos do Calendly.",
+        "meetings-list_events": "Listar eventos agendados.",
+        "meetings-cancel_event": "Cancelar um evento.",
+        "scheduling_links-create_single_use_scheduling_link": "Criar um link de agendamento de uso único."
+      }
+    },
+    "google-calendar": {
+      "tagline": "Agenda do Google Workspace",
+      "blurb": "Veja horários livres, sugira um horário e crie ou altere eventos no Google Agenda.",
+      "steps": {
+        "1": "Entre no Google Workspace Developer Preview Program. O servidor MCP do Agenda está em prévia.",
+        "2": "Em um projeto do Google Cloud, ative a Google Calendar API e a Calendar MCP API.",
+        "3": "Crie um cliente OAuth do tipo Aplicativo da Web e adicione a URL de redirecionamento abaixo.",
+        "4": "Copie o client id e o client secret para os campos abaixo."
+      },
+      "tools": {
+        "list_calendars": "Listar agendas.",
+        "list_events": "Listar eventos.",
+        "suggest_time": "Sugerir um horário livre.",
+        "create_event": "Criar um evento.",
+        "update_event": "Alterar um evento.",
+        "delete_event": "Excluir um evento."
+      }
+    },
+    "intercom": {
+      "tagline": "Mensagens com clientes e central de ajuda",
+      "blurb": "Encontre o cliente, leia as conversas e os artigos de ajuda e deixe uma nota interna.",
+      "note": "Workspaces da Austrália não são aceitos pelo servidor do Intercom.",
+      "regions": { "us": "EUA", "eu": "UE" },
+      "tools": {
+        "search_contacts": "Encontrar um cliente.",
+        "get_contact": "Ler um cliente.",
+        "search_conversations": "Pesquisar conversas.",
+        "get_conversation": "Ler uma conversa.",
+        "search_articles": "Pesquisar artigos de ajuda.",
+        "add_internal_note": "Deixar uma nota para a sua equipe."
+      }
+    },
+    "freshdesk": {
+      "tagline": "Chamados de suporte ao cliente",
+      "blurb": "Encontre o contato, leia os chamados dele e abra, atualize ou responda a um chamado.",
+      "note": "O Freshdesk limita as ações MCP de acordo com o plano.",
+      "help": "Use a chave de API de um atendente que consiga ver os chamados com que o agente de telefone deve trabalhar.",
+      "fields": {
+        "subdomain": { "label": "Subdomínio do Freshdesk", "hint": "A parte antes de .freshdesk.com." },
+        "key": { "label": "Chave de API", "hint": "Configurações do perfil, depois Ver chave de API." }
+      },
+      "tools": {
+        "fetchContactAutocomplete": "Encontrar um contato.",
+        "fetchContact": "Ler um contato.",
+        "fetchSearchTickets": "Pesquisar chamados.",
+        "fetchTicket": "Ler um chamado.",
+        "createTicket": "Abrir um chamado.",
+        "updateTicket": "Atualizar um chamado.",
+        "createTicketNote": "Adicionar uma nota."
+      }
+    },
+    "helpscout": {
+      "tagline": "Caixa de entrada compartilhada e central de ajuda",
+      "blurb": "Leia as conversas do cliente e os seus artigos do Docs. Somente leitura.",
+      "note": "Precisa de um plano Standard, Plus ou Pro. O servidor não consegue criar chamados nem notas.",
+      "tools": {
+        "Conversations": "Pesquisar e ler conversas.",
+        "Customers": "Encontrar e ler clientes.",
+        "Docs": "Pesquisar artigos de ajuda."
+      }
+    },
+    "gorgias": {
+      "tagline": "Central de atendimento para lojas virtuais",
+      "blurb": "Leia chamados e clientes, responda e adicione notas internas no Gorgias.",
+      "tools": {
+        "Tickets": "Ler chamados, responder e definir status e prioridade.",
+        "Customers": "Encontrar e ler clientes.",
+        "Help center": "Pesquisar artigos."
+      }
+    },
+    "stripe": {
+      "tagline": "Pagamentos online e cobrança",
+      "blurb": "Consulte clientes, faturas e assinaturas e crie um link de pagamento para enviar a quem ligou.",
+      "note": "O modo real ou de teste é escolhido na tela de login do Stripe. Reembolsos aguardam a aprovação de alguém no Stripe.",
+      "tools": {
+        "stripe_api_search": "Encontrar a chamada de API para uma tarefa.",
+        "stripe_api_read": "Ler clientes, cobranças, faturas e assinaturas.",
+        "stripe_api_write": "Criar um link de pagamento, fatura ou reembolso.",
+        "get_stripe_account_info": "Qual conta está conectada.",
+        "search_stripe_documentation": "Pesquisar na documentação do Stripe."
+      }
+    },
+    "paypal": {
+      "tagline": "Pagamentos, faturas e checkout",
+      "blurb": "Crie e envie faturas, consulte transações e pedidos e verifique disputas.",
+      "regions": { "live": "Produção", "sandbox": "Sandbox" },
+      "tools": {
+        "create_invoice": "Criar uma fatura.",
+        "list_invoices": "Listar faturas.",
+        "create_order": "Criar um pedido.",
+        "list_transactions": "Listar transações.",
+        "list_disputes": "Listar disputas."
+      }
+    },
+    "razorpay": {
+      "tagline": "Pagamentos na Índia, com UPI",
+      "blurb": "Crie e envie links de pagamento, inclusive UPI, e consulte pagamentos, pedidos e reembolsos.",
+      "note": "Não é possível fazer reembolsos pelo servidor hospedado do Razorpay.",
+      "help": "Gere uma chave de API no Dashboard do Razorpay em Account & Settings, depois API keys. Chaves de teste também funcionam.",
+      "fields": {
+        "keyId": { "label": "Key id" },
+        "keySecret": { "label": "Key secret" }
+      },
+      "tools": {
+        "create_payment_link": "Criar um link de pagamento.",
+        "create_payment_link_upi": "Criar um link de pagamento UPI.",
+        "send_payment_link": "Enviar um link por SMS ou e-mail.",
+        "fetch_payment": "Ler um pagamento.",
+        "fetch_order": "Ler um pedido.",
+        "fetch_refund": "Ler um reembolso."
+      }
+    },
+    "dodopayments": {
+      "tagline": "Pagamentos e cobrança para software",
+      "blurb": "Crie checkouts e links de pagamento e consulte clientes e pagamentos no Dodo Payments.",
+      "note": "A tela de login do Dodo pede sua chave de API e o modo de teste ou produção. A ferramenta execute pode fazer tudo o que a sua chave permite, inclusive reembolsos, então só ative se tiver certeza.",
+      "tools": {
+        "search_docs": "Encontrar a chamada do SDK do Dodo para uma tarefa.",
+        "execute": "Executar código no SDK do Dodo: checkouts, links de pagamento, clientes, reembolsos."
+      }
+    },
+    "klaviyo": {
+      "tagline": "Marketing por e-mail e SMS",
+      "blurb": "Encontre ou atualize um perfil, inscreva quem ligou e adicione a pessoa a uma lista.",
+      "note": "Quem conectar precisa ser Owner, Admin ou Manager no Klaviyo.",
+      "tools": {
+        "get_profiles": "Encontrar um perfil.",
+        "create_or_update_profile": "Criar ou atualizar um perfil.",
+        "subscribe_profile_to_marketing": "Inscrever um perfil.",
+        "add_profiles_to_list": "Adicionar um perfil a uma lista.",
+        "get_coupon_codes": "Ler códigos de cupom."
+      }
+    },
+    "slack": {
+      "tagline": "Chat de equipe e canais",
+      "blurb": "Publique uma mensagem em um canal ou para uma pessoa quando uma chamada precisar de um humano, e pesquise no seu workspace.",
+      "steps": {
+        "1": "Em api.slack.com/apps, crie um app no seu workspace. O Slack só permite que apps internos ou do diretório usem MCP.",
+        "2": "Em OAuth & Permissions, adicione a URL de redirecionamento abaixo e os escopos de token de usuário de que o agente precisa, como chat:write e search:read.public.",
+        "3": "Copie o client id e o client secret do app para os campos abaixo. Um administrador do workspace pode precisar aprovar."
+      },
+      "tools": {
+        "slack_send_message": "Publicar uma mensagem.",
+        "slack_search_public": "Pesquisar canais públicos.",
+        "slack_search_users": "Encontrar uma pessoa.",
+        "slack_search_channels": "Encontrar um canal.",
+        "slack_read_channel": "Ler um canal."
+      }
+    },
+    "notion": {
+      "tagline": "Documentos, wikis e bancos de dados",
+      "blurb": "Pesquise respostas nas suas páginas e bancos de dados e adicione páginas ou linhas.",
+      "tools": {
+        "notion-search": "Pesquisar no workspace.",
+        "notion-fetch": "Ler uma página ou banco de dados.",
+        "notion-query-data-sources": "Consultar um banco de dados.",
+        "notion-create-pages": "Adicionar páginas ou linhas ao banco de dados.",
+        "notion-update-page": "Atualizar uma página."
+      }
+    },
+    "linear": {
+      "tagline": "Gestão de tarefas para equipes de produto",
+      "blurb": "Abra uma tarefa a partir de uma chamada ou verifique o status de uma existente.",
+      "tools": {
+        "list_issues": "Encontrar tarefas.",
+        "get_issue": "Ler uma tarefa.",
+        "save_issue": "Criar ou atualizar uma tarefa.",
+        "create_comment": "Comentar em uma tarefa."
+      }
+    },
+    "clickup": {
+      "tagline": "Tarefas, documentos e projetos",
+      "blurb": "Crie e atualize tarefas e pesquise no seu workspace.",
+      "tools": {
+        "Search Workspace": "Pesquisar tarefas e documentos.",
+        "Create Task": "Criar uma tarefa.",
+        "Update Task": "Atualizar uma tarefa.",
+        "Create Task Comment": "Comentar em uma tarefa."
+      }
+    },
+    "airtable": {
+      "tagline": "Bancos de dados em formato de planilha",
+      "blurb": "Consulte e adicione registros nas suas bases: pedidos, reservas, estoque, o que você guardar lá.",
+      "tools": {
+        "list_bases": "Listar bases.",
+        "search_records": "Pesquisar registros.",
+        "list_records_for_table": "Ler os registros de uma tabela.",
+        "create_records_for_table": "Adicionar registros."
+      }
+    },
+    "asana": {
+      "tagline": "Tarefas e projetos da equipe",
+      "blurb": "Crie tarefas de acompanhamento a partir de uma chamada e verifique as existentes.",
+      "steps": {
+        "1": "No console de desenvolvedor do Asana, crie um app MCP.",
+        "2": "Adicione a URL de redirecionamento abaixo e defina a distribuição para os workspaces que vão usá-lo.",
+        "3": "Copie o client id e o client secret para os campos abaixo."
+      },
+      "tools": {
+        "search_tasks": "Pesquisar tarefas.",
+        "get_tasks": "Ler tarefas.",
+        "create_tasks": "Criar tarefas.",
+        "update_tasks": "Atualizar tarefas.",
+        "add_comment": "Comentar em uma tarefa."
+      }
+    },
+    "todoist": {
+      "tagline": "Listas de tarefas",
+      "blurb": "Adicione uma tarefa a partir de uma chamada ou veja o que está para vencer.",
+      "tools": {
+        "add-tasks": "Adicionar tarefas.",
+        "find-tasks": "Encontrar tarefas.",
+        "find-tasks-by-date": "O que vence em um dia.",
+        "complete-tasks": "Concluir tarefas."
+      }
+    },
+    "zapier": {
+      "tagline": "Conecta milhares de apps",
+      "blurb": "Acesse os apps que você usa pelo Zapier: as ações que você ativar no Zapier viram ferramentas.",
+      "note": "Cada chamada de ferramenta custa 2 tarefas do Zapier. Escolha as ações no Zapier e depois atualize as ferramentas aqui.",
+      "tools": {
+        "Your Zapier actions": "Cada ação que você ativar no Zapier MCP, como “Criar linha no Google Planilhas”."
+      }
+    },
+    "make": {
+      "tagline": "Automação visual de fluxos de trabalho",
+      "blurb": "Execute seus cenários do Make como ferramentas: cada cenário ativo e sob demanda vira uma ferramenta.",
+      "note": "Um cenário precisa responder em até 25 segundos para ser útil numa chamada; o Make mantém os mais longos rodando em segundo plano.",
+      "tools": {
+        "Your scenarios": "Cada cenário ativo configurado para rodar sob demanda."
+      }
+    },
+    "n8n": {
+      "tagline": "Automação de fluxos de trabalho de código aberto",
+      "blurb": "Execute seus workflows do n8n e leia as tabelas de dados dele, no n8n Cloud ou na sua própria instância.",
+      "help": "Ative o Instance-level MCP nas configurações do n8n, crie um token de acesso lá e exponha os workflows que o agente pode executar.",
+      "fields": {
+        "instance": { "label": "Endereço do n8n", "hint": "Em Settings, depois Instance-level MCP, aparece a URL completa." },
+        "token": { "label": "Token de acesso MCP" }
+      },
+      "tools": {
+        "search_workflows": "Encontrar workflows.",
+        "execute_workflow": "Executar um workflow.",
+        "get_workflow_execution": "Ler o resultado de uma execução.",
+        "query_data_table": "Ler uma tabela de dados.",
+        "insert_data_table_records": "Adicionar linhas a uma tabela de dados."
+      }
+    },
+    "home-assistant": {
+      "tagline": "Controle de casa inteligente",
+      "blurb": "Verifique sensores e o termostato e ligue ou desligue luzes e dispositivos em uma casa ou imóvel com Home Assistant.",
+      "note": "O identificador de chamadas pode ser falsificado e quem liga pode tentar convencer o agente a fazer coisas. Não exponha fechaduras, alarmes ou portões de garagem a assistentes de voz, e só ative as ferramentas que alteram dispositivos para um agente que confirma com quem está falando. Inicialmente só a ferramenta de leitura vem ativada.",
+      "help": "Adicione antes a integração Model Context Protocol Server no Home Assistant. O agente só vê os dispositivos que você expõe a assistentes de voz (Configurações, depois Assistentes de voz, depois Expor).",
+      "fields": {
+        "instance": { "label": "Endereço do Home Assistant", "hint": "O endereço https público. O Home Assistant Cloud dá um para cada instância; um endereço local como homeassistant.local não pode ser acessado." },
+        "token": { "label": "Token de acesso de longa duração", "hint": "Seu perfil no Home Assistant, depois Segurança, depois Tokens de acesso de longa duração." }
+      },
+      "tools": {
+        "GetLiveContext": "Ler o estado atual dos dispositivos e sensores expostos.",
+        "HassTurnOn": "Ligar um dispositivo ou ambiente.",
+        "HassTurnOff": "Desligar um dispositivo ou ambiente.",
+        "HassLightSet": "Ajustar o brilho ou a cor de uma luz.",
+        "HassClimateSetTemperature": "Ajustar o termostato."
+      }
+    },
+    "exa": {
+      "tagline": "Pesquisa na web para IA",
+      "blurb": "Pesquise na web e leia uma página quando quem ligou perguntar algo que o seu prompt não cobre.",
+      "note": "Usa o plano gratuito do Exa, que tem limite de uso. Não precisa de conta.",
+      "tools": {
+        "web_search_exa": "Pesquisar na web.",
+        "web_fetch_exa": "Ler uma página da web."
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "title": "Notificações",
+  "bell": "Notificações",
+  "bellUnread": "{count, plural, one {Notificações, # não lida} other {Notificações, # não lidas}}",
+  "markAll": "Marcar todas como lidas",
+  "unread": "Não lidas",
+  "empty": "Nada por aqui ainda. Agendamentos, novos leads e novidades da conta vão aparecer aqui.",
+  "loadFailed": "Não foi possível carregar suas notificações.",
+  "retry": "Tentar novamente",
+  "older": "Mostrar mais antigas",
+  "settings": "Configurações de notificação",
+  "someone": "Alguém",
+  "usage": {
+    "calls": "chamadas",
+    "whatsapp": "mensagens de WhatsApp"
+  },
+  "types": {
+    "appointmentBooked": "{name} agendou um horário para {at}",
+    "appointmentCanceled": "O agendamento com {name} em {at} foi cancelado",
+    "appointmentReminder": "Em breve: {name}, {at}",
+    "leadCreated": "Novo lead: {name}",
+    "leadQualified": "{score, plural, =0 {Lead qualificado: {name}} other {Lead qualificado: {name} (nota #)}}",
+    "campaignCompleted": "Campanha concluída: {name}",
+    "transferFailed": "Não foi possível transferir uma pessoa para {name}",
+    "whatsappDisconnected": "O número de WhatsApp {name} está desconectado. {reason}",
+    "inboundCall": "Chamada recebida de {name}",
+    "callCompleted": "Chamada encerrada: {name}",
+    "supportReply": "O suporte respondeu a \"{subject}\"",
+    "paymentReceived": "Pagamento de {amount} recebido. Seu plano {plan} está ativo até {at}",
+    "planExpiring": "{days, plural, one {Seu plano {plan} termina em menos de um dia} other {Seu plano {plan} termina em # dias}}",
+    "planExpired": "Seu plano {plan} terminou. Agora você está nos limites gratuitos",
+    "usageLimit": "{state, select, full {Você usou todas as {limit} {what} deste mês} other {Você usou {used} de {limit} {what} neste mês}}",
+    "adminSignup": "Novo cliente: {name} ({email})",
+    "adminTicket": "Novo chamado de suporte de {name}: {subject}",
+    "adminTicketReply": "{name} respondeu a \"{subject}\"",
+    "adminPurchase": "{name} pagou {amount} pelo plano {plan}",
+    "other": "Nova atividade na sua conta"
+  },
+  "preferences": {
+    "title": "No aplicativo",
+    "description": "Escolha sobre o que o sino no topo da página vai avisar.",
+    "always": "Mensagens de plano, pagamento e suporte sempre aparecem.",
+    "saved": "Salvo",
+    "saveFailed": "Não foi possível salvar. Tente novamente.",
+    "loadFailed": "Não foi possível carregar suas configurações de notificação. Atualize a página para tentar novamente.",
+    "minutes": "{count} minutos antes",
+    "hours": "{count, plural, one {# hora antes} other {# horas antes}}",
+    "days": "{count, plural, one {# dia antes} other {# dias antes}}",
+    "events": {
+      "appointmentBooked": {
+        "label": "Agendamento realizado",
+        "desc": "Um agente ou visitante agendou um horário"
+      },
+      "appointmentCanceled": {
+        "label": "Agendamento cancelado",
+        "desc": "Um horário agendado foi cancelado"
+      },
+      "leadCreated": {
+        "label": "Novo lead",
+        "desc": "Alguém novo ligou, escreveu ou preencheu um formulário"
+      },
+      "leadQualified": {
+        "label": "Lead qualificado",
+        "desc": "A IA marcou um lead como qualificado"
+      },
+      "campaignCompleted": {
+        "label": "Campanha concluída",
+        "desc": "Todos os leads de uma campanha receberam ligação"
+      },
+      "transferFailed": {
+        "label": "Falha na transferência",
+        "desc": "Uma pessoa não conseguiu falar com um atendente"
+      },
+      "whatsappDisconnected": {
+        "label": "WhatsApp desconectado",
+        "desc": "Um número parou de responder"
+      },
+      "inboundCall": {
+        "label": "Chamada recebida",
+        "desc": "Toda chamada que chega"
+      },
+      "callCompleted": {
+        "label": "Chamada encerrada",
+        "desc": "Toda chamada que termina"
+      }
+    }
+  },
+  "reminders": {
+    "title": "Lembretes de agendamento",
+    "description": "Seja avisado antes de um agendamento começar e lembre seus clientes por e-mail.",
+    "noMail": "Esta plataforma ainda não consegue enviar e-mails, então por enquanto só o lembrete no aplicativo funciona.",
+    "bell": "Me lembrar no aplicativo",
+    "bellHint": "Aparece no sino no topo da página.",
+    "email": "Me lembrar por e-mail",
+    "emailHint": "Vai para o e-mail de destino abaixo ou para o e-mail que você usa para entrar.",
+    "lead": "Quando me lembrar",
+    "client": "Lembrar meus clientes por e-mail",
+    "clientHint": "Enviado só para leads com e-mail cadastrado. As respostas deles chegam no seu e-mail de login.",
+    "clientLead": "Quando lembrar os clientes"
+  }
+}

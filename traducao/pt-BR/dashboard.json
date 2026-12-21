@@ -1,0 +1,30 @@
+{
+  "title": "Painel",
+  "newCampaign": "Nova campanha",
+  "overview": {
+    "title": "Visão geral",
+    "description": "Distribuição do volume de chamadas nos últimos 7 dias.",
+    "callsTooltip": "{count} chamadas"
+  },
+  "recentActivity": {
+    "title": "Atividade recente",
+    "description": "Interações recentes do sistema e respostas da rede.",
+    "systemEvent": "Evento do sistema",
+    "withAgent": "com {agent}",
+    "inbound": "Recebida",
+    "viewAllLogs": "Ver todos os registros"
+  },
+  "counts": {
+    "leads": "Leads",
+    "contacted": "{count} contatados",
+    "uncontacted": "{count} não contatados",
+    "manageLeads": "Gerenciar leads",
+    "agents": "Agentes de IA",
+    "configureAgents": "Configurar agentes",
+    "campaigns": "Campanhas",
+    "reviewCampaigns": "Ver campanhas"
+  },
+  "toast": {
+    "loadFailed": "Falha ao carregar as métricas do painel"
+  }
+}

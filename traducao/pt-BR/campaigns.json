@@ -1,0 +1,187 @@
+{
+  "title": "Campanhas",
+  "subtitle": "Organize e acompanhe suas campanhas de ligação",
+  "view": {
+    "cards": "Cartões",
+    "list": "Lista"
+  },
+  "status": {
+    "idle": "Parada",
+    "scheduled": "Agendada",
+    "running": "Em execução",
+    "completed": "Concluída",
+    "stopped": "Interrompida"
+  },
+  "card": {
+    "created": "Criada em {date}",
+    "agent": "Agente de IA",
+    "deletedAgent": "Agente excluído",
+    "totalLeads": "Total de leads",
+    "duplicateTitle": "Duplicar campanha",
+    "deleteTitle": "Excluir campanha",
+    "active": "Ativa",
+    "done": "Concluída",
+    "start": "Iniciar"
+  },
+  "table": {
+    "name": "Nome da campanha",
+    "agent": "Agente",
+    "leads": "Leads",
+    "status": "Status",
+    "createdAt": "Criada em",
+    "actions": "Ações",
+    "details": "Detalhes",
+    "duplicate": "Duplicar",
+    "delete": "Excluir"
+  },
+  "empty": {
+    "title": "Nenhuma campanha ainda",
+    "description": "Você ainda não criou nenhuma campanha. Crie a primeira para começar a falar com seus leads."
+  },
+  "selection": {
+    "count": "{count, plural, one {# campanha selecionada} other {# campanhas selecionadas}}",
+    "deselectAll": "Desmarcar todas",
+    "deleteSelected": "Excluir selecionadas"
+  },
+  "create": {
+    "trigger": "Criar campanha",
+    "title": "Criar nova campanha",
+    "description": "Configure uma nova campanha de ligações com um agente de IA e leads.",
+    "nameLabel": "Nome da campanha",
+    "namePlaceholder": "Campanha de vendas T1",
+    "agentLabel": "Selecionar agente",
+    "agentPlaceholder": "Escolha um agente",
+    "scheduleLater": "Agendar para depois",
+    "dateTimeLabel": "Data e hora",
+    "selectLeads": "Selecionar leads ({count} selecionados)",
+    "addByTag": "Adicionar por etiqueta",
+    "noTags": "Nenhuma etiqueta disponível",
+    "selectAll": "Selecionar todos",
+    "searchLeads": "Pesquisar leads...",
+    "noLeadsFound": "Nenhum lead encontrado",
+    "creating": "Criando...",
+    "callSettings": {
+      "title": "Configurações de chamada",
+      "maxConcurrentLabel": "Máximo de chamadas simultâneas",
+      "maxConcurrentHint": "Quantas chamadas esta campanha mantém chamando ou conectadas ao mesmo tempo. Deixe em branco para ligar para todos os leads de uma vez.",
+      "noLimit": "Sem limite",
+      "amdLabel": "Detecção de caixa postal",
+      "amdOff": "Desativada",
+      "amdHangup": "Desligar quando cair na caixa postal",
+      "amdVoicemail": "Deixar recado na caixa postal",
+      "amdHint": {
+        "off": "Toda chamada atendida vai para o agente.",
+        "hangup": "Chamadas atendidas pela caixa postal são encerradas na hora. As pessoas ouvem de 2 a 4 segundos de silêncio enquanto a chamada é verificada.",
+        "voicemail": "Quando a caixa postal atende, sua mensagem toca depois do sinal e a chamada é encerrada. As pessoas ouvem de 2 a 4 segundos de silêncio enquanto a chamada é verificada."
+      },
+      "voicemailTitle": "Mensagem para a caixa postal",
+      "upload": "Enviar áudio",
+      "uploading": "Enviando...",
+      "record": "Gravar",
+      "stopRecording": "Parar ({seconds}s / {max}s)",
+      "remove": "Remover",
+      "voicemailHint": "MP3, WAV, M4A, OGG ou WebM, com até 60 segundos e 5 MB.",
+      "uploadFailed": "Não foi possível enviar a mensagem da caixa postal",
+      "recordUnsupported": "Este navegador não consegue gravar áudio. Envie um arquivo.",
+      "micDenied": "O acesso ao microfone foi bloqueado. Permita no navegador ou envie um arquivo."
+    }
+  },
+  "toast": {
+    "loadFailed": "Falha ao carregar as campanhas",
+    "noProvider": "Nenhum provedor de chamadas configurado. Configure o Twilio ou um tronco SIP em Configurações.",
+    "missingKeys": "Faltam as chaves do Deepgram ou do modelo. As chamadas podem falhar.",
+    "started": "Campanha iniciada com sucesso",
+    "startFailed": "Falha ao iniciar a campanha",
+    "duplicated": "Campanha duplicada",
+    "duplicateFailed": "Falha ao duplicar a campanha",
+    "deleted": "Campanha excluída com sucesso",
+    "deleteFailed": "Falha ao excluir a campanha",
+    "bulkDeleted": "Campanhas excluídas com sucesso",
+    "bulkDeleteFailed": "Falha ao excluir as campanhas",
+    "loadDataFailed": "Falha ao carregar os dados iniciais",
+    "selectAgent": "Selecione um agente",
+    "selectLead": "Selecione pelo menos um lead",
+    "statsFailed": "Falha ao carregar as estatísticas da campanha",
+    "sequenceStarted": "Sequência da campanha iniciada",
+    "stopping": "Interrompendo a campanha...",
+    "stopped": "Campanha interrompida com sucesso",
+    "stopFailed": "Falha ao interromper a campanha",
+    "voicemailMissing": "Adicione uma mensagem para a caixa postal ou escolha outra opção de detecção."
+  },
+  "detail": {
+    "createdOn": "Criada em {date}",
+    "stop": "Interromper campanha",
+    "scheduledFor": "Agendada para {date}",
+    "start": "Iniciar campanha",
+    "totalLeads": "Total de leads",
+    "completed": "Concluídas",
+    "avgDuration": "Duração média",
+    "successRate": "Taxa de sucesso",
+    "tabs": {
+      "activity": "Atividade ao vivo",
+      "leads": "Leads da campanha",
+      "agent": "Detalhes do agente"
+    },
+    "activity": {
+      "title": "Operações ativas",
+      "description": "Status de execução e progresso em tempo real",
+      "activeCall": "Chamada ativa",
+      "status": "Status",
+      "talking": "Conversando",
+      "ringing": "Chamando",
+      "queued": "Na fila",
+      "queue": "Fila",
+      "live": "AO VIVO",
+      "emptyTitle": "Nenhuma operação ativa",
+      "emptyDescription": "Inicie a campanha para ver a atividade em tempo real",
+      "completion": "Progresso total da campanha",
+      "processed": "{count} contatos processados",
+      "remaining": "{count} restantes",
+      "linesInUse": "{count} de {max} linhas em uso"
+    },
+    "summary": {
+      "title": "Resumo da sessão",
+      "description": "Principais métricas da execução atual",
+      "handledBy": "Atendida por",
+      "voiceEngine": "Motor de voz",
+      "elevenLabs": "ElevenLabs AI",
+      "standard": "Padrão",
+      "personaVoice": "Voz do agente",
+      "totalCalls": "Total de chamadas",
+      "avgPulse": "Ritmo médio",
+      "maxConcurrent": "Máximo de chamadas simultâneas",
+      "noLimit": "Sem limite",
+      "amd": "Caixas postais",
+      "amdOff": "Não detectadas",
+      "amdMode": {
+        "hangup": "Desligar",
+        "voicemail": "Deixar recado"
+      },
+      "machinesTerm": "Atendidas pela caixa postal",
+      "voicemailsLeft": "Recados deixados",
+      "voicemailMessage": "Mensagem da caixa postal"
+    },
+    "contacts": {
+      "title": "Lista de contatos",
+      "description": "Lista completa de todos os leads que participam desta campanha",
+      "totalTargets": "{count} CONTATOS NO TOTAL",
+      "leadProfile": "Perfil do lead",
+      "executionStatus": "Status da execução",
+      "callMetrics": "Métricas da chamada",
+      "waiting": "AGUARDANDO...",
+      "amd": {
+        "hung_up": "Caixa postal · desligou",
+        "voicemail_left": "Recado deixado",
+        "voicemail_failed": "Falha ao deixar recado"
+      }
+    },
+    "agent": {
+      "title": "Configuração do agente",
+      "description": "Detalhes do agente de IA que atende esta campanha",
+      "selected": "Agente selecionado",
+      "openingMessage": "Mensagem de abertura",
+      "instructions": "Instruções da IA",
+      "instructionsHint": "As instruções de comportamento e a base de conhecimento do agente"
+    }
+  }
+}
