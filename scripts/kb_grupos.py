@@ -15,9 +15,11 @@ BIG, SMALL = 150, 20
 
 def so_indice(resp):
     """Resposta que é só a lista de subpáginas (índice): não ajuda a IA."""
-    ls = [l.strip() for l in resp.splitlines() if l.strip()]
-    itens = [l for l in ls if l.startswith(("- ", "1", "2", "3", "4", "5", "6", "7", "8", "9"))]
-    return len(ls) >= 4 and len(itens) >= len(ls) - 1 and all(len(l.split()) <= 9 for l in itens)
+    ls = [l.strip().lstrip("-0123456789. ").strip() for l in resp.splitlines() if l.strip()]
+    if len(ls) < 4:
+        return False
+    curtas = [l for l in ls if len(l.split()) <= 12 and not l.endswith((".", ":", ";", "!", "?"))]
+    return len(curtas) >= 0.85 * len(ls)
 
 
 rows = [r for r in json.load(open(SRC, encoding="utf-8")) if not so_indice(r["resposta"])]

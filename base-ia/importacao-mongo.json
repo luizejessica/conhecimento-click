@@ -1,175 +1,5 @@
 [
  {
-  "nome": "webPosto - WP Retaguarda - Geral",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 41 perguntas.",
-  "faqs": [
-   {
-    "pergunta": "Como fazer o cadastros?",
-    "resposta": "Administradoras\nAlteração de CST dos combustíveis com tributação monofásica\nAlteração do cadastro de tributos do Gás Natural Veicular (GNV) para clientes do ES\nCadastro de Cartões de Compras\nCadastro de Centro de Custo\nCadastro de CFOP\nCadastro de Clientes\nCadastro de Contas\nCadastro de Fornecedor\nCadastro de Funções e Funcionários\n- Visão Geral das Permissões do cadastro de Função\nCadastro de Imagens\nCadastro de PDV\nCadastro e configuração de Tributos\nCliente não Identificado\nComissão\nConfigurações de Contas Bancárias\n- Banco Banestes (CNAB 400)\n- Banco Banrisul (CNAB 240)\n- Banco Bradesco (CNAB 400 e API)\n- Banco Cooperativo Sicredi S.A (CNAB 400)\n- Banco Cresol (API)\n- Banco do Brasil (Arquivo CNAB 240 e 400 e via API)\n- Banco Inter (API)\n- Banco Nordeste (CNAB 400)\n- Banco Safra (CNAB 400)\n- Banco Santander (CNAB 400) e via API\n- Boleto de Cobrança do Banco Sicredi (API)\n- Caixa Econômica Federal (CNAB 240)\n- Conversão do certificado.pfx para.crt e.key\n- Itaú Unibanco (CNAB 400 e API)\n- Sicoob (CNAB 240 e 400, e via API)\nConfigurações para destacar o crédito de ICMS-ST nas observações complementares geradas da NFe\nCotação de Preços\nEstoque\n- Contagem PDV - Lista de contagem de estoque no fechamento de caixa\nEtiquetas\nFaturamento (Clientes)\nFidelidade\nFluxo de aprovação de cadastros\nGrupo Meta\nGrupos de Produto\nPerfil, Permissões, Usuários e Dispositivos\nPremiação e Brindes\nProdutos\n- Como cadastrar produtos do tipo Kit (Insumo Variável e Fixo)\n- Formas de venda do Arla 32 e cadastros no webPosto\n- Orientações cadastrais para filiais localizadas no estado do Espírito Santo (ES)\n- Pré-Cadastro\n- Produtos - Obrigatoriedade da Classificação Tributária CBS/IBS\nRegra de Preço\n- Promoção\nRegras de validação para os estados de SP NT 2019.001 v1.70 em Produção 06/04/2026\nTipo de Arquivo"
-   },
-   {
-    "pergunta": "O que é «Movimentos» e como funciona?",
-    "resposta": "- Não consegue localizar sua nota?\n- Data de Entrada maior que a Data da Coleta\n- Integração com a NFast"
-   },
-   {
-    "pergunta": "Como funciona «Nota Fiscal de Saída» em «Movimentos»?",
-    "resposta": "- Nota de Devolução\n- Nota de Estorno\n- Nota Fiscal Complementar\n- Movimentação de Estoque de Combustível via Nota de Saída no Retaguarda"
-   },
-   {
-    "pergunta": "Como funciona «Nota de Serviço» em «Movimentos»?",
-    "resposta": "- NFS-e - Parâmetros CBS e IBS (Reforma Tributária)"
-   },
-   {
-    "pergunta": "Como funciona «Produção de Produtos» em «Movimentos»?",
-    "resposta": "- Ficha Técnica do Produto\n- Produção de Produto\n- Painel de Produção"
-   },
-   {
-    "pergunta": "Como funciona «webContagem» em «Movimentos»?",
-    "resposta": "- FairFax\n- AT&M\n- AVERBEPORTO"
-   },
-   {
-    "pergunta": "Como funciona «Créditos» em «Financeiro»?",
-    "resposta": "- Vale de Cliente\n  - Vale de Cliente - Bloqueio de alteração com movimentação financeira\n- Vale de Cliente Pré Pago\n- Cupom de Desconto\n- Vale de Funcionário\n- Nota de Empenho"
-   },
-   {
-    "pergunta": "Como funciona «Fechamento de Caixa» em «Financeiro»?",
-    "resposta": "- Desconsolidar ou Consolidar sem modificar o Financeiro\n- Recebimento em Caixa Administrativo\n  - Caso apareça a mensagem \"Usuário não possui permissão para efetuar recebimentos fora de caixas administrativos\"\n- Relatório de Advertência no Fechamento de Caixa e campo Diferença\n- Configurar Plano de Contas para Fundo de Caixa em Transações Financeiras"
-   },
-   {
-    "pergunta": "Como funciona «Controle Bancário» em «Financeiro»?",
-    "resposta": "- Movimento de Conta\n- Importação de Extrato OFX e Conciliação por Movimento de Conta\n- Fluxo de Caixa\n- Transferências\n- Ordem de Pagamento\n  - Ordem de Pagamento - Converter em Título a Pagar"
-   },
-   {
-    "pergunta": "O que mostra o relatório «Relatórios» e como gerá-lo?",
-    "resposta": "Guia Completo de Relatórios\nComo utilizar a tela de Relatórios\nRelatórios (Clientes)\n- Aniversariantes\n- Análise de Consumo\n- Clientes Suspensos (Relatório)\n- Curva ABC de Clientes (Relatório)\n- Dados Cadastrais (Relatório)\n- Frequência de Consumo (Relatório)\n- Histórico Financeiro de Cliente (Relatório)\n- Histórico de Consumo\n- Limite de Clientes (Relatório)\n- Histórico de Tabela de Preço (Relatório)\n- Relação de Motoristas (Relatório)\n- Relação de Veículos (Relatório)\n- Preços Especiais (Relatório)\n- Prazo de Clientes (Relatório)\n- Premiação (Relatório)\n- Relação de Cliente (Relatório)\nRelatórios (Estoque)\n- Alteração de Custo (Relatório)\n- Análise de Kits\n- Auditoria de Abastecimento (Relatório)\n- Auditoria de Aferições\n- Comparativo de Vendas x Contagem\n- Composição de Kits\n- Curva ABC de Produtos\n- Movimentação de Produto por Período\n- Produto (Relatório)\n- Produtos com Validade\n- Registro de Entradas (Relatório)\n- Registro de Saídas (Relatório)\n- Entrada de Mercadorias (Relatório)\n- Entrada e Saída de Mercadoria\n- Histórico de Movimentação de Produto\n- Relação de Estoque\n- Resumo de Estoque\n- Saldo de produtos por Estoque\n- Sugestão de Compra de Combustíveis\n- Sugestão de Compras Produtos\n- Troca de Preço (Relatório)\n- Mapa Resumo\n- Reposição de Estoque (Relatório)\n- Resultado Operacional (Relatório)\n- Resumo de Estoque (Relatório)\n  - Resumo de Estoque: Saída por Custo/Venda e custo do combustível pelo LMC\n- Saldo de Combustível (Relatório)\n- Saída de Mercadorias (Relatório)\n- Relação de estoque (Relatório)\n- Inventário com Custo Contábil (Relatório)\nRelatórios (Etiquetas)\n- Percentual Etanol/Gasolina (Relatório)\nRelatórios (Fechamento de Caixa)\n- Caixa Geral\n- Cartão no caixa (Relatório)\n- Cheque troco (Relatório)\n- Cheque no caixa (Relatório)\n- Despesa no caixa (Relatório)\n- Diferença de Encerrantes\n- Movimento no Caixa (Relatório)\n- Nota no caixa (Relatório)\n- Operações PDV (Relatório)\n- Prestação de Contas (Relatório)\n- Reajustes de Caixa (Relatório)\n- Sangria (Relatório)\n- Situação de Caixas\n- Sobras e Faltas de Caixa (Relatório)\n- Suprimento (Relatório)\n- Valores Apresentados\nRelatórios Financeiros\n- Adiantamento de Fornecedores (Relatório)\n- Análise Econômica e Financeira\n- Balanço Geral\n- Cartão a Pagar (Relatório)\n- Cheques\n- Contas a Receber com Histórico de Vendas\n- Demonstrativo de Resultados\n  - Apuração de Regime de Caixa x Competência\n- Depósito x Caixa\n- Despesas (Relatório)\n- Dinheiro, Receber, Pagar e Banco"
-   },
-   {
-    "pergunta": "O que é «Configurações» e como funciona?",
-    "resposta": "- Cliente\n- Fornecedor\n- Usuário\n- Produtos (Configurações)\n- Centro de Custo\n- Clonar Filial\n- Plano de Contas Contábil (Configurações)\n- Mapeamento de Operações\n- Produto Sorteio\n- Mapa de Pista\n  - Bicos\n  - Procedimentos para troca de combustível no Tanque, troca de Bomba e de Bico\n- Régua\n- Cadastro de Cartão Identfid\n- POS\n- Transações Financeiras\n- Configuração EDI\n- Notificações\n- Vendas\n- Tanques\n- Alterar Série da NFe\n- Instalar Capicom\n- Painéis Digitais\n- Instalação e Configuração de Comandas para Restaurantes\n- Como Instalar e Exportar um Certificado Digital A1\n- Configuração de e-mail em Filial\n- Dashboard (Retaguarda)\n- Configuração de Conciliação\n- Painel Fixado dos Preços de Combustíveis\n- Unidades de Medidas\n- Guia de Prazos, Regras de Preço, Promoções e Fidelização"
-   },
-   {
-    "pergunta": "O que é «Administração» e como funciona?",
-    "resposta": "- Como gerar o Certificado Digital e a Secret Key para o Banco Itaú e Configurar a Conta no webPosto\n- Alterar Senha\n- Auditoria\n- Configurações de Rede\n  - Cadastro (Rede)\n  - Dados (Rede)\n  - Financeiro (Rede)\n  - Ordem de filial (Rede)\n  - Fiscal (Rede)\n- Filial\n  - Dados Básicos (Filial)\n  - Financeiro (Parâmetros)\n  - Fechamento de Caixa (Parâmetros)\n  - LMC/LMP (Filial)\n  - Faturamento/NFe (Filial)\n  - Cadastros (Filial)\n  - NFSe (Filial)\n  - TRR (Filial)\n  - Parâmetros Fiscais (Filial)\n  - Nota Entrada (Filial)\n  - Parâmetros e funcionamento do Cálculo de Custo de Mercadoria Vendida (CMV)\n  - Orçamento (Filial)\n  - PDV (Filial)\n  - Filial - Logomarca: regras de envio (PNG, 300x100, 2 MB) e atualização do MD5\n- Tooltips (Filial)\n- Bloquear Período\n- Cadastro do Contador\n  - Renovação de Certificado Digital e Nosso Certificado (Tipo A1)\n- Plano de Contas\n- Controle de Plano de Contas Gerencial\n- Ativo Imobilizado\n- Metas de Rede\n- WhatsApp (Envios)\n- WhatsApp - Notificação de desconexão por e-mail"
-   },
-   {
-    "pergunta": "O que é «Fiscal» e como funciona?",
-    "resposta": "- Simples Nacional, regras de preenchimento e comportamento dos campos no item da Nota Fiscal de Entrada\n- Gerar SPED Fiscal\n- Gerar o SPED Contribuições\n- Tabela CST x CSOSN\n- Plano de Contas Contábeis- Inventário\n- Sintegra\n- Escrituração\n- Movimento por ECF\n- Enviar Documentos\n- Informar Registro\n- Numeração da Nota Fiscal e a Rps\n- SIMP\n- SCANC\n- GIA\n- GIAM\n- DIF\n- Exportação Fortes Fiscal\n- Unificador SPED Fiscal\n- Unificar SPED Contribuições\n- Análise de Tributos\n- Painel de Integração (Fiscal)\n- Reforma Tributária\n- Registro Fiscal de Entrada\n- Tributos por CFOP\n- SPED Contribuições – Grid de Controle de Créditos PIS/PASEP e COFINS"
-   },
-   {
-    "pergunta": "O que é «Contábil» e como funciona?",
-    "resposta": "O conceito do módulo contábil é permitir ao contador a contabilização das informações fiscais e financeiras em tempo real sem a necessidade de solicitar estas informações periodicamente. Ou seja, para facilitar a rotina do contador, que ao realizar os cadastros da maneira correta, o seu dia a dia será apenas conferir as informações, não tendo mais a necessidade de realizar os lançamentos manualmente.\nAtenção! Para utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração.\nCadastros (Contábil)\n- Cadastro de Plano de Conta Contábil (Contábil)\n  - Estoque Contábil x Estoque Gerencial\n- Cadastro de Histórico Padrão (Contábil)\n- Cadastro de Mapeamento de Operação (Contábil)\n- Conta Contábil Referencial\nContabilização (Contábil)\n- Lançamento Contábil\n- Abertura e Encerramento (Contábil)\n- Implantação de Saldo (Contábil)\n- Bloquear Período (Contábil)\n- Exportar Dados (Contábil)\n- Hierarquia, Siglas de Lotes e Tipos de Documentos (Contábil)\n- Tipo Inclusão (Contábil)\n- Mapeamento na NF X Título x Revisão (Contábil)\n- Transferências (Contábil)\n- Títulos com e sem vínculo com nota (Contábil)\n- Lançamento de Despesa x Pagamento (Contábil)\nRelatórios > Contábil\n- Relatório > Plano de Contas Contábil\n  - Vínculo de conta contábil a um Plano de Contas Pai\n- Relatório > Balancete (Contábil)\n- Relatório > Razão Analítico (Contábil)\n- Relatório > Diário Geral (Contábil)\n- Relatório > Balanço (Contábil)\n  - Configurar Balanço Padrão\n- Relatório > DRE Contábil\n  - Configuração DRE Padrão\n- Relatório > Comparativo Banco e Contábil\n- Relatório > Demonstração de Fluxo de Caixa - DFC (Contábil)\n- Relatório > Plano de Contas Referencial (Contábil)\n- Relatório > Razão Cheque Troco (Contábil)\n- Relatório > Saldo Conta Contábil\nConciliação (Contábil)\n- Conciliação da conta Transitória do PDV\nSPED Contábil\n- SPED ECD\n- SPED ECF\nIntegrações (Contábil)\nConciliação Contábil (Contábil)\nContabilização (Contábil).\n- Notas de Entrada (Contábil)\n- Notas de Saída (Contábil)\n- Notas de Serviço (Contábil)\n- Caixas (Contábil)\n- Ctes (Contábil)\n- Cheques a Receber (Contábil)\n- Cheques a Pagar (Contábil)\n- Cartões a Receber (Contábil)\n- Cartões a Pagar (Contábil)\n- Títulos a Receber (Contábil)"
-   },
-   {
-    "pergunta": "O que é «TRR» e como funciona?",
-    "resposta": "Os TRR (Transportadores Revendedores Retalhistas) são empresas regulamentadas pela ANP, autorizadas a comercializar, transportar e revender produtos como óleo diesel, óleo lubrificante e graxa envasada. No WebPosto, disponibilizamos um módulo exclusivo para TRR dentro do sistema Retaguarda, que permite gerenciar veículos, motoristas, pedidos, alocação de pedidos e saídas. Além disso, filiais classificadas como TRR também podem aproveitar todas as funcionalidades financeiras, relatórios e demais utilidades oferecidas pelo Retaguarda do webPosto, garantindo uma gestão completa e integrada."
-   },
-   {
-    "pergunta": "Como funciona «Cadastros» em «TRR»?",
-    "resposta": "Antes de configurar o funcionamento do módulo TRR, é necessário realizar ajustes específicos nos cadastros. Durante o cadastro da filial no site de parceiros, deve-se definir o tipo como TRR. Essa etapa é de responsabilidade do suporte da Quality ou da empresa parceira (revenda de software).\nPara consultar o Código de Atividade Econômica clique aqui, consulte pelo CNPJ e copie apenas os 5 primeiros dígitos (somente números).\nPara obter as Tabelas de Códigos no site da ANP clique aqui.\nO Código de Operações de Perda e o Código de Operações de Sobra são obtidos através da Planilha de Operações X Campos pelo link https://csa.anp.gov.br/informacoes/simp."
-   },
-   {
-    "pergunta": "Como funciona «Cadastro de Cliente» em «TRR»?",
-    "resposta": "No Cadastro de Clientes, eno Cadastro de Fornecedores é necessário informar o Código de Instalação ANP (Tabela T008) e o Código de Atividade Econômica."
-   },
-   {
-    "pergunta": "Como funciona «Cadastro de Produtos» em «TRR»?",
-    "resposta": "No Cadastro de Produtos inserir o Código SCANC e selecionar o Código SEF SCANC, conforme as imagens abaixo. Estes códigos serão necessários para a geração do arquivo SCANC."
-   },
-   {
-    "pergunta": "Qual é o passo a passo de «TRR»?",
-    "resposta": "Para realizar o cadastro de um motorista acesso o menu TRR, Motoristas, em seguida clique em inserir, informe o nome do motorista e seu CPF, então basta salvar."
-   },
-   {
-    "pergunta": "Quais parâmetros são usados em «TRR»?",
-    "resposta": "Em Administração > Filial > TRR insira o Código de Instalação ANP (Tabela T008) e Código do Agente Regulado da ANP (Tabela T001). Para TRR’s que trabalham no modelo de Alocação Externa (Geração de Remessa e venda fora do estabelecimento) deverão ser configurados em Remessa/Retorno os CFOP’s e a Tributação. Também é necessário para gerar venda e Financeiro em Dinheiro a criação e associação de um PDV e um funcionário."
-   },
-   {
-    "pergunta": "Como funciona «Gerar Venda com Nota de saída emitida pelo Retaguarda» em «TRR»?",
-    "resposta": "Para gerar uma venda ao emitir uma NFe de saída pelo sistema de retaguarda, marque a opção “Gerar Venda com Nota de Saída emitida pelo Retaguarda” nos CFOPs desejados. Além disso, é necessário configurar o PDV e o funcionário padrão para a venda em Administração > Filial > TRR."
-   },
-   {
-    "pergunta": "Como funciona «Cadastro de Veículos» em «TRR»?",
-    "resposta": "Em TRR > Cadastros > Veículos\nClique em Veículos para cadastrar e gerenciar os veículos do TRR.\nPara cadastrar um novo Veículo clique em Inserir.\nAlgumas informações são obrigatórias como: Placa, Estado da Placa, Modelo, Tipo de Rodado, Tara (Kg), Proprietário, e no mínimo um compartimento.\nNa abaDocumentosé possível cadastrar os documentos e realizar um controle de Vencimentos.\nCaso queira não utilizar os veículos com a data do documento vencida, basta deixar a opção \"Permite usar Veículo com Data Vencida\" desmarcada, e quando foi alocar um pedido o aviso abaixo aparecerá:\nAgora partimos para a aba Motoristas,para incluir basta clicar em Inserir.\nPreencha o Nome do motorista e o CPFe marque a opção Ativo, e clique em Salvar."
-   },
-   {
-    "pergunta": "O que é «Pergunte ao WP (Inteligência Artificial webPosto)» e como funciona?",
-    "resposta": "No canto direito da tela principal do Retaguarda, você encontrará um ícone que leva ao Pergunte ao WP, a inteligência artificial do webPosto, pronta para esclarecer dúvidas sobre as operações no sistema.\n- O Pergunte ao WP não é um serviço de suporte técnico, nem um meio de comunicação para assistência técnica, não fornece informações que necessitem de acesso ao banco de dados do cliente, como volume de vendas, saldos de estoque (para isso existe o Comandos WP), a IA também não executa tarefas ou faz análises;\n- Esta IA é configurada para responder apenas perguntas relacionadas ao sistema webPosto."
-   },
-   {
-    "pergunta": "Como funciona «Comandos WP» em «Pergunte ao WP (Inteligência Artificial webPosto)»?",
-    "resposta": "“Comandos WP” são comandos predefinidos que podem ser utilizados no “Pergunte ao WP” para exibir informações do sistema. Os comandos podem ser digitados no campo de pesquisa, ou sendo selecionados no botão comandos.\nComandos:\n- #VD: Informação: Vendas do dia; Dados que serão exibidos: Relaciona as vendas do dia (data fiscal), Exibe os resultados de vendas de combustíveis e produtos. O “Total Acumulado” exibe o total vendido desde o 1º útil do mês.\n- #VPR: Informação: Vendas Produtos; Dados que serão exibidos: Exibe os resultados por Grupo, apenas dos produtos que não são combustíveis. O acumulado mostra o total vendido desde o 1º útil do mês\n- #VCB: Informação: Venda de Combustíveis; Dados que serão exibidos: Mostra o resultado de venda de combustíveis, baseado na data fiscal dia atual. O acumulado exibe as vendas realizadas desde o 1º dia útil do mês.\n- #ST: Informação: Saldo dos Tanques; Dados que serão exibidos: Exibe o saldo de combustíveis dos tanques igualmente ao Dashboard\n- #LIT: Informação: Litragem; Dados que serão exibidos: Mostra a litragem de cobustíveis comercializados com data fiscal do dia. O acumulado exibe a litragem acumulada desde o 1º dia útil do mês.\n- #EST: Informação: Estoque; Dados que serão exibidos: Exibe o Custo Total do saldo de estoque na data atual agrupada por grupo de produto.\n- #SC: Informação: Saldo de Contas; Dados que serão exibidos: Exibe o saldo das contas bancárias.\n- #FC: Informação: Fechamento de Caixa; Dados que serão exibidos: Exibe o total apurado no caixa do dia. O acumulado mostra a soma do apurado de todos os caixas desde primeiro dia útil do mês.\n- #FP: Informação: Financeiros a Pagar; Dados que serão exibidos: Exibe o total a vencer no dia, utiliza como base o relatório de Análise Econômica e Financeira. Previsão Financeira até o final do mês, mostra o total a vence entre o dia selecionado até o final do mês."
-   },
-   {
-    "pergunta": "O que é «Guia de Usabilidade» e como funciona?",
-    "resposta": "Este espaço reúne recomendações e boas práticas de usabilidade aplicadas ao sistema Retaguarda. O objetivo é orientar o usuário na utilização das funcionalidades de forma mais clara, intuitiva e consistente.\nCada seção apresenta uma funcionalidade específica, destacando:\n- Quando utilizar\n- Boas práticas\n- Exemplos visuais\nEste guia é uma referência, que será atualizada continuamente conforme novos aprendizados e necessidades forem surgindo.\nGuias publicados:\nPesquisa de telas\nBusca nos relatórios\nUso das grids no sistema"
-   },
-   {
-    "pergunta": "Como fazer a instalação webPosto Retaguarda?",
-    "resposta": "Acessar o FTP https://arquivo.qualityautomacao.com.br/ > Retaguarda > Clicar e fazer o download do SetupWebPosto.exe.\nAbra o executável na pasta onde foi baixado\nClicar em instalar\nApós a instalação, marque a opção iniciar webPosto para iniciar o aplicativo imediatamente e clique em concluir."
-   },
-   {
-    "pergunta": "Como funciona «Primeiro Acesso» em «Instalação webPosto Retaguarda»?",
-    "resposta": "Na tela de login, insira usuário e senha e clique em confirmar. Se for um computador novo, faça a liberação do dispositivo Controle de Acesso de Dispositivos.\nO atalho do aplicativo é criado na área de trabalho durante a instalação. Se for excluído, abra o explorador de arquivos, acesse a pasta C:\\Quality, clique com o botão direito no executável QUALITYPDV_PAF.EXE, selecione Enviar para e escolha a área de trabalho.\nOu pressione Windows + R, digite C:\\Quality\\QUALITYPDV_PAF.exe e clique em OK; isso cria o atalho e abre o aplicativo."
-   },
-   {
-    "pergunta": "O que é «Tela \"Mais utilizados\"» e como funciona?",
-    "resposta": "A aba Mais utilizados exibe um painel de acesso rápido com as 10 telas do Retaguarda mais acessadas por cada usuário, calculadas automaticamente."
-   },
-   {
-    "pergunta": "Como funciona «Interface» em «Tela \"Mais utilizados\"»?",
-    "resposta": "A tela é composta por uma grade de ícones com as telas mais acessadas.\n- Grade de ícones: Ícones grandes com o nome de cada tela, ordenados do mais ao menos acessado\n- Nome da tela: Rótulo abaixo do ícone — mesmo nome exibido no menu principal\n- Estado vazio: Mensagem exibida quando não há histórico suficiente para compor a lista\nMensagem de estado vazio: \"Ainda não há telas suficientes para montar a lista de Mais utilizados. Utilize o sistema normalmente que as telas mais acessadas aparecerão aqui.\""
-   },
-   {
-    "pergunta": "Como funciona «Abrir uma tela» em «Tela \"Mais utilizados\"»?",
-    "resposta": "Clique no ícone da tela desejada. O comportamento é idêntico ao acesso pelo menu principal, incluindo validações de permissão.\nSe o usuário não tiver permissão para a tela selecionada, o sistema bloqueará o acesso e exibirá a mensagem de acesso negado."
-   },
-   {
-    "pergunta": "O que conta como acesso?",
-    "resposta": "O sistema registra um acesso quando o usuário:\n- Clica no botão da tela pelo menu principal\n- Abre a tela pela Pesquisa de Telas\nApenas telas visíveis ao usuário são registradas — o sistema respeita contratos, abas e permissões."
-   },
-   {
-    "pergunta": "Como funciona «Ordenação» em «Tela \"Mais utilizados\"»?",
-    "resposta": "As 10 telas com maior número de acessos, da mais para a menos acessada. O histórico é estritamente individual."
-   },
-   {
-    "pergunta": "Como configurar «Tela \"Mais utilizados\"»?",
-    "resposta": "Por padrão, a aba aparece por último no menu. É possível configurá-la como destino direto após o login.\nCaminho: Administração > Usuários > flag \"Iniciar o sistema na aba 'Mais utilizados'\"\n- Marcado: Ao fazer login, o sistema abre diretamente em Mais utilizados\n- Desmarcado: Comportamento padrão da instalação\nConfiguração individual por usuário."
-   },
-   {
-    "pergunta": "Quais são as regras de «Tela \"Mais utilizados\"»?",
-    "resposta": "- Apenas telas visíveis e com permissão para o usuário são registradas e exibidas.\n- Telas ocultas por contrato não contribuem para o histórico.\n- O histórico é individual — não há compartilhamento entre usuários."
-   },
-   {
-    "pergunta": "O que é «Pesquisa de telas» e como funciona?",
-    "resposta": "A pesquisa de telas permite localizar rapidamente qualquer tela do sistema sem a necessidade de navegar por menus."
-   },
-   {
-    "pergunta": "Qual é o passo a passo de «Pesquisa de telas»?",
-    "resposta": "- Abrir a pesquisa de telas Acesse o menude funcionalidades do lado direitoe selecione o ícone de lupa.\n- Definir o campo de pesquisa No campo Campos de Pesquisa, escolha a opção desejada ( Tela ou Grupo).\n- Digitar o termo desejado Insira parte ou o nome completo da tela no campo Pesquisa.\n- Selecionar o resultado Os resultados aparecerão na lista abaixo, organizados por Grupo e Tela.\n- Abrir a tela Após selecionar a tela desejada, clique em Abrir ou dê dois cliques. Caso não queira prosseguir, utilize a opção Cancelar.\nExemplo:\nFechamento.mp4"
-   },
-   {
-    "pergunta": "O que mostra o relatório «Busca nos relatórios» e como gerá-lo?",
-    "resposta": "A busca dentro dos relatórios permite encontrar rapidamente informações específicas sem precisar percorrer todo o conteúdo manualmente."
-   },
-   {
-    "pergunta": "Qual é o passo a passo de «Busca nos relatórios»?",
-    "resposta": "- Opção pelo botão direito do mouse Clique com o botão direito em qualquer parte do relatório e selecione a opção Pesquisar.video_1280.mp4\n- Atalho de teclado (Ctrl + F) Pressione as teclas Ctrl + F para abrir a barra de pesquisa."
-   },
-   {
-    "pergunta": "Como funciona «Funcionalidades» em «Busca nos relatórios»?",
-    "resposta": "- Navegação entre resultados Após digitar o termo desejado, utilize os botões Anterior e Próximo para navegar pelas ocorrências encontradas, ou utilize o Enter do teclado para executar a ação\n- Opções avançadas de busca Através do botão de configurações, é possível refinar a pesquisa:\n  - Maiúsculas e Minúsculas > diferencia letras maiúsculas e minúsculas.\n  - Somente Palavras Inteiras > localiza apenas resultados que correspondem exatamente à palavra buscada."
-   },
-   {
-    "pergunta": "O que é «Uso das grids no sistema» e como funciona?",
-    "resposta": "As grids (tabelas) são utilizadas em diversas telas do sistema para exibir, organizar e manipular informações de forma prática.\nAo sair da tela o layout (sequência de colunas, agrupamentos e ordenações) será mantido na próxima utilização.\nElas permitem classificação, agrupamento, personalização de colunas e ajustes visuais, oferecendo flexibilidade ao usuário.\nAbaixo estão as principais funcionalidades disponíveis no menu de contexto da grid (botão direito do mouse sobre o cabeçalho da coluna):\nUsarei como exemplo a tela de Fechamento de Caixa da nossa base teste, porém a maioria grid do sistema irá funcionar."
-   },
-   {
-    "pergunta": "Como funciona «Funcionalidades da Grid» em «Uso das grids no sistema»?",
-    "resposta": "- Ordena os registros da coluna selecionada em ordem crescente (A > Z ou 0 > 9).\n- Exemplo: Ordenar o Fun. Responsável em ordem alfabética.\n20250827-1334-48.0143964.mp4\n- Ordena os registros da coluna em ordem decrescente (Z > A ou 9 > 0).\n- Exemplo: Ordenar os caixas pela Data e Hora de abertura, do mais recente para o mais antigo.\n20250827-1339-07.8099715.mp4\n- Remove qualquer ordenação aplicada na coluna.\n- Retorna a exibição da grid ao padrão inicial.\n20250827-1340-36.3905371.mp4\n- Cria um agrupamento de registros pela coluna selecionada.\n- Exemplo: Visualizar os PDV’s por Situação.\n20250827-1343-24.9647481.mp4\n- Outro jeito para realizar esse agrupamento é habilitando a caixa de agrupamento, e arrastando a coluna desejada para o campo livre acima da grid.\nAgrupar - Grid.mp4\n- Além das opções do cabeçalho, ao clicar com o botão direito sobre um espaço livre do agrupamento, são exibidas funções específicas:\nExpande todos os agrupamentos, exibindo todos os registros detalhados.\n20250827-1347-14.7629468.mp4\nRecolhe todos os agrupamentos, mostrando apenas os títulos/nomes dos grupos.\n20250827-1348-13.3252299.mp4\nRemove os agrupamentos aplicados, retornando os dados ao formato simples de tabela.\n20250827-1350-23.6549110.mp4\nOculta a “caixa de agrupamento” que aparece no topo da grid. (O agrupamento continua válido, mas o espaço superior fica mais limpo).\n20250827-1351-58.1372048.mp4\nAtiva ou desativa a visualização de rodapés na grid.\n20250827-1353-02.8378306.mp4\nAo ativar o Rodapé em uma grid, o usuário pode realizar cálculos rápidos sobre os dados exibidos. Basta clicar com o botão direito no rodapé da coluna desejada para acessar as opções:\nExibe a soma de todos os valores da coluna. Útil para somar valores de vendas ou totais de notas.\nMostra o menor valor encontrado na coluna. Útil para identificar valores mínimos, como menor preço ou menor quantidade.\nMostra o maior valor encontrado na coluna. Útil para identificar valores máximos, como maior venda ou maior diferença."
-   }
-  ]
- },
- {
   "nome": "webPosto - WP Retaguarda - Cadastros",
   "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 240 perguntas.",
   "faqs": [
@@ -758,10 +588,6 @@
     "resposta": "Em Cadastros > Produtos > Tributos,sob orientação da contabilidade, preencher a Alíq. ST(%) e a Base ST(R$)."
    },
    {
-    "pergunta": "O que é «Configurações de Contas Bancárias» e como funciona?",
-    "resposta": ": Possui integração via API.\nCaso na coluna API esteja vazia, as integrações existentes serão via arquivo.: Não possui integração.: Em desenvolvimento.: Integração realizada.\nwebPosto > Financeiro > Contas a Receber > Títulos (Recebimentos)\n- Banco do Brasil\n- Sicoob\n- Inter\n- Cresol\n- Santander\n- Itaú\n- Bradesco\n- Safra\n- Banestes\n- Banrisul\n- Sicredi: Extrato Bancário: (Arquivo)\n- Nordeste\n- Caixa\nwebPosto > Financeiiro > Contas a Pagar > Títulos (Pagamentos)\n- Banco do Brasil\n- Sicoob\n- Inter\n- Cresol\n- Santander\n- Itaú: PagFor: (Arquivo); DDA: (Arquivo)\n- Bradesco: PagFor: (Arquivo)\n- Safra\n- Banestes\n- Banrisul\n- Sicredi: PagFor: (Arquivo)\n- Nordeste\n- Caixa\nBanco do Brasil (Arquivo CNAB 240 e 400 e via API)\nSicoob (CNAB 240 e 400, e via API)\nBanco Banestes (CNAB 400)\nBanco Banrisul (CNAB 240)\nBanco Cooperativo Sicredi S.A (CNAB 400)\nBanco Cresol (API)\nBanco Santander (CNAB 400) e via API\nItaú Unibanco (CNAB 400 e API)\nBanco Bradesco (CNAB 400 e API)\nBanco Safra (CNAB 400)\nBanco Inter (API)\nBanco Nordeste (CNAB 400)\nCaixa Econômica Federal (CNAB 240)\nConversão do certificado.pfx para.crt e.key\nBoleto de Cobrança do Banco Sicredi (API)"
-   },
-   {
     "pergunta": "O que é «Banco do Brasil (Arquivo CNAB 240 e 400 e via API)» e como funciona?",
     "resposta": "Para que a emissão seja bem sucedida, aconselha-se que se use o padrão de preenchimento sugerido nos respectivos campos, respeitando a quantidade de caracteres separação do dígito por traço (-).\n1. Cedente: Preencher de 5 a 7 caracteres. (Ex: 12345, 123456, 1234567);\n2. Cobrança Registrada: Deixar marcada para a transmissão remessa e retorno;\n3. Baixa Automática: Determina se as duplicatas serão quitadas automaticamente através do arquivo de retorno quando o boleto vinculado for identicado como ‘Pago’.\n4. Convênio: Preencher de 6 a 7 caracteres. (Ex: 123456, 1234567)\n5. Variação Carteira: Preencher com 3 dígitos. (Ex: 014, 019).\n6. Código Carteira: Preencher com 1 dígito. (Ex: 0, 1, 4)\n7. Código de Transmissão: Informado pelo banco.\n8. Conta Principal: Dene como a conta principal no sistema;\n9. Agência: Preencher de 5 caracteres, inserindo o traço (-) antes do último caractere (Ex:1234-5).\n10. Número de Conta: Preencher de 5 a 7 caracteres, inserindo o traço (-) antes do último caractere (Ex: 1234-5, 12345-6, 123456-7).\n11. Banco: Basta selecionar o “001-Banco do Brasil S.A.”;\n12. Protesto: a. Protestar dia corridos: Protesta o boleto com x dias corridos; b. Protestar dias úteis: Protesta o boleto com x dias, considerando apenas dias úteis; c. Não protestar: Não protesta o boleto.\n13. Informações Complementares: Instruções impressas no cabeçalho do boleto;\n14. Informações Serviços: Instruções impressas no corpo do boleto;\n15. Juros Dia(%): Dene a % em juros aplicada por dia após o vencimento;\n16. Multa(%): Dene a % da multa aplicada após o vencimento;\n17. Arquivo de Remessa: Caminho do diretório onde o sistema salvará o arquivo de remessa gerado pelo sistema;\n18. Arquivo de Retorno: Caminho do diretório onde o sistema salvará o arquivo de remessa gerado pelo sistema;\n19. Cobrança Bancária(R$): Valor cobrado pelo banco por boleto emitido. Este valor é acrescentado ao valor a pagar do boleto."
    },
@@ -934,6 +760,10 @@
     "resposta": "Para iniciar o processo de integração da API da Cobrança, o associado deve contratar o produto Cobrança com a pessoa Gerente de conta do banco Sicredi e optar pela modalidade API (Cobrança Online). Ao contratar o produto é gerado o código do beneficiário (código do convênio) e o seu uso será obrigatório na integração e na troca de informações entre a empresa ou pessoa associada e o Sicredi. Logo, para promover a integração sistêmica de registro on-line de Boletos a empresa ou pessoa associada inicialmente precisa:\n- Ter contratado o produto Cobrança através da sua cooperativa;\n- Ter optado pela modalidade API (Cobrança Online);\n- Ter o termo de contratação/adesão assinado.\nBoleto Híbrido: Para cadastrar boletos híbridos é necessário ter optado por essa modalidade na contratação o produto junto à cooperativa/agência."
    },
    {
+    "pergunta": "Qual é o passo a passo de «Boleto de Cobrança do Banco Sicredi (API)»?",
+    "resposta": "Abaixo temos a Cartilha da Sicredi, com os assuntos:\n- Cadastro de usuário\n- Cadastro de aplicações (Apps)\n- Solicitação de Acess Token\n- Suporte Sicredi"
+   },
+   {
     "pergunta": "Como funciona «Cadastro de Conta» em «Boleto de Cobrança do Banco Sicredi (API)»?",
     "resposta": "No Cadastro de Conta, no Retaguarda > Cadastros > Contas, certificar que a conta esteja cadastrada, ativa, com as opções abaixo marcadas ou preenchidas:\n- Conta Bancária.\n- Habilita Boleto/Cobrança.\n- Número da Conta.\n- Número da Agência. (Atenção: olhar essa observação (clique aqui))\n- Selecionar o Banco “748 - BANCO COOPERATIVO SICREDI S.” para habilitar a aba Integração.\n- Selecionar API em Boleto/Cobrança.\n- O Client ID ( Código de Acesso gerado no Internet Banking*).\n- O Client Secret ( X-API-KEY).\n- Posto (Precisa ser preenchido com dois caracteres numéricos que o próprio banco informa).\nO Sicredi não exige Certificado Digital.\nObservação: O código de acesso é gerado pelo cliente no Internet Banking, não temos acesso."
    },
@@ -1026,6 +856,10 @@
     "resposta": "Principais classificações do sistema.\n01 – Aquisição de bens para revenda 02 – Bens utilizados como insumo\n03 – Serviços utilizados como insumo 04 – Energia elétrica\n13 – Outras operações com direito a crédito 14 – Transporte de cargas por subcontratação\nPara lançamentos feitos diretamente no F100, o sistema usa a natureza informada no lançamento, permitindo códigos de 01 a 18."
    },
    {
+    "pergunta": "O que é «Cadastro de CFOP»?",
+    "resposta": "O campo COD_CRED é definido conforme o CST da operação:\n- 51: 201\n- 62: 307\n- Demais CSTs de crédito: 101"
+   },
+   {
     "pergunta": "Como funciona «Formação da Base e do Crédito» em «Cadastro de CFOP»?",
     "resposta": "O sistema agrupa os valores e soma as respectivas bases de cálculo.\nRegistro M100 > Base PIS\nRegistro M500 > Base COFINS"
    },
@@ -1102,10 +936,6 @@
     "resposta": "Nesta página obtemos informações dos parâmetros e campos do Cadastro de cartões de Compras."
    },
    {
-    "pergunta": "Como funciona «Cadastro» em «Cadastro de Cartões de Compras»?",
-    "resposta": "O cartão de compra é um cartão cadastrado que o posto usa para realizar suas compras. Para cadastrá-lo é preciso ir em:\nwebPosto > Cadastros > Cartões de Compras > Inserir\n- Referência: Número de referência\n- Descrição: Descrição do Cartão\n- Titular: Nome do Titular do Cartão\n- Número do Cartão (Últimos 4 dígitos): Número do Cartão\n- Mês de Vencimento: Mês que irá vencer\n- Ano de Vencimento: Ano que irá vencer\n- Bandeira do Cartão: Bandeira que pertence o Cartão\n- Agência: Agência na qual o Cartão Pertence\n- Plano de Contas Pagamento: Qual será o plano de contas de Pagamento\n- Dia de Fechamento de Fatura: Qual é o dia do Fechamento\n- Dia de Vencimento da Fatura: Qual é o dia do Vencimento\n- Limite: Qual o total do limite do Cartão\n- Saldo Utilizado: Valor do Saldo usado\n- Mapeamento de Operações: Mapeamento da forma de pagamento"
-   },
-   {
     "pergunta": "O que é «Fidelidade» e como funciona?",
     "resposta": "Agora, na aba Prazos, foi adicionada a opção Fidelidade, permitindo que o usuário defina quais prazos estarão disponíveis para cada fidelidade que exija o envio das formas de pagamento para aplicação de descontos.\nAo acessar essa tela, o usuário poderá visualizar as referências, descrições e o tipo de fidelidade de cada lançamento. Também será possível selecionar os prazos que deverão ser vinculados à fidelidade desejada, garantindo maior flexibilidade na configuração das condições de pagamento e descontos.\nSomente as fidelidades Charrua e Clube Trapézio estão utilizando este cadastro."
    },
@@ -1136,8 +966,146 @@
   ]
  },
  {
+  "nome": "webPosto - WP Retaguarda - Geral",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 33 perguntas.",
+  "faqs": [
+   {
+    "pergunta": "O que é «Movimentos» e como funciona?",
+    "resposta": "- Não consegue localizar sua nota?\n- Data de Entrada maior que a Data da Coleta\n- Integração com a NFast"
+   },
+   {
+    "pergunta": "Como funciona «Nota de Serviço» em «Movimentos»?",
+    "resposta": "- NFS-e - Parâmetros CBS e IBS (Reforma Tributária)"
+   },
+   {
+    "pergunta": "Como funciona «Produção de Produtos» em «Movimentos»?",
+    "resposta": "- Ficha Técnica do Produto\n- Produção de Produto\n- Painel de Produção"
+   },
+   {
+    "pergunta": "Como funciona «webContagem» em «Movimentos»?",
+    "resposta": "- FairFax\n- AT&M\n- AVERBEPORTO"
+   },
+   {
+    "pergunta": "Como funciona «Fechamento de Caixa» em «Financeiro»?",
+    "resposta": "- Desconsolidar ou Consolidar sem modificar o Financeiro\n- Recebimento em Caixa Administrativo\n  - Caso apareça a mensagem \"Usuário não possui permissão para efetuar recebimentos fora de caixas administrativos\"\n- Relatório de Advertência no Fechamento de Caixa e campo Diferença\n- Configurar Plano de Contas para Fundo de Caixa em Transações Financeiras"
+   },
+   {
+    "pergunta": "O que é «TRR» e como funciona?",
+    "resposta": "Os TRR (Transportadores Revendedores Retalhistas) são empresas regulamentadas pela ANP, autorizadas a comercializar, transportar e revender produtos como óleo diesel, óleo lubrificante e graxa envasada. No WebPosto, disponibilizamos um módulo exclusivo para TRR dentro do sistema Retaguarda, que permite gerenciar veículos, motoristas, pedidos, alocação de pedidos e saídas. Além disso, filiais classificadas como TRR também podem aproveitar todas as funcionalidades financeiras, relatórios e demais utilidades oferecidas pelo Retaguarda do webPosto, garantindo uma gestão completa e integrada."
+   },
+   {
+    "pergunta": "Como funciona «Cadastros» em «TRR»?",
+    "resposta": "Antes de configurar o funcionamento do módulo TRR, é necessário realizar ajustes específicos nos cadastros. Durante o cadastro da filial no site de parceiros, deve-se definir o tipo como TRR. Essa etapa é de responsabilidade do suporte da Quality ou da empresa parceira (revenda de software).\nPara consultar o Código de Atividade Econômica clique aqui, consulte pelo CNPJ e copie apenas os 5 primeiros dígitos (somente números).\nPara obter as Tabelas de Códigos no site da ANP clique aqui.\nO Código de Operações de Perda e o Código de Operações de Sobra são obtidos através da Planilha de Operações X Campos pelo link https://csa.anp.gov.br/informacoes/simp."
+   },
+   {
+    "pergunta": "Como funciona «Cadastro de Cliente» em «TRR»?",
+    "resposta": "No Cadastro de Clientes, eno Cadastro de Fornecedores é necessário informar o Código de Instalação ANP (Tabela T008) e o Código de Atividade Econômica."
+   },
+   {
+    "pergunta": "Como funciona «Cadastro de Produtos» em «TRR»?",
+    "resposta": "No Cadastro de Produtos inserir o Código SCANC e selecionar o Código SEF SCANC, conforme as imagens abaixo. Estes códigos serão necessários para a geração do arquivo SCANC."
+   },
+   {
+    "pergunta": "Qual é o passo a passo de «TRR»?",
+    "resposta": "Para realizar o cadastro de um motorista acesso o menu TRR, Motoristas, em seguida clique em inserir, informe o nome do motorista e seu CPF, então basta salvar."
+   },
+   {
+    "pergunta": "Quais parâmetros são usados em «TRR»?",
+    "resposta": "Em Administração > Filial > TRR insira o Código de Instalação ANP (Tabela T008) e Código do Agente Regulado da ANP (Tabela T001). Para TRR’s que trabalham no modelo de Alocação Externa (Geração de Remessa e venda fora do estabelecimento) deverão ser configurados em Remessa/Retorno os CFOP’s e a Tributação. Também é necessário para gerar venda e Financeiro em Dinheiro a criação e associação de um PDV e um funcionário."
+   },
+   {
+    "pergunta": "Como funciona «Gerar Venda com Nota de saída emitida pelo Retaguarda» em «TRR»?",
+    "resposta": "Para gerar uma venda ao emitir uma NFe de saída pelo sistema de retaguarda, marque a opção “Gerar Venda com Nota de Saída emitida pelo Retaguarda” nos CFOPs desejados. Além disso, é necessário configurar o PDV e o funcionário padrão para a venda em Administração > Filial > TRR."
+   },
+   {
+    "pergunta": "Como funciona «Cadastro de Veículos» em «TRR»?",
+    "resposta": "Em TRR > Cadastros > Veículos\nClique em Veículos para cadastrar e gerenciar os veículos do TRR.\nPara cadastrar um novo Veículo clique em Inserir.\nAlgumas informações são obrigatórias como: Placa, Estado da Placa, Modelo, Tipo de Rodado, Tara (Kg), Proprietário, e no mínimo um compartimento.\nNa abaDocumentosé possível cadastrar os documentos e realizar um controle de Vencimentos.\nCaso queira não utilizar os veículos com a data do documento vencida, basta deixar a opção \"Permite usar Veículo com Data Vencida\" desmarcada, e quando foi alocar um pedido o aviso abaixo aparecerá:\nAgora partimos para a aba Motoristas,para incluir basta clicar em Inserir.\nPreencha o Nome do motorista e o CPFe marque a opção Ativo, e clique em Salvar."
+   },
+   {
+    "pergunta": "O que é «Pergunte ao WP (Inteligência Artificial webPosto)» e como funciona?",
+    "resposta": "No canto direito da tela principal do Retaguarda, você encontrará um ícone que leva ao Pergunte ao WP, a inteligência artificial do webPosto, pronta para esclarecer dúvidas sobre as operações no sistema.\n- O Pergunte ao WP não é um serviço de suporte técnico, nem um meio de comunicação para assistência técnica, não fornece informações que necessitem de acesso ao banco de dados do cliente, como volume de vendas, saldos de estoque (para isso existe o Comandos WP), a IA também não executa tarefas ou faz análises;\n- Esta IA é configurada para responder apenas perguntas relacionadas ao sistema webPosto."
+   },
+   {
+    "pergunta": "Como funciona «Comandos WP» em «Pergunte ao WP (Inteligência Artificial webPosto)»?",
+    "resposta": "“Comandos WP” são comandos predefinidos que podem ser utilizados no “Pergunte ao WP” para exibir informações do sistema. Os comandos podem ser digitados no campo de pesquisa, ou sendo selecionados no botão comandos.\nComandos:\n- #VD: Informação: Vendas do dia; Dados que serão exibidos: Relaciona as vendas do dia (data fiscal), Exibe os resultados de vendas de combustíveis e produtos. O “Total Acumulado” exibe o total vendido desde o 1º útil do mês.\n- #VPR: Informação: Vendas Produtos; Dados que serão exibidos: Exibe os resultados por Grupo, apenas dos produtos que não são combustíveis. O acumulado mostra o total vendido desde o 1º útil do mês\n- #VCB: Informação: Venda de Combustíveis; Dados que serão exibidos: Mostra o resultado de venda de combustíveis, baseado na data fiscal dia atual. O acumulado exibe as vendas realizadas desde o 1º dia útil do mês.\n- #ST: Informação: Saldo dos Tanques; Dados que serão exibidos: Exibe o saldo de combustíveis dos tanques igualmente ao Dashboard\n- #LIT: Informação: Litragem; Dados que serão exibidos: Mostra a litragem de cobustíveis comercializados com data fiscal do dia. O acumulado exibe a litragem acumulada desde o 1º dia útil do mês.\n- #EST: Informação: Estoque; Dados que serão exibidos: Exibe o Custo Total do saldo de estoque na data atual agrupada por grupo de produto.\n- #SC: Informação: Saldo de Contas; Dados que serão exibidos: Exibe o saldo das contas bancárias.\n- #FC: Informação: Fechamento de Caixa; Dados que serão exibidos: Exibe o total apurado no caixa do dia. O acumulado mostra a soma do apurado de todos os caixas desde primeiro dia útil do mês.\n- #FP: Informação: Financeiros a Pagar; Dados que serão exibidos: Exibe o total a vencer no dia, utiliza como base o relatório de Análise Econômica e Financeira. Previsão Financeira até o final do mês, mostra o total a vence entre o dia selecionado até o final do mês."
+   },
+   {
+    "pergunta": "O que é «Guia de Usabilidade» e como funciona?",
+    "resposta": "Este espaço reúne recomendações e boas práticas de usabilidade aplicadas ao sistema Retaguarda. O objetivo é orientar o usuário na utilização das funcionalidades de forma mais clara, intuitiva e consistente.\nCada seção apresenta uma funcionalidade específica, destacando:\n- Quando utilizar\n- Boas práticas\n- Exemplos visuais\nEste guia é uma referência, que será atualizada continuamente conforme novos aprendizados e necessidades forem surgindo.\nGuias publicados:\nPesquisa de telas\nBusca nos relatórios\nUso das grids no sistema"
+   },
+   {
+    "pergunta": "Como fazer a instalação webPosto Retaguarda?",
+    "resposta": "Acessar o FTP https://arquivo.qualityautomacao.com.br/ > Retaguarda > Clicar e fazer o download do SetupWebPosto.exe.\nAbra o executável na pasta onde foi baixado\nClicar em instalar\nApós a instalação, marque a opção iniciar webPosto para iniciar o aplicativo imediatamente e clique em concluir."
+   },
+   {
+    "pergunta": "Como funciona «Primeiro Acesso» em «Instalação webPosto Retaguarda»?",
+    "resposta": "Na tela de login, insira usuário e senha e clique em confirmar. Se for um computador novo, faça a liberação do dispositivo Controle de Acesso de Dispositivos.\nO atalho do aplicativo é criado na área de trabalho durante a instalação. Se for excluído, abra o explorador de arquivos, acesse a pasta C:\\Quality, clique com o botão direito no executável QUALITYPDV_PAF.EXE, selecione Enviar para e escolha a área de trabalho.\nOu pressione Windows + R, digite C:\\Quality\\QUALITYPDV_PAF.exe e clique em OK; isso cria o atalho e abre o aplicativo."
+   },
+   {
+    "pergunta": "O que é «Tela \"Mais utilizados\"» e como funciona?",
+    "resposta": "A aba Mais utilizados exibe um painel de acesso rápido com as 10 telas do Retaguarda mais acessadas por cada usuário, calculadas automaticamente."
+   },
+   {
+    "pergunta": "O que é «Tela \"Mais utilizados\"»?",
+    "resposta": "- Módulo: Telas do Retaguarda\n- Localização: WebPosto Telas Mais utilizados (última aba)\n- Escopo: Individual por usuário\n- Limite de itens: TOP 10 telas\nO ranking é calculado automaticamente — não há configuração manual. O sistema aprende com o uso real de cada colaborador."
+   },
+   {
+    "pergunta": "Como funciona «Interface» em «Tela \"Mais utilizados\"»?",
+    "resposta": "A tela é composta por uma grade de ícones com as telas mais acessadas.\n- Grade de ícones: Ícones grandes com o nome de cada tela, ordenados do mais ao menos acessado\n- Nome da tela: Rótulo abaixo do ícone — mesmo nome exibido no menu principal\n- Estado vazio: Mensagem exibida quando não há histórico suficiente para compor a lista\nMensagem de estado vazio: \"Ainda não há telas suficientes para montar a lista de Mais utilizados. Utilize o sistema normalmente que as telas mais acessadas aparecerão aqui.\""
+   },
+   {
+    "pergunta": "Como funciona «Abrir uma tela» em «Tela \"Mais utilizados\"»?",
+    "resposta": "Clique no ícone da tela desejada. O comportamento é idêntico ao acesso pelo menu principal, incluindo validações de permissão.\nSe o usuário não tiver permissão para a tela selecionada, o sistema bloqueará o acesso e exibirá a mensagem de acesso negado."
+   },
+   {
+    "pergunta": "O que conta como acesso?",
+    "resposta": "O sistema registra um acesso quando o usuário:\n- Clica no botão da tela pelo menu principal\n- Abre a tela pela Pesquisa de Telas\nApenas telas visíveis ao usuário são registradas — o sistema respeita contratos, abas e permissões."
+   },
+   {
+    "pergunta": "Como funciona «Ordenação» em «Tela \"Mais utilizados\"»?",
+    "resposta": "As 10 telas com maior número de acessos, da mais para a menos acessada. O histórico é estritamente individual."
+   },
+   {
+    "pergunta": "Como configurar «Tela \"Mais utilizados\"»?",
+    "resposta": "Por padrão, a aba aparece por último no menu. É possível configurá-la como destino direto após o login.\nCaminho: Administração > Usuários > flag \"Iniciar o sistema na aba 'Mais utilizados'\"\n- Marcado: Ao fazer login, o sistema abre diretamente em Mais utilizados\n- Desmarcado: Comportamento padrão da instalação\nConfiguração individual por usuário."
+   },
+   {
+    "pergunta": "Quais são as regras de «Tela \"Mais utilizados\"»?",
+    "resposta": "- Apenas telas visíveis e com permissão para o usuário são registradas e exibidas.\n- Telas ocultas por contrato não contribuem para o histórico.\n- O histórico é individual — não há compartilhamento entre usuários."
+   },
+   {
+    "pergunta": "O que é «Pesquisa de telas» e como funciona?",
+    "resposta": "A pesquisa de telas permite localizar rapidamente qualquer tela do sistema sem a necessidade de navegar por menus."
+   },
+   {
+    "pergunta": "Qual é o passo a passo de «Pesquisa de telas»?",
+    "resposta": "- Abrir a pesquisa de telas Acesse o menude funcionalidades do lado direitoe selecione o ícone de lupa.\n- Definir o campo de pesquisa No campo Campos de Pesquisa, escolha a opção desejada ( Tela ou Grupo).\n- Digitar o termo desejado Insira parte ou o nome completo da tela no campo Pesquisa.\n- Selecionar o resultado Os resultados aparecerão na lista abaixo, organizados por Grupo e Tela.\n- Abrir a tela Após selecionar a tela desejada, clique em Abrir ou dê dois cliques. Caso não queira prosseguir, utilize a opção Cancelar.\nExemplo:\nFechamento.mp4"
+   },
+   {
+    "pergunta": "O que mostra o relatório «Busca nos relatórios» e como gerá-lo?",
+    "resposta": "A busca dentro dos relatórios permite encontrar rapidamente informações específicas sem precisar percorrer todo o conteúdo manualmente."
+   },
+   {
+    "pergunta": "Qual é o passo a passo de «Busca nos relatórios»?",
+    "resposta": "- Opção pelo botão direito do mouse Clique com o botão direito em qualquer parte do relatório e selecione a opção Pesquisar.video_1280.mp4\n- Atalho de teclado (Ctrl + F) Pressione as teclas Ctrl + F para abrir a barra de pesquisa."
+   },
+   {
+    "pergunta": "Como funciona «Funcionalidades» em «Busca nos relatórios»?",
+    "resposta": "- Navegação entre resultados Após digitar o termo desejado, utilize os botões Anterior e Próximo para navegar pelas ocorrências encontradas, ou utilize o Enter do teclado para executar a ação\n- Opções avançadas de busca Através do botão de configurações, é possível refinar a pesquisa:\n  - Maiúsculas e Minúsculas > diferencia letras maiúsculas e minúsculas.\n  - Somente Palavras Inteiras > localiza apenas resultados que correspondem exatamente à palavra buscada."
+   },
+   {
+    "pergunta": "O que é «Uso das grids no sistema» e como funciona?",
+    "resposta": "As grids (tabelas) são utilizadas em diversas telas do sistema para exibir, organizar e manipular informações de forma prática.\nAo sair da tela o layout (sequência de colunas, agrupamentos e ordenações) será mantido na próxima utilização.\nElas permitem classificação, agrupamento, personalização de colunas e ajustes visuais, oferecendo flexibilidade ao usuário.\nAbaixo estão as principais funcionalidades disponíveis no menu de contexto da grid (botão direito do mouse sobre o cabeçalho da coluna):\nUsarei como exemplo a tela de Fechamento de Caixa da nossa base teste, porém a maioria grid do sistema irá funcionar."
+   },
+   {
+    "pergunta": "Como funciona «Funcionalidades da Grid» em «Uso das grids no sistema»?",
+    "resposta": "- Ordena os registros da coluna selecionada em ordem crescente (A > Z ou 0 > 9).\n- Exemplo: Ordenar o Fun. Responsável em ordem alfabética.\n20250827-1334-48.0143964.mp4\n- Ordena os registros da coluna em ordem decrescente (Z > A ou 9 > 0).\n- Exemplo: Ordenar os caixas pela Data e Hora de abertura, do mais recente para o mais antigo.\n20250827-1339-07.8099715.mp4\n- Remove qualquer ordenação aplicada na coluna.\n- Retorna a exibição da grid ao padrão inicial.\n20250827-1340-36.3905371.mp4\n- Cria um agrupamento de registros pela coluna selecionada.\n- Exemplo: Visualizar os PDV’s por Situação.\n20250827-1343-24.9647481.mp4\n- Outro jeito para realizar esse agrupamento é habilitando a caixa de agrupamento, e arrastando a coluna desejada para o campo livre acima da grid.\nAgrupar - Grid.mp4\n- Além das opções do cabeçalho, ao clicar com o botão direito sobre um espaço livre do agrupamento, são exibidas funções específicas:\nExpande todos os agrupamentos, exibindo todos os registros detalhados.\n20250827-1347-14.7629468.mp4\nRecolhe todos os agrupamentos, mostrando apenas os títulos/nomes dos grupos.\n20250827-1348-13.3252299.mp4\nRemove os agrupamentos aplicados, retornando os dados ao formato simples de tabela.\n20250827-1350-23.6549110.mp4\nOculta a “caixa de agrupamento” que aparece no topo da grid. (O agrupamento continua válido, mas o espaço superior fica mais limpo).\n20250827-1351-58.1372048.mp4\nAtiva ou desativa a visualização de rodapés na grid.\n20250827-1353-02.8378306.mp4\nAo ativar o Rodapé em uma grid, o usuário pode realizar cálculos rápidos sobre os dados exibidos. Basta clicar com o botão direito no rodapé da coluna desejada para acessar as opções:\nExibe a soma de todos os valores da coluna. Útil para somar valores de vendas ou totais de notas.\nMostra o menor valor encontrado na coluna. Útil para identificar valores mínimos, como menor preço ou menor quantidade.\nMostra o maior valor encontrado na coluna. Útil para identificar valores máximos, como maior venda ou maior diferença."
+   }
+  ]
+ },
+ {
   "nome": "webPosto - WP Retaguarda - Movimentos",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 146 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 145 perguntas.",
   "faqs": [
    {
     "pergunta": "O que é «Entradas (NFe e CTe)» e como funciona?",
@@ -1336,10 +1304,6 @@
     "resposta": "Após o retorno do XML da prefeitura, o sistema lê automaticamente as tags de valores tributários e preenche os campos na tela de dados da nota:\nMovimentos > Nota de Serviço > Dados > Valor de IBS / Valor CBS\n- Campo na Tela: Descrição; Tag XML (gTribRegular)\n- Valor de IBS: Soma dos valores de IBS Municipal e Estadual; vTribRegIBSUF + vTribRegIBSMun\n- Valor CBS: Valor da Contribuição sobre Bens e Serviços; vTribRegCBS"
    },
    {
-    "pergunta": "Como funciona «Tela de Item da Nota de Serviço» em «NFS-e - Parâmetros CBS e IBS (Reforma Tributária)»?",
-    "resposta": "Também, após o retorno da prefeitura, os campos de valores IBS e CBS são preenchidos individualmente por item da nota:\nMovimentos > Nota de Serviço > Incluir Item > Nota de Serviço\n- Campo na Tela: Descrição; Tag XML (gTribRegular)\n- Indicador da Finalidade: Finalidade da operação tributária; (retornado pela prefeitura)\n- Código Indicador de Operação: Classificação do tipo de operação; (retornado pela prefeitura)\n- Vl. Mun IBS (R$): Valor do IBS referente à parcela municipal; vTribRegIBSMun\n- Vl. UF IBS (R$): Valor do IBS referente à parcela estadual; vTribRegIBSUF\n- Vl. CBS (R$): Valor da CBS do item; vTribRegCBS"
-   },
-   {
     "pergunta": "Como funciona «Importação de Nota de Entrada (NFS-e)» em «NFS-e - Parâmetros CBS e IBS (Reforma Tributária)»?",
     "resposta": "Ao importar uma NFS-e de entrada, o sistema lê as tags do XML recebido e preenche automaticamente os campos CBS/IBS nas telas correspondentes, seguindo as mesmas regras de mapeamento descritas nos itens 5.1 e 5.2.\nMovimentos > Nota de Serviço > Importar > Nota de Entrada\nTela inicial — Aba Dados:\n- Campo na Tela: Descrição; Tag XML (gTribRegular)\n- Valor de IBS: Soma dos valores de IBS Municipal e Estadual; vTribRegIBSUF + vTribRegIBSMun\n- Valor CBS: Valor da Contribuição sobre Bens e Serviços; vTribRegCBS\nTela de Item da Nota de Serviço:\n- Campo na Tela: Descrição; Tag XML (gTribRegular)\n- Vl. Mun IBS (R$): Valor do IBS referente à parcela municipal; vTribRegIBSMun\n- Vl. UF IBS (R$): Valor do IBS referente à parcela estadual; vTribRegIBSUF\n- Vl. CBS (R$): Valor da CBS do item; vTribRegCBS"
    },
@@ -1528,6 +1492,10 @@
     "resposta": "Para ativar a troca de preço na bomba:\n1. Passe o cartão de preço no IdentFID.\n2. Em seguida, passe o cartão do frentista para liberar o abastecimento.\nO preço diferenciado ficará ativo na bomba até que ocorra um abastecimento. Após guardar o bico, o visor exibirá o preço do cartão, mas ao liberar com o cartão do frentista o valor retornará ao normal."
    },
    {
+    "pergunta": "Como funciona «Modificar Cartões em Lote» em «Troca de Preço via Cartão»?",
+    "resposta": "Para alterar vários cartões de troca de preço ao mesmo tempo:\n1. Selecione os cartões desejados na listagem.\n2. Clique em \"Modificar em Lote\".\n3. Preencha as novas informações e confirme."
+   },
+   {
     "pergunta": "Como funciona «Agendamento de Troca de Preço» em «Troca de Preço via Cartão»?",
     "resposta": "É possível agendar a alteração da regra vinculada ao cartão de troca de preço.\nAcesse: Movimentos > Troca de Preço > Cartão de Preço > Agendamento"
    },
@@ -1680,10 +1648,6 @@
     "resposta": "Para usar a função Estoque Tanque precisa ir em:\nwebPosto > Movimentos > Estoque Tanque\n- E aparecerá uma tela em que é possível selecionar se deseja analisar por produto ou por tanque.\n- Nessa tela é possível ver a capacidade do tanque, o estoque de cada um, qual filial está analisando, e quando foi a última medida.\n- Também é possível exportar a tabela clicando em “exportar”.\nOBS.: A rotina de tanque roda a cada 11 minutos, porém só atualiza se tiver movimentação no combustível, se não tiver, ela não é atualizada. A comparação do cadastro de tanque com o visualizar tanque, quando se tem medidor, não é recomendada pois pode ter divergência."
    },
    {
-    "pergunta": "Como fazer a consulta NFCe por Chave de Acesso?",
-    "resposta": "Consulta de NFC-e por Chave de Acesso: Ambiente de Produção\n- Acre: http://www.sefaznet.ac.gov.br/nfce/consulta\n- Alagoas: http://nfce.sefaz.al.gov.br/consultaNFCe.htm\n- Amapá: https://www.sefaz.ap.gov.br/sate/seg/SEGf_AcessarFuncao.jsp?cdFuncao=FIS_1261\n- Amazonas: http://sistemas.sefaz.am.gov.br/nfceweb/formConsulta.do\n- Bahia: http://nfe.sefaz.ba.gov.br/servicos/nfce/default.aspx\n- Distrito Federal: http://dec.fazenda.df.gov.br/NFCE/\n- Espírito Santo: http://app.sefaz.es.gov.br/ConsultaNFCe\n- Maranhão: http://www.nfce.sefaz.ma.gov.br/portal/consultaNFe.do?method=preFilterCupom&\n- Mato Grosso: http://www.sefaz.mt.gov.br/nfce/consultanfce\n- Mato Grosso do Sul: http://www.dfe.ms.gov.br/nfce\n- Pará: https://appnfc.sefa.pa.gov.br/portal/view/consultas/nfce/consultanfce.seam\n- Paraíba: http://www.receita.pb.gov.br/nfce\n- Paraná: http://www.fazenda.pr.gov.br\n- Piaui: http://webas.sefaz.pi.gov.br/nfceweb/consultarNFCe.jsf\n- Rio de Janeiro: http://www.nfce.fazenda.rj.gov.br/consulta\n- Rio Grande do Norte: http://nfce.set.rn.gov.br/consultarNFCe.aspx\n- Rio Grande do Sul: https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx\n- Rondônia: http://www.nfce.sefin.ro.gov.br\n- Roraima: https://www.sefaz.rr.gov.br/nfce/servlet/wp_consulta_nfce\n- São Paulo: https://www.nfce.fazenda.sp.gov.br/NFCeConsultaPublica/Paginas/ConsultaPublica.aspx\n- Sergipe: http://www.nfce.se.gov.br/portal/portalNoticias.jsp\nConsulta de NFC-e por Chave de Acesso: Ambiente de Homologação\n- Acre: http://hml.sefaznet.ac.gov.br/nfce/consulta\n- Alagoas: http://nfce.sefaz.al.gov.br/consultaNFCe.htm\n- Amapá: https://www.sefaz.ap.gov.br/sate1/seg/SEGf_AcessarFuncao.jsp?cdFuncao=FIS_1261\n- Amazonas: homnfce.sefaz.am.gov.br/nfceweb/formConsulta.do\n- Bahia: http://hnfe.sefaz.ba.gov.br/servicos/nfce/default.aspx\n- Ceará: http://nfceh.sefaz.ce.gov.br/pages/consultaNota.jsf\n- Distrito Federal: http://dec.fazenda.df.gov.br/NFCE/\n- Espírito Santo: http://homologacao.sefaz.es.gov.br/ConsultaNFCe\n- Maranhão: http://www.hom.nfce.sefaz.ma.gov.br/portal/consultarNFCe.jsp\n- Mato Grosso: http://homologacao.sefaz.mt.gov.br/nfce/consultanfce\n- Mato Grosso do Sul: http://www.dfe.ms.gov.br/nfce\n- Pará: https://appnfc.sefa.pa.gov.br/portal-homologacao/view/consultas/nfce/consultanfce.seam\n- Paraíba: http://www.receita.pb.gov.br/nfcehom\n- Paraná: http://www.fazenda.pr.gov.br\n- Piaui: http://webas.sefaz.pi.gov.br/nfceweb-homologacao/consultarNFCe.jsf\n- Rio de Janeiro: http://www.nfce.fazenda.rj.gov.br/consulta\n- Rio Grande do Norte: http://nfce.set.rn.gov.br/consultarNFCe.aspx\n- Rio Grande do Sul: https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx\n- Rondônia: http://www.nfce.sefin.ro.gov.br\n- Roraima: http://200.174.88.103:8080/nfce/servlet/wp_consulta_nfce\n- São Paulo: https://www.homologacao.nfce.fazenda.sp.gov.br/NFCeConsultaPublica/Paginas/ConsultaPublica.aspx\n- Sergipe: http://www.hom.nfe.se.gov.br/portal/portalNoticias.jsp"
-   },
-   {
     "pergunta": "O que é «Alterações devido a nova tabela dos códigos de meios de pagamento» e como funciona?",
     "resposta": "Devido às alterações da SEFAZ, conforme divulgado em Documentos no Portal Nacional da NFe, algumas instruções se tornam essenciais."
    },
@@ -1727,7 +1691,7 @@
  },
  {
   "nome": "webPosto - WP Retaguarda - Financeiro",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 210 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 209 perguntas.",
   "faqs": [
    {
     "pergunta": "O que é «Contas a Pagar (Títulos)» e como funciona?",
@@ -2278,10 +2242,6 @@
     "resposta": "Caso ao tentar incluir um Movimento de Conta - Fundo de Caixa em um Caixa na tela de Fechamento de Caixa e apareça a mensagem “Não foi encontrado Plano de Contas configurado para crédito de fundo de caixa. Favor configurar em 'Configurações - > Transações Financeiras“.\nEm Configurações > Transações Financeiras configure os planos de contas de Crédito e Débito de Fundo de Caixa."
    },
    {
-    "pergunta": "O que é «Controle Bancário» e como funciona?",
-    "resposta": "- Movimento de Conta\n- Importação de Extrato OFX e Conciliação por Movimento de Conta\n- Fluxo de Caixa\n- Transferências\n- Ordem de Pagamento"
-   },
-   {
     "pergunta": "O que é «Movimento de Conta» e como funciona?",
     "resposta": "Na tela de Movimento de Conta são registradas todas as Entradas e Saídas das contas bancárias e cofres cadastrados no webPosto."
    },
@@ -2573,7 +2533,7 @@
  },
  {
   "nome": "webPosto - WP Retaguarda - Relatórios (Retaguarda)",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 496 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 494 perguntas.",
   "faqs": [
    {
     "pergunta": "O que mostra o relatório «Guia Completo de Relatórios» e como gerá-lo?",
@@ -3450,10 +3410,6 @@
    {
     "pergunta": "Como funciona «Custo de Mercadoria Vendida» em «Demonstrativo de Resultados»?",
     "resposta": "O Custo de Mercadoria já é apurado no relatório na linha de CMV, portanto não há necessidade de configurar para apurar no DRE planos de contas referentes a compra de mercadoria para comercialização, pois irá trazer duplicidade ao relatório.\nMais informações sobre o cálculo de custo dentro do sistema webPosto em: Parâmetros e funcionamento do Cálculo de Custo de Mercadoria Vendida (CMV)"
-   },
-   {
-    "pergunta": "Como funciona «Estrutura do relatório» em «Demonstrativo de Resultados»?",
-    "resposta": "- Receita Bruta: Receita bruta de vendas com acréscimos e descontos de vendas\n- Acréscimo: Acréscimos em vendas\n- Desconto: Descontos em vendas\n- Vendas: Receita bruta + Acréscimo - Desconto\n- Deduções: Deduções fiscais\n- Receita líquida: Vendas - Deduções\n- CMV: Custo de Mercadoria Vendida\n- Lucro Bruto: Receita líquida - CMV\n- Outras Receitas apuradas: Total das contas de nível 1 (Recebimentos)\n- Total Lucro Bruto + Outras Receitas: Total de Lucro Bruto + Receitas\n- Pagamentos: Total das contas de nível 2 (Pagamentos)\n- Resultado Líquido: Total de (Lucro Bruto + Outras Receitas) - Pagamentos"
    },
    {
     "pergunta": "Como funciona «Apurar Perdas e Sobras do LMC e Reajuste de Estoque» em «Demonstrativo de Resultados»?",
@@ -4504,10 +4460,6 @@
     "resposta": "Acesse Relatórios > Relatório Personalizado, clique em Incluir e vá até a aba Visualizar Fontes de Dados. Selecione a fonte desejada, marque os filtros, clique em consultar e, em seguida, os dados e campos disponíveis serão exibidos à direita."
    },
    {
-    "pergunta": "Como funciona «Lista de Fontes de Dados Disponíveis» em «Relatórios Personalizados»?",
-    "resposta": "- 1: Fonte de Dados: Abastecimento por Tipo do Preço; Data Source: DATA_SOURCE_ABASTECIMENTO_TIPO_PRECO\n- 2: Fonte de Dados: Auditoria Bico LMC; Data Source: DATA_SOURCE_AUDITORIA_BICO_LMC\n- 3: Fonte de Dados: Bicos e Encerrantes; Data Source: DATA_SOURCE_BICO_ENCERRANTE\n- 4: Fonte de Dados: Cheque; Data Source: DATA_SOURCE_CHEQUE_INTERMEDIADOR\n- 5: Fonte de Dados: Clientes Inadimplentes; Data Source: DATA_SOURCE_CLIENTES_INADIMPLENTES\n- 6: Fonte de Dados: Contas a Receber; Data Source: DATA_SOURCE_CONTAS_A_RECEBER\n- 7: Fonte de Dados: Contas a Receber Individual; Data Source: DATA_SOURCE_CONTAS_A_RECEBER_INDIVIDUAL\n- 8: Fonte de Dados: Delivery - Simples conferência de saldo; Data Source: DATA_SOURCE_DELIVERY_SIMPLES_CONFERENCIA_SALDO\n- 9: Fonte de Dados: Detalhe Financeiro; Data Source: DATA_SOURCE_DETALHE_FINANCEIRO\n- 10: Fonte de Dados: Despesa no Caixa; Data Source: DATA_SOURCE_DESPESA_CAIXA\n- 11: Fonte de Dados: Diferença de ANP entre o XML e o cadastro do produto; Data Source: DATA_SOURCE_DIFERENCA_ANP_PRODUTO_XML\n- 12: Fonte de Dados: Diferença entre Nota e Pedido Compra; Data Source: DATA_SOURCE_NOTA_X_PEDIDO_COMPRA\n- 13: Fonte de Dados: Detalhamento de Vendas de Kit; Data Source: DATA_SOURCE_DETALHAMENTO_VENDAS_KIT\n- 14: Fonte de Dados: Diferença XML e cadastro; Data Source: DATA_SOURCE_DIFERENCA_XML_CADASTRO\n- 15: Fonte de Dados: Empréstimo entre Filiais; Data Source: DATA_SOURCE_EMPRESTIMO_FILIAIS\n- 16: Fonte de Dados: Entrada de Mercadoria; Data Source: DATA_SOURCE_ENTRADA_MERCADORIAS\n- 17: Fonte de Dados: Frota; Data Source: DATA_SOURCE_FROTA\n- 18: Fonte de Dados: Fundo de caixa; Data Source: DATA_SOURCE_FUNDO_DE_CAIXA\n- 19: Fonte de Dados: Histórico de Consumo Personalizado; Data Source: DATA_SOURCE_HISTORICO_CONSUMO_PERSONALIZADO\n- 20: Fonte de Dados: Informações do caixa; Data Source: DATA_SOURCE_INFO_CAIXA\n- 21: Fonte de Dados: Kardex; Data Source: DATA_SOURCE_KARDEX\n- 22: Fonte de Dados: Leitura de Bombas de Combustíveis; Data Source: DATA_SOURCE_LEITURA_BOMBAS\n- 23: Fonte de Dados: Mapa de Venda; Data Source: DATA_SOURCE_MAPA_VENDA\n- 24: Fonte de Dados: Margem de lucro de combustíveis; Data Source: DATA_SOURCE_MARGEM_LUCRO_COMBUSTIVEIS\n- 25: Fonte de Dados: Margem Lucro de Combustível; Data Source: DATA_SOURCE_MARGEM_COMBUSTIVEL"
-   },
-   {
     "pergunta": "Como Incluir um Relatório Personalizado?",
     "resposta": "Para adicionar um novo relatório personalizado, vá em Relatórios > Relatórios Personalizados e clique em Incluir. Em seguida, insira um nome para o relatório, defina os Perfis (que estão vinculados a usuários) que poderão visualizar o relatório, selecione a Fonte de Dados e configure os filtros conforme a fonte de dados escolhida.\nPor fim, selecione o arquivo do relatório gerado no Jasper.\nApós todas as configurações, basta salvar o relatório.\nDepois de salvar, o relatório estará na lista de Relatórios Personalizados dentro da tela e no grupo para consulta."
    },
@@ -4612,10 +4564,6 @@
    {
     "pergunta": "Como funciona «Levantamento de informações» em «Mapa de Pista»?",
     "resposta": "Antes de configurar o Mapa de Pista, é importante levantar as características do Posto ou TRR para configurá-lo corretamente. Exemplo de Formulário\nO cliente deve validar o mapa de pista após as configurações. E no momento da implantação, o responsável deve solicitar que o cliente verifique os bicos e confirme se estão conforme o configurado, incluindo as informações de automação."
-   },
-   {
-    "pergunta": "Quais permissões são necessárias para «Mapa de Pista»?",
-    "resposta": "Administração>Permissão\nDentre as permissões que devem estar ativas para cadastro de mapa de pista, são:\n- Produto\n- Produto LMC\n- Bico\n- Bomba\n- Tanque"
    },
    {
     "pergunta": "Como funciona «LMC/LMP» em «Mapa de Pista»?",
@@ -4740,6 +4688,10 @@
    {
     "pergunta": "Como funciona «Opt-in Getnet (clientes que já utilizam EDI Getnet)» em «Configuração EDI»?",
     "resposta": "Opt-in Getnet = o cliente autoriza/habilita a Getnet a disponibilizar o Extrato Eletrônico para o conciliador financeiro indicado."
+   },
+   {
+    "pergunta": "Como funciona «Passo 1: Acesso ao menu no Portal Minha Conta» em «Configuração EDI»?",
+    "resposta": "https://site.getnet.com.br/get-ajuda-get-conta/como-acesso-a-minha-get-conta/\n1. Acesse o Portal Minha Conta com suas credenciais.\n2. No menu lateral, selecione a aba Relatórios.\n3. Clique em Extrato Eletrônico."
    },
    {
     "pergunta": "Como funciona «Passo 2: Seleção de ação» em «Configuração EDI»?",
@@ -5012,10 +4964,6 @@
     "resposta": "Na Auditoria do Sistema é possível verificar o registro das operações do sistema, inclusões, modificações ou exclusões, assim como a data e hora, usuário, filial que realizaram as operações. Para acessar o recurso utilize o caminho abaixo:\nwebPosto > Administração > Auditoria\nPreencha no campo “Detalhe” algum dado que tenha relação com a informação que queira verificar. Utilize os filtros para limitar a busca de forma que ela fique mais precisa. O filtro “Origem” determina se a busca exibirá os processos realizados no Retaguarda, da Integração com o PDV ou Ambos. Já os filtros “Operação” podem limitar a busca por inclusão (Incluir), edição e alterações realizadas (Editar) e exclusão (Excluir), a opção “Sem Filtro” exibirá resultados das três opções anteriores. Também é possível filtrar por “Usuário” para exibir somente o que foi realizado por um determinado usuário.\nÉ possível, por exemplo, pesquisar o usuário ou data de inclusão de um cartão pesquisando pelo seu número de autorização. Veja o exemplo abaixo de uma pesquisa pelo número de autorização “654123”, podemos observar que são quatro registros encontrados, duas inclusões, uma exclusão e uma alteração. Selecionando o registro, a tela exibirá no quadro a direita todas as informações relativas a ele.\nPodemos verificar na primeira imagem que: 1. A inclusão de um cartão foi realizada no dia 11/06/2024 às 11:25:18 2. A Administradora “ALELO CREDITO” 3. No valor de R$ 100 Já na segunda imagem verificamos: 4. No dia 11/06/20245 às 11:25:39. 5. Foi realizada alguma alteração no cartão. 6. No quadro a direita verificamos alterações na administradora de ALELO CREDITO para ALELO DEBITO, na data de “Bom Para” e na Taxa do cartão.\nOutro exemplo, buscando por PDV filtrando um dia específico podemos verificar:"
    },
    {
-    "pergunta": "O que é «Configurações de Rede» e como funciona?",
-    "resposta": "A Configuração de Rede no sistema, serve para configurarmos alguns parâmetros da rede de postos que será replicado em todas as filiais. Para usar precisa ir em:\nwebPosto > Admnistração > Rede\n- Cadastro (Rede)\n- Dados (Rede)\n- Financeiro (Rede)\n- Ordem de filial (Rede)\n- Fiscal (Rede)"
-   },
-   {
     "pergunta": "Como fazer o cadastro (Rede)?",
     "resposta": "Tela usada para padronizar alguns parâmetros de cadastro entre as filiais da rede.\nAdministração > Rede > Cadastro"
    },
@@ -5058,10 +5006,6 @@
    {
     "pergunta": "O que é «Fiscal (Rede)» e como funciona?",
     "resposta": "Tela usada para definir as configurações fiscais em rede, atualmente contendo somente a flag que habilita e desabilita o painel de registro fiscal em Fiscal > Registro Fiscal."
-   },
-   {
-    "pergunta": "O que é «Filial» e como funciona?",
-    "resposta": "- Dados Básicos (Filial)\n- Financeiro (Parâmetros)\n- Fechamento de Caixa (Parâmetros)\n- LMC/LMP (Filial)\n- Faturamento/NFe (Filial)\n- Cadastros (Filial)\n- NFSe (Filial)\n- TRR (Filial)\n- Parâmetros Fiscais (Filial)\n- Nota Entrada (Filial)\n- Parâmetros e funcionamento do Cálculo de Custo de Mercadoria Vendida (CMV)\n- Orçamento (Filial)\n- PDV (Filial)\n- Filial - Logomarca: regras de envio (PNG, 300x100, 2 MB) e atualização do MD5"
    },
    {
     "pergunta": "O que é «Dados Básicos» e como funciona?",
@@ -5308,6 +5252,10 @@
     "resposta": "Ao clicar em sim no alerta para emissão do certificado, será direcionado para uma tela para gerar o certificado, onde o sistema informa automaticamente o usuário, já recebido pela empresa certificadora, e deve ser inserida a senha criada durante o processo de aquisição.\nApós gerar o certificado é necessário realizar a instalação nas máquinas onde serão executadas rotinas de emissão de NFC-e e NF-e (PDV e Retaguarda), e também em casos de máquinas onde são executadas rotinas de manifestação de nota fiscal de entrada.\nCaminho para instalação a partir do retaguarda: Administração > Certificado > Instalar Certificado\nNo PDV há uma configuração para instalação já em operação.\nBusque a opção abaixo através do atalho Alt + P:\nQP-12027 - Trim.mp4\nObs.: O certificado Digital é por Filial/CNPJ.\nPor se tratar de um processo em empresa terceirada há um canal de suporte para orientação durante o auxílio ao cliente, caso seja necessário: Contato de suporte (para orientar o cliente durante processo de compra e validação) 61 3550-6685 (whatsApp)\nOpção 1 - Suporte ao Cliente (Suporte ao cliente selecionar) Opção 3 - Suporte Software House (Opção para suporte webPosto selecionar)"
    },
    {
+    "pergunta": "O que é «Plano de Contas» e como funciona?",
+    "resposta": "Este material tem o objetivo de mostrar o funcionamento e a configuração do Plano de Contas, e como afetará os relatórios financeiros abaixo:\n- Demonstrativo de Resultado\n- Fluxo de Caixa\n- Fluxo de Caixa Quadrimestral\n- Dinheiro, Receber, Pagar e Banco\n- Balanço Gerencial"
+   },
+   {
     "pergunta": "Como funciona «Cadastro» em «Plano de Contas»?",
     "resposta": "Para Cadastrar um Plano de Contas precisa ir em:\nwebPosto > Administração > Plano de Contas\nE preencher conforme o nível hierárquico desejável, ou seja, selecione o nível e clique em inserir.\n- É possível alterar um plano de contas, e também excluir caso ele não tenha tido movimentação.\n- É possível filtrar os planos de contas específicos.\n- Clicando em expandir ou recolher todos, apenas irá mudar a forma de exibição dos planos de contas.\n- É possível exportar e importar planos de contas.\n- A opção manutenção serve para o caso em que deseja modificar algum plano de contas, como por exemplo, existe em seu posto um plano de contas que você gostaria de desmembrar, ou até mesmo criar outro.\n- Dessa forma, é possível criar um novo plano de contas e usando a manutenção na opção plano de contas de origem é possível selecionar o plano de deseja modificar e na opção plano de conta destino seria o novo plano que deseja enviar todas as informações.\n- Ao clicar em confirmar, a alteração irá ocorrer, dessa forma, o plano de conta de origem, se desejar, poderá ser excluído, visto que não terá mais nada atrelado a ele."
    },
@@ -5322,6 +5270,10 @@
    {
     "pergunta": "Como funciona «Tipos de Plano de conta de Recebimento» em «Plano de Contas»?",
     "resposta": "É possível definir o tipo de plano de conta para as operações abaixo:\n- Suprimento\n- Fundo de Caixa\n- Serviço\nExemplo Quando é configurado um plano de conta do tipo Serviço (Ctrl + O), passa a ser exibido na lista de classificação do webPosto PDV."
+   },
+   {
+    "pergunta": "Como funciona «Tipos de Plano de conta de Pagamento» em «Plano de Contas»?",
+    "resposta": "É possível definir o tipo de plano de conta para as operações abaixo:\n- Despesa Operacional\n- Despesa Pessoal\n- Fundo de Caixa\n- Serviço"
    },
    {
     "pergunta": "Quais filtros posso usar em «Plano de Contas»?",
@@ -5565,7 +5517,7 @@
  },
  {
   "nome": "webPosto - WP Retaguarda - Fiscal",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 158 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 155 perguntas.",
   "faqs": [
    {
     "pergunta": "O que é «Simples Nacional, regras de preenchimento e comportamento dos campos no item da Nota Fiscal de Entrada» e como funciona?",
@@ -5690,14 +5642,6 @@
    {
     "pergunta": "O que é «Registro 1700» e como funciona?",
     "resposta": "Esta página apresenta o funcionamento e a geração do Registro 1700 do SPED, utilizado para o controle dos valores de retenções na fonte e dos respectivos saldos que podem ser aproveitados na apuração das contribuições. O conteúdo aborda as informações de períodos anteriores e do período atual, além das regras de utilização desses valores para dedução da contribuição devida, conforme a legislação aplicável e a obrigatoriedade definida para cada Unidade da Federação (UF)."
-   },
-   {
-    "pergunta": "Como funciona «Indicadores de Natureza da Retenção na Fonte (até 2013)» em «Registro 1700»?",
-    "resposta": "- 01 - Retenção por Órgãos, Autarquias e Fundações Federais\n- 02 - Retenção por outras Entidades da Administração Pública Federal\n- 03 - Retenção por Pessoas Jurídicas de Direito Privado\n- 04 - Recolhimento por Sociedade Cooperativa\n- 05 - Retenção por Fabricante de Máquinas e Veículos\n- 99 - Outras Retenções"
-   },
-   {
-    "pergunta": "Como funciona «Indicadores de Natureza da Retenção na Fonte (a partir de 2014)» em «Registro 1700»?",
-    "resposta": "Para Rendimentos sujeitos ao Regime Não Cumulativo (PJ Tributada pelo Lucro Real) e ao Regime Cumulativo (PJ Tributada pelo Lucro Presumido/Arbitrado)\n- 01 - Retenção por Órgãos, Autarquias e Fundações Federais\n- 02 - Retenção por outras Entidades da Administração Pública Federal\n- 03 - Retenção por Pessoas Jurídicas de Direito Privado\n- 04 - Recolhimento por Sociedade Cooperativa\n- 05 - Retenção por Fabricante de Máquinas e Veículos\n- 99 - Outras Retenções (Rendimentos sujeitos à regra geral de incidência)"
    },
    {
     "pergunta": "Como funciona «Para Rendimentos sujeitos ao Regime Cumulativo, auferido por Pessoa Jurídica Tributada pelo Lucro Real» em «Registro 1700»?",
@@ -5846,10 +5790,6 @@
    {
     "pergunta": "Como funciona «Origem» em «Tabela CST x CSOSN»?",
     "resposta": "0 - Nacional, exceto as indicadas nos códigos 3 a 5\n1 - Estrangeira - Importação direta, exceto a indicada no código 6\n2 - Estrangeira - Adquirida no mercado interno, exceto a indicada no código 7\n3 - Nacional, mercadoria ou bem com Conteúdo de Importação superior a 40%\n4 - Nacional, cuja produção tenha sido feita em conformidade com os processos produtivos básicos de que tratam o Decreto-Lei nº 288/67 e as Leis nºs 8.248/91, 8.387/91, 10.176/01 e 11.484/07\n5 - Nacional, mercadoria ou bem com Conteúdo de Importação inferior ou igual a 40%\n6 - Estrangeira - Importação direta, sem similar nacional, constante em lista de Resolução CAMEX\n7 - Estrangeira - Adquirida no mercado interno, sem similar nacional, constante em lista de Resolução CAMEX"
-   },
-   {
-    "pergunta": "Como funciona «Código da Situação Tributária (CST)» em «Tabela CST x CSOSN»?",
-    "resposta": "O CST é a origem (indicada acima) mais 2 números:\n00 - Tributada integralmente\n10 - Tributada e com cobrança do ICMS por substituição tributária\n20 - Com redução da BC\n30 - Isenta / não tributada e com cobrança do ICMS por substituição tributária\n40 - Isenta\n41 - Não tributada\n50 - Com suspensão\n51 - Com diferimento\n60 - ICMS cobrado anteriormente por substituição tributária\n70 - Com redução da BC e cobrança do ICMS por substituição tributária\n90 - Outras"
    },
    {
     "pergunta": "Como funciona «Simples (CSOSN)» em «Tabela CST x CSOSN»?",
@@ -6203,8 +6143,12 @@
  },
  {
   "nome": "webPosto - WP Retaguarda - Contábil",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 146 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 151 perguntas.",
   "faqs": [
+   {
+    "pergunta": "Como fazer o cadastros?",
+    "resposta": "Antes de começar a usar um módulo contábil, como o de uma ferramenta de contabilidade, é fundamental realizar alguns cadastros iniciais para garantir que o sistema esteja configurado corretamente e que as informações contábeis sejam registradas de forma precisa e organizada.\n- Cadastro de Plano de Conta Contábil (Contábil)\n  - Estoque Contábil x Estoque Gerencial\n- Cadastro de Histórico Padrão (Contábil)\n- Cadastro de Mapeamento de Operação (Contábil)\n- Conta Contábil Referencial"
+   },
    {
     "pergunta": "Como fazer o cadastro de Plano de Conta Contábil?",
     "resposta": "A tela Plano de Contas Contábeis permite cadastrar, configurar, consultar, alterar, excluir, importar e exportar o plano de contas utilizado pela empresa. O cadastro pode ser realizado manualmente ou por meio da importação de um arquivo, permitindo definir a identificação, a estrutura hierárquica e as classificações contábeis das contas, como Custos, Despesas e Contas de Compensação."
@@ -6362,10 +6306,6 @@
     "resposta": "Os Relatórios Contábeis permitem consultar, analisar e acompanhar as informações geradas pela escrituração contábil da empresa. Eles auxiliam na conferência dos lançamentos, saldos e movimentações das contas, além de fornecer informações para análise e acompanhamento da situação contábil.\nOs relatórios estão organizados de acordo com sua finalidade, facilitando a consulta das funcionalidades, configurações e formas de utilização de cada um.\nAcesse: Relatórios > Contábil > (selecione a opção desejada)."
    },
    {
-    "pergunta": "Como funciona «Relatórios disponíveis» em «Relatórios > Contábil»?",
-    "resposta": "- Relatório > Plano de Contas Contábil\n- Relatório > Balancete (Contábil)\n- Relatório > Razão Analítico (Contábil)\n- Relatório > Diário Geral (Contábil)\n- Relatório > Balanço (Contábil)\n- Relatório > DRE Contábil\n- Relatório > Comparativo Banco e Contábil\n- Relatório > Demonstração de Fluxo de Caixa - DFC (Contábil)\n- Relatório > Plano de Contas Referencial (Contábil)\n- Relatório > Razão Cheque Troco (Contábil)\n- Relatório > Saldo Conta Contábil"
-   },
-   {
     "pergunta": "O que mostra o relatório «Relatório > Plano de Contas Contábil» e como gerá-lo?",
     "resposta": "O Plano de Contas Contábil apresenta a estrutura das contas utilizadas na escrituração contábil da empresa, organizando-as de acordo com sua classificação e características.\nO relatório permite consultar e filtrar as contas cadastradas, facilitando a localização de contas específicas e a análise da estrutura do plano de contas."
    },
@@ -6404,6 +6344,10 @@
    {
     "pergunta": "Como acessar «Relatório > Razão Analítico»?",
     "resposta": "Acesse: Contábil > Revisões Contábeis > Razão Analítico\nAcesse a página desta tela pelo link acima."
+   },
+   {
+    "pergunta": "O que é «Relatório > Razão Analítico»?",
+    "resposta": "O relatório pode ser utilizado para:\n- Consultar a movimentação de uma conta contábil;\n- Conferir os lançamentos realizados em determinado período;\n- Analisar a composição dos saldos das contas;\n- Auxiliar na conferência e revisão da escrituração contábil;\n- Identificar lançamentos específicos por conta e período."
    },
    {
     "pergunta": "Como configurar «Relatório > Razão Analítico»?",
@@ -6582,16 +6526,32 @@
     "resposta": "Data inicial / Data final > Momento: período de interesse para realizar a revisão de contabilização (Ambos, Provisão ou Quitação) > Selecione a caixa para “Recontabilizar documentos já contabilizados” (opcional), marque o tipo de documento que deseja contabilizar ex: Títulos a pagar. Após isso, clique em \"Gerar\".\nNa próxima tela, selecione os documentos marcando as caixas de seleção ou marcando a opção “Marcar Todos” para selecionar todos os documentos de uma única vez.\nDocumentos que não possuem mapeamento de operação pode-se utilizar a opção “ Sugerir Mapeamento” onde, o sistema irá sugerir automaticamente um mapeamento para a operação, utilizando mapeamentos criados anteriormente.\nEnviar os documentos para contabilização selecione “Enviar para Contabilização”.\nConfira todas as informações e mapeamento de operações do documento a ser contabilizado."
    },
    {
+    "pergunta": "O que é «Notas de Entrada» e como funciona?",
+    "resposta": "Notas de Entrada -> contabilizam todas as movimentações fiscais e financeiras das compras e entradas de mercadorias ou serviços no posto que geram documentos fiscais. Incluem, por exemplo.\n- compras de combustíveis;\n- produtos da conveniência;\n- notas de serviços;\n- fretes, seguros e despesas acessórias;\n- impostos destacados na NF (ICMS, IPI, etc.);\n- atualização de estoque;\n- lançamentos financeiros e contábeis automáticos."
+   },
+   {
     "pergunta": "Como funciona «Contábil-> Contabilização-> Data inicial/Data final > Momento(provisão/quitação)-> Notas de Entrada-> Gerar» em «Notas de Entrada»?",
     "resposta": "Notas de Entrada é sempre o momento “Provisão”."
+   },
+   {
+    "pergunta": "O que é «Notas de Saída» e como funciona?",
+    "resposta": "Notas de Saída -> contabilizam-se todas as operações fiscais relacionadas às vendas e faturamentos do posto. Isso inclui:\n- vendas de combustíveis;\n- vendas da conveniência;\n- notas fiscais emitidas para clientes;\n- cupons fiscais integrados ao financeiro;\n- devoluções de venda;\n- transferências entre filiais;\n- impostos incidentes nas saídas (ICMS, PIS, COFINS etc.);\n- contas a receber geradas pelas vendas;\n- baixa e movimentação de estoque."
    },
    {
     "pergunta": "O que é «Caixas» e como funciona?",
     "resposta": "Caixa-> contabilizam-se as movimentações financeiras do caixa operacional do posto, ou seja, tudo que entra e sai diariamente no caixa físico e nos fechamentos dos operadores.\nIncluem, por exemplo.\n- sangrias;\n- suprimentos de caixa;\n- diferenças de caixa (faltas/sobras);"
    },
    {
+    "pergunta": "Como funciona «Contábil-> Contabilização-> Data inicial/Data final > Momento(provisão/quitação)-> Caixas-> Gerar» em «Caixas»?",
+    "resposta": "Esses lançamentos costumam gerar automaticamente:\n- débito/crédito em contas contábeis;\n- movimentação no fluxo de caixa;\n- conciliação financeira;\n- saldos de caixa diário;\n- conferência de recebimentos por forma de pagamento."
+   },
+   {
     "pergunta": "O que é «Ctes» e como funciona?",
     "resposta": "CT-e (Conhecimento de Transporte Eletrônico): contabiliza os documentos fiscais de transporte vinculados às operações do posto, principalmente fretes de combustíveis, mercadorias e transferências.\nIncluem, por exemplo.\n- fretes sobre compras de combustíveis;\n- fretes de mercadorias da conveniência;\n- CT-es vinculados às notas de entrada;\n- despesas de transporte;\n- impostos do CT-e (ICMS, PIS, COFINS quando aplicável);\n- contas a pagar para transportadoras;\n- rateio de frete no custo do estoque;\n- fretes de transferência entre filiais;\n- manifestação e conferência fiscal do documento."
+   },
+   {
+    "pergunta": "Como funciona «Contábil-> Contabilização-> Data inicial/Data final > Momento(provisão/quitação)-> Ctes-> Gerar» em «Ctes»?",
+    "resposta": "Dependendo da parametrização, o CT-e pode:\n- aumentar o custo médio do combustível/produto;\n- ser lançado como despesa operacional;\n- gerar obrigação financeira automática;\n- integrar com SPED Fiscal e contabilidade."
    },
    {
     "pergunta": "O que é «Cheques a Receber» e como funciona?",
@@ -6702,10 +6662,6 @@
     "resposta": "Esta funcionalidade tem por objetivo configurar uma conta contábil a um determinado tipo de documento, por exemplo: Cheque a pagar, Cheque a receber, Titulo a pagar, etc.\nVá na opção > Contábil > Menu > Operações Contábeis\nAo clicarmos em OPERAÇÕES CONTÁBEIS será exibido duas colunas: a da esquerda com algumas operações comuns (descrição) e a coluna da direita (conta contábil) onde será definido a conta contábil daquela operação.\nAo configurar um Mapeamento de Operação com a “Origem Contábil” “Operação Contábil”, a conta contábil que irá para o lançamento contábil será a conta configurada na tela de Operações contábil, de acordo com a operação que estiver sendo realizada.\nPor exemplo, vou definir a conta contábil “Fornecedores Diversos” para a Operação Contábil quando o mapeamento utilizado for para um “Título a Pagar”.\nVá ao Mapeamento de Operação que deseja utilizar em algum Título a ser pago e defina a Operação Contábil como Débito. Neste caso, quando for contabilizar, irá Debitar Fornecedores Diversos e Creditar conta bancária."
    },
    {
-    "pergunta": "O que é «Revisões Contábeis» e como funciona?",
-    "resposta": "A seção Revisões Contábeis reúne as principais rotinas destinadas à consulta, análise, conferência e acompanhamento das informações contábeis. Por meio dessas funcionalidades, é possível revisar operações, consultar demonstrativos e acompanhar a consistência dos dados contábeis.\nVá em > Contábil > Revisões Contábeis\n- Balancete Analítico (Contábil)\n- Demonstração das Mutações do Patrimônio Líquido - DMPL (Contábil)\n- Manutenção de Operações Contábeis (Contábil)\n- Monitor de Conciliação (Contábil)\n- Razão Analítico (Contábil)"
-   },
-   {
     "pergunta": "O que é «Balancete Analítico» e como funciona?",
     "resposta": "A opção “Balancete Analítico” é utilizada para facilitar os processos de consulta, auditoria e conciliação contábil, permitindo analisar as movimentações e os saldos das contas contábeis sem a necessidade de consultar o relatório completo de Razão Analítico.\nwebPosto > Contábil > Revisões Contábeis > Balancete Analítico"
    },
@@ -6716,6 +6672,10 @@
    {
     "pergunta": "Como funciona «Opções do cabeçalho» em «Balancete Analítico»?",
     "resposta": "Após realizar a consulta, ao clicar com o botão direito do mouse sobre o cabeçalho das colunas, estão disponíveis as seguintes opções:\n- A opção “Mostrar lista de campos” permite personalizar a organização das informações apresentadas no resultado da consulta, podendo arrastar os campos disponíveis para diferentes áreas do relatório.Os campos podem ser posicionados em:Como utilizar: Arraste o campo desejado da Lista de campos para a área em que deseja apresentá-lo.\n  - Área da linha: organiza os campos como linhas do resultado.\n  - Área da coluna: organiza os campos como colunas.\n  - Área do filtro: permite utilizar o campo como filtro para restringir as informações apresentadas.\n  - Área de dados: apresenta os valores ou informações correspondentes ao campo.\nExemplo: um campo colocado na Área do filtro pode ser utilizado para filtrar a consulta, enquanto um campo colocado na Área da coluna passa a ser apresentado como uma coluna no resultado.\n- A opção “Mostrar diálogo de pré-filtro” permite criar filtros personalizados para definir quais informações serão apresentadas na consulta.\n- Ao selecionar essa opção, o Construtor do Filtro será aberto, permitindo adicionar as condições desejadas e aplicar o filtro à consulta.\n- No Construtor do Filtro, é possível:\n  - Adicionar novas condições para filtrar os dados;\n  - Definir os critérios que serão utilizados na consulta;\n  - Abrir um filtro previamente salvo;\n  - Salvar como um filtro para utilização posterior;\n  - Aplicar o filtro criado;\n  - OK: confirmar a configuração;\n  - Cancelar: sair sem aplicar as alterações."
+   },
+   {
+    "pergunta": "Como funciona «Opções de exportação» em «Balancete Analítico»?",
+    "resposta": "Após realizar a consulta, o Balancete Analítico também pode ser exportado em diferentes formatos, conforme a necessidade:\n- Exportar PDF\n- Exportar XLSX\n- Exportar CSV"
    },
    {
     "pergunta": "O que é «Razão Analítico» e como funciona?",
@@ -6943,7 +6903,7 @@
  },
  {
   "nome": "webPosto - WP Retaguarda - TRR",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 21 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 20 perguntas.",
   "faqs": [
    {
     "pergunta": "O que é «Saída TRR» e como funciona?",
@@ -6990,10 +6950,6 @@
     "resposta": "Na aba “ TRR ” em “ Estoque/Cliente “ clique em Incluir e selecione o Estoque e o Cliente e salve este cadastro para vincular a empresa que irá realizar o Delivery e o Estoque criado para controlar essas movimentações."
    },
    {
-    "pergunta": "Como funciona «Incluir relatório personalizado» em «Vendas e controle de estoque para Delivery de Combustível»?",
-    "resposta": "1. Acesse Relatórios > Relatório Personalizado\n2. Clique em Incluir\n3. Nome: \"FICHA DE MOVIMENTOS PARA SIMPLES CONFERÊNCIA DE SALDO FÍSICO\"\n4. Fonte de Dados: Delivery - Simples conferência de saldo\n5. Marque os filtros: Estoque, Data Inicial e Data Final (opcionalmente, Produto)\n6. Selecione o arquivo do modelo (.jrxml)\n7. Clique em Salvar\nO relatório consulta exclusivamente os registros de movimentação de estoque. Isso significa que:\n- Somente notas que geraram registro de movimentação aparecem no relatório"
-   },
-   {
     "pergunta": "Como irá funcionar todo o processo de venda e controle?",
     "resposta": "Serão feitas as vendas no webPostoPDV, com o cliente (empresa que faz o delivery) identificado na venda, após isso no Retaguarda terá que realizar o pedido na aba TRR, aprovar e faturar, após isso enviar a NFe.\n2025-05-12 14-19-18.mp4"
    },
@@ -7033,7 +6989,7 @@
  },
  {
   "nome": "webPosto - WP Retaguarda - Integrações (Retaguarda)",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 49 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Retaguarda). 48 perguntas.",
   "faqs": [
    {
     "pergunta": "Como funciona a integração «Auditoria de Tributos - IMendes» com o webPosto?",
@@ -7082,10 +7038,6 @@
    {
     "pergunta": "Como funciona «Chave de Integração» em «Binx»?",
     "resposta": "Chave de Integração Binx no Retaguarda.\nwebPosto > Administração > Filial > Integração"
-   },
-   {
-    "pergunta": "Como funciona «Coleção de API´s» em «Binx»?",
-    "resposta": "https://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_BICO/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_CAIXA/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_CARTAO/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_CHEQUE/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_COMPRA_ITEM/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_DUPLICATA/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_LMC/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_PDV/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_PRODUTO_EMPRESA/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_PRODUTO/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/TANQUE_COMBUSTIVEL/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_TITULO_PAGAR/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_TITULO_RECEBER/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_USUARIO_EMPRESA/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_USUARIO/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_VENDA_FORMA_PAGAMENTO/REDE\nhttps://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_VENDA_ITEM/REDE"
    },
    {
     "pergunta": "Como funciona a integração «Boa Vista (Conciliadora)» com o webPosto?",
@@ -7234,17 +7186,191 @@
   ]
  },
  {
-  "nome": "webPosto - WP PDV - Geral",
-  "descricao": "Perguntas e respostas do manual webPosto (WP PDV). 155 perguntas.",
+  "nome": "webPosto - WP PDV - Acessando e conhecendo o WP PDV",
+  "descricao": "Perguntas e respostas do manual webPosto (WP PDV). 44 perguntas.",
   "faqs": [
    {
-    "pergunta": "O que é «WP PDV» e como funciona?",
-    "resposta": "- Notas de Atualização: Versão atual: 25.10.5.3; Download\n- Acessando e conhecendo o WP PDV\n  - Tela inicial (WP PDV)\n  - Aprimoramentos do PDV\n  - Abastecimentos pendentes (WP PDV)\n  - Finalizar a venda com cliente identificado\n  - Finalizar a venda sem identificar o cliente (WP PDV)\n  - Consulta de NFCe no WP PDV\n  - Como dar baixa em um abastecimento como Aferição\n  - Fechamento de Turno\n  - Ajustes e legendas dos Bicos\n  - Operações do WP PDV\n  - Como alterar a Logo do WP PDV\n  - Troca de Valores\n- Parametrizações básicas para implantar o WP PDV\n- Classificar forma de pagamento em abastecimentos pendentes\n- Correção de NFCe com Erro ou em Contingência\n- Desconto de produto no WP PDV\n- Instalação e Configuração (WP PDV)\n  - Postgres 12 (versão recomendada)\n  - Postgres 9 (versão obsoleta)\n  - Configurações da Automação e Impressora (WP PDV)\n  - Configuração de Login com Cartão Identfid no WP PDV\n  - Configuração de PDV Auxiliar\n  - Configuração do Pulser\n  - Medidores de Tanque\n  - Carga e Descarga para Telemed\n  - Como realizar uma manutenção no Banco de Dados\n- Pré-Venda\n  - Pré-venda (WP PDV)\n  - Pré-venda Direta\n- Integração com terminais de Busca de Preço\n- Serviço de Automação\n  - Configuração Horustech\n  - Configuração EZtech\n  - Configuração Fusion\n  - Como configurar o serviço de automação com dois ou mais concentradores\n- Solicitar Recarga de celular\n- Impressoras\n  - Instalando impressora Elgin I9 pela porta COM\n  - Instalando impressora Elgin I9 pelo Spooler\n  - Instalando impressora Epson TM-T20 pela porta COM\n  - Instalando impressora Epson TM-T20 pelo Spooler\n  - Instalando impressora Bematech 4200 pela Porta COM\n  - Instalando impressora Bematech 4200 pelo Spooler\n  - Instalando impressora Bematech 2800 pela Porta COM\n  - Instalando Impressora Sweda SI-250\n  - Configuração para imprimir código de barras de abastecimentos via Impressora de Disparo\n- Instalação da Gaveta\n- Utilizar Base do PMPF para o cálculo dos impostos na venda\n- Coleta de Valores\n- Assinatura Digital no WP PDV (Mesa Digitalizadora)\n- Cartão Identifid"
+    "pergunta": "O que é «Tela inicial» e como funciona?",
+    "resposta": "No PDV, o login pode ser feito de duas maneiras:\n- Digitando código de usuário e senha.\n- Usando a biometria.\nEssas congurações são feitas no Cadastro de funcionário no webPosto.\nApós o login e senha será solicitado para fazer a abertura de turno, pressionando [F10]. Depois conrme a abertura do turno. O turno é definido por funcionário."
    },
    {
-    "pergunta": "O que é «Acessando e conhecendo o WP PDV» e como funciona?",
-    "resposta": "Troca de Valores\nComo alterar a Logo do WP PDV\nOperações do WP PDV\n- Como realizar recebimentos de notas e duplicatas no WP PDV\n- Atalhos do WP PDV\n- Unificar abastecimento no WP PDV\n- Consultar tabela de Clientes no WP PDV\n- Consulta de Tabela de Produtos no WP PDV\n- Como realizar um Suprimento de Caixa no WP PDV\n- Como lançar uma Despesa no WP PDV\nAjustes e legendas dos Bicos\nFechamento de Turno\nComo dar baixa em um abastecimento como Aferição\nConsulta de NFCe no WP PDV\nFinalizar a venda sem identificar o cliente (WP PDV)\nFinalizar a venda com cliente identificado\nAbastecimentos pendentes (WP PDV)\nAprimoramentos do PDV\nTela inicial (WP PDV)"
+    "pergunta": "Como funciona «Abertura de Caixa» em «Tela inicial»?",
+    "resposta": "Após a abertura do turno, a próxima tela será a de confirmação da abertura de caixa com [F10], todo usuário que “acessar” o PDV pela primeira vez, o sistema ira solicitar essa abertura, independente do turno. Para usar essa função de fechamento de caixa basta pressionar [F7]:"
    },
+   {
+    "pergunta": "Como funciona «Informações do PDV» em «Tela inicial»?",
+    "resposta": "Tela principal possui algumas informações do PDV:\n1. Parte superior possui data, turno aberto e operador.\n2. Logo abaixo os bicos congurados, contendo número do bico, tipo de combustível, quantidade de abastecimentos por turno e abaixo valor do último abastecimento feito.\n3. No canto inferior esquerdo é um campo de livre digitação para digitar os atalhos dos bicos ou outras funções que mostraremos mais adiante.\n4. No canto inferior direito possui o menu contendo [Venda], [Lançamento], [Caixa/Turno], [Consulta] e [Outros]."
+   },
+   {
+    "pergunta": "O que significa cada campo de «Tela inicial»?",
+    "resposta": "Os três ícones que ficam abaixo da imagem do PDV, no canto esquerdo superior, indicam o funcionamento dos serviços do Concentrador, Impressora e Integra, da esquerda para a direita. O ícone em verde significa que os serviços estão funcionando plenamente, em amarelo que algum erro está ocorrendo, em vermelho sinaliza algum erro grave ou que o serviço está sem funcionar. Se o ícone da direita estiver em amarelo ou vermelho, as informações do PDV podem não estar sendo integradas no webPosto Retaguarda. Caso algum ícone sinalizador esteja amarelo ou vermelho, será necessário que o Suporte verifique a causa para realizar a correção."
+   },
+   {
+    "pergunta": "O que é «Aprimoramentos do PDV» e como funciona?",
+    "resposta": "Acesse os menus do sistema clicando no canto inferior direito, tais como: Venda, Lançamentos, Caixa/Turno, Consulta e Outros:"
+   },
+   {
+    "pergunta": "Como funciona «Menu Venda» em «Aprimoramentos do PDV»?",
+    "resposta": "Temos todas as operações feitas até agora, só que de uma forma mais manual, para cada operação de venda possui um ícone correspondente.\n[Incluir Abastecimento] - serve para abrir a tela de abastecimentos pendentes.\n[Incluir produto] - serve para produtos que não são do tipo Combustível."
+   },
+   {
+    "pergunta": "Como funciona «Menu Lançamentos» em «Aprimoramentos do PDV»?",
+    "resposta": "Neste menu apresentamos uma variedade de lançamentos financeiros."
+   },
+   {
+    "pergunta": "Como funciona «Menu Caixa/Turno» em «Aprimoramentos do PDV»?",
+    "resposta": "Neste menu, você pode facilmente efetuar o fechamento e abertura de caixa e turno."
+   },
+   {
+    "pergunta": "O que é «Abastecimentos pendentes» e como funciona?",
+    "resposta": "Digite a letra A-[Abastecimentos] ou B-[Bicos] no canto inferior esquerdo e pressionar [ENTER], será apresentado na tela todos os abastecimentos. Se pressionar a tecla [Barra de Espaço] ou clicando 2x no abastecimento, esse registro será selecionado para tela de venda.\nPara apresentar na tela os abastecimentos especícos de um determinado bico basta digitar a letra [B] acompanhado do número do bico e pressionar [ENTER], ou clicar 2x no bico desejado:"
+   },
+   {
+    "pergunta": "Como funciona «Selecionando abastecimento por valor» em «Abastecimentos pendentes»?",
+    "resposta": "Basta digitar [A] acompanhado pelo valor desejado, caso tenha somente um abastecimento no valor escolhido, o PDV já vai abrir a tela para Fechar a Venda, caso contrário, abrirá a tela para selecionar o abastecimento desejado. Pode ser feito em sequência para vários abastecimentos:"
+   },
+   {
+    "pergunta": "O que é «Finalizar a venda com cliente identificado» e como funciona?",
+    "resposta": "Basta pressionar a tecla [F12] na tela principal logo após pressionar:\n[ F4 ]Identicação da venda - seleciona cliente já cadastrado no sistema [F5] Identicar cliente - liberado para cliente que não está cadastrado no sistema.\nApós a Identicação do cliente, já vai aparecer a tela de nalização de venda com o cliente identicado, agora basta selecionar os abastecimentos:"
+   },
+   {
+    "pergunta": "Como funciona «Selecionando os abastecimentos» em «Finalizar a venda com cliente identificado»?",
+    "resposta": "Se desejar poderá incluir produtos na venda com cliente identicado ou não, utilizando o [F11]:\nFinalizando a venda [F10], depois que as formas de pagamentos foram selecionadas, pressione [F10] novamente:\nIdenticando cliente na tela de fechamento da venda, com abastecimentos já selecionados [F12]:\n[F4] Identicação da venda - seleciona cliente já cadastrado no sistema [F5] Identicar cliente - liberado para cliente que não está cadastrado no sistema. Após preencher os dados para Identicação de cliente basta pressionar [F10] para voltar a tela de fechamento da venda."
+   },
+   {
+    "pergunta": "Como funciona «Fechando a venda [F10]» em «Finalizar a venda com cliente identificado»?",
+    "resposta": "Selecionar a forma de pagamento desejada e pressionar [F10]:"
+   },
+   {
+    "pergunta": "O que é «Finalizar a venda sem identificar o cliente» e como funciona?",
+    "resposta": "Com os abastecimentos selecionados, basta pressionar [F10] ou clicar em Fechar Venda, assim o PDV abrirá a tela de Forma de Pagamento para escolher o tipo de pagamento permitido.\nEsses tipos de pagamentos podem ser selecionados através das teclas de atalho:\n- -Cartão [P]: -Dinheiro [D]; -Cartão [P]\n- -Notas [N]: -Cheque [C]; -Cheque pré [H]\n- -TEF [T]: -Carta [R]; -Vale [V]\n- -Pré-pago [G]"
+   },
+   {
+    "pergunta": "Como funciona «Usando forma de pagamento diversos [F2]» em «Finalizar a venda sem identificar o cliente»?",
+    "resposta": "Pressionando [F2] o PDV habilitará as formas de pagamentos disponíveis no sistema, assim poderá selecionar mais de um tipo de pagamento, caso queira limpar as formas de pagamento e selecionar outra basta pressionar [F9].\nApós selecionar os tipos de pagamentos, será necessário clicar em confirmar ou pressionar [F10], a partir desse momento o sistema irá abrir a tela para impressão da NFCe."
+   },
+   {
+    "pergunta": "Como fazer a consulta de NFCe no WP PDV?",
+    "resposta": "Para consultar NFCe feitas, basta pressionar [CTRL] + [E] na tela principal, depois navegar entre as opções: Autorizadas [F1], Contingência [F2], Com Erro [F3], Canceladas [F4], Inutilizadas [F5], Todas [F6]."
+   },
+   {
+    "pergunta": "Como funciona «Cancelamento da NFCe ou SAT» em «Consulta de NFCe no WP PDV»?",
+    "resposta": "Navegue até a tela de Autorizadas [F1], selecione o registro e na parte inferior da tela de consulta clique em Cancelar, será solicitado o motivo."
+   },
+   {
+    "pergunta": "Como funciona «Inutilizando a NFCe» em «Consulta de NFCe no WP PDV»?",
+    "resposta": "Pode ser feita com os documentos em Contingência [F2] ou Com Erro [F3], para fazer esse procedimento basta selecionar o registro e clicar em Inutilizar."
+   },
+   {
+    "pergunta": "Como funciona «Corrigindo a NFCe ou cliente» em «Consulta de NFCe no WP PDV»?",
+    "resposta": "Só pode ser corrigido quando a NFCe estiver em Contingência [F2] ou Com Erro [F3] sendo assim basta selecionar o registro e clicar em Corrigir ou Corrigir Cliente. Enviar por E-mail, reimprimir ou visualizar, somente com as notas autorizadas."
+   },
+   {
+    "pergunta": "Como dar baixa em um abastecimento como Aferição?",
+    "resposta": "Para fazer aferição, digite B [Bicos] ou A [Abastecimentos] no canto inferior esquerdo da tela principal do PDV. Quando todos os abastecimentos aparecerem na tela, pressione a tecla [A]. Na parte superior da tela de abastecimentos pendentes, surgirá a mensagem: ‘Selecione os abastecimentos para aferição’. Selecione-os usando a [barra de espaço] do teclado.\nApós selecionar os abastecimentos para aferição, pressione [A] novamente. Surgirá a mensagem ‘Confirma Abastecimentos como Aferição’. Clique em [SIM].\nUWPb5QJ86w.mp4"
+   },
+   {
+    "pergunta": "O que é «Fechamento de Turno» e como funciona?",
+    "resposta": "No fechamento de Turno a primeira tela que apresenta é a de NFC-e pendente, será necessário corrigir os documentos para que o Caixa no webPosto[Retaguarda] seja fechado:\nA tela seguinte é referente às movimentações feitas durante o turno que está sendo fechado, apuração de caixa em valores, encerrantes, aferições, produtos, vendas, cheques, cartões, notas, carta frete, despesas e caixas:\nApurado, apresenta os valores movimentados no caixa, gerando um Valor Disponível que seria o [total da primeira coluna] menos [total da segunda coluna] como segue na imagem:"
+   },
+   {
+    "pergunta": "Como funciona «Encerrantes» em «Fechamento de Turno»?",
+    "resposta": "Mostra o Inicial e Final do turno, e vendas pendentes por produtos:"
+   },
+   {
+    "pergunta": "Como funciona «Aferições» em «Fechamento de Turno»?",
+    "resposta": "Lista quantidades, produtos, funcionários de todas aferições feitas."
+   },
+   {
+    "pergunta": "Como funciona «Produtos» em «Fechamento de Turno»?",
+    "resposta": "Lista todos os produtos movimentados agrupando-os por grupo e produto."
+   },
+   {
+    "pergunta": "Como funciona «Vendas» em «Fechamento de Turno»?",
+    "resposta": "Mostra todas as vendas agrupando-os por forma de pagamento, exemplo:\n[Grupo 1] Lista um resumo de todas as formas de pagamento. [Grupo 2] Detalhes de cartões. [Grupo 3] Detalhes de Notas. [Grupo 4] Detalhes em Dinheiro."
+   },
+   {
+    "pergunta": "Como funciona «Cartões» em «Fechamento de Turno»?",
+    "resposta": "Apresenta os cartões por Administradora e separando por autorização e cupom:"
+   },
+   {
+    "pergunta": "Como funciona «Caixas» em «Fechamento de Turno»?",
+    "resposta": "Onde há filtros de turnos do dia, quanto de turnos de datas anteriores:\n1- Filtra movimentos de caixa por operador ou caixa. 2 - Filtra por turnos de datas anteriores.\nFinalizando o fechamento de Turno, nessa etapa pode ser fechado todos os caixas ou somente o caixa em questão, clicando em [Fechar Caixa Selecionado] ou [Fechar Todos os Caixas], por último pressione [F10] ou clique em [Conrma]. Na próxima tela será solicitado os relatórios para impressão, selecione o relatório ou não, e pressione [F10]:"
+   },
+   {
+    "pergunta": "O que é «Ajustes e legendas dos Bicos» e como funciona?",
+    "resposta": "Ao pressionar o [botão direito] do mouse abaixo dos bicos, é possível abrir os menus de Legenda e configurações."
+   },
+   {
+    "pergunta": "Como funciona «Menu Legenda» em «Ajustes e legendas dos Bicos»?",
+    "resposta": "Mostra todas as legendas de cores dos bicos, de acordo com a movimentação:"
+   },
+   {
+    "pergunta": "Como funciona «Menu de congurações» em «Ajustes e legendas dos Bicos»?",
+    "resposta": "É possível ajustar a quantidade de linhas e colunas para a apresentação dos ícones dos bicos:\n[Linhas +]: aumenta o número de linhas, quanto mais linhas menores serão os ícones. [Linhas - ]: diminui o número de linhas, quanto menos linhas maiores serão os ícones. [Colunas +]: aumenta o número de colunas, quanto mais colunas mais ícones caberão na tela. [Colunas - ]: diminui o número de colunas, quanto menos colunas menos espaço para os ícones."
+   },
+   {
+    "pergunta": "O que é «Operações do WP PDV» e como funciona?",
+    "resposta": "Pressionando o [botão direito] do mouse a direita da tela do PDV, é aberto o menu geral, onde possui todas as operações do PDV:"
+   },
+   {
+    "pergunta": "Como lançar uma Despesa no WP PDV?",
+    "resposta": "Para classificar um plano de contas para lançamentos de despesas na pista basta selecionar o tipo como Despesa Operacional.\nMais informações em Plano de Contas.\nNo Menu de Lançamentos [F3], há a opção de Despesas [F9], preencha o valor em dinheiro e classifique o plano de conta associado a despesa que está sendo lançada.\nApós confirmar será impresso um comprovante."
+   },
+   {
+    "pergunta": "Como realizar um Suprimento de Caixa no WP PDV?",
+    "resposta": "Em alguns cenários, é necessário colocar valores em dinheiro no caixa, para isso realizamos o lançamento de um Suprimento. Acesse o Menu de Lançamentos [F3], pelo Menu principal ou diretamente pelo atalho [Ctrl+S].\nSelecione a Conta, preencha o valor do suprimento, classifique e digite uma observação caso necessário."
+   },
+   {
+    "pergunta": "Como fazer a consulta de Tabela de Produtos no WP PDV?",
+    "resposta": "Para consultar a tabela de produtos no PDV utilize o atalho de teclado [CTRL] + [F6], assim o sistema exibirá uma tela onde os produtos poderão ser filtrados por Estoque, Centro de Custo, Grupo de Produtos, assim como um campo para pesquisar por um produto específico.\nAlém de listar os produtos é possível exportar os produtos filtrados para arquivo do Excel (XLS) utilizando o atalho [F1], para PDF com o atalho [F2] e imprimir utilizado o atalho [F3]."
+   },
+   {
+    "pergunta": "Como fazer a consultar tabela de Clientes no WP PDV?",
+    "resposta": "Para consultar a tabela de clientes no PDV, utilize o atalho [CTRL] + [F5], o sistema exibirá uma tela onde será possível pesquisar os clientes e, ao selecioná-lo, verificar diversas informações do mesmo, como Dados Cadastrais [F3], Contatos [F4], Tabela de Preço [F5], Veículos [F7], Motorista [F8] e as vendas realizadas para esse cliente selecionado.\nConheça mais atalhos do PDV clicando aqui."
+   },
+   {
+    "pergunta": "O que é «Unificar abastecimento no WP PDV» e como funciona?",
+    "resposta": "Para unificar abastecimentos no PDV utilize o atalho de teclado [CTRL] + [ALT] + [U], o sistema abrirá uma tela onde será possível selecionar os abastecimentos para unificar, conforme exemplo abaixo:\nClicando em Unificar - [F10] o sistema pedirá uma confirmação e fará a unificação dos abastecimentos selecionados para poderem ser baixados como um único abastecimento.\nPara unificar os abastecimentos eles devem ser sequenciais, ou seja, possuir encerrantes contínuos, e devem iniciar do mais antigo para o mais novo."
+   },
+   {
+    "pergunta": "O que é «Atalhos do WP PDV» e como funciona?",
+    "resposta": "Ao acessar a tela principal do PDV, basta clicar com o botão direito do mouse e navegar até Funções > Configurar Atalhos do PDV. Nessa seção, é possível personalizar os atalhos do PDV, substituindo os atalhos padrões pelos novos 'Atalho Configurado'. Para isso, insira o atalho desejado e confirme a seleção, garantindo que não haja repetições de atalhos.\nPara verificar as teclas de atalho de vendas do PDV, basta digitar “?” no canto inferior esquerdo do PDV:"
+   },
+   {
+    "pergunta": "Como funciona «Telas do Sistema» em «Atalhos do WP PDV»?",
+    "resposta": "- Telas do Sistema: DESCRIÇÃO: Conrma; ATALHOS: [F10]\n- Telas do Sistema: DESCRIÇÃO: Cancela; ATALHOS: [Esc]"
+   },
+   {
+    "pergunta": "Como realizar recebimentos de notas e duplicatas no WP PDV?",
+    "resposta": "É possível realizar recebimentos de Notas e Duplicatas diretamente pelo webPostoPDV."
+   },
+   {
+    "pergunta": "Como realizar um recebimento no webPostoPDV?",
+    "resposta": "No menu Lançamentos [F3] do webPostoPDV, é possível realizar o recebimento de Notas e Duplicatas de um cliente. Para isso, identifique o cliente utilizando o atalho [Ctrl + W] e, em seguida, selecione a opção Receber Notas [1].\nSelecione o cliente que deseja receber notas ou duplicatas.\nSelecione o(s) registro(s) que deseja realizar o recebimento, e após isso selecione as formas de recebimento, que poderão ser:\nDinheiro [F1], Cheque [F2], Cartão [F3] que poderá ser via TEF ou POS, Vale [F8], Pré-Pago [F9], Transferência [F11] ou Carta Frete [F12].\nApós isso serão exibidas as respectivas telas de cada prazo.\nExemplo do comprovante de Recibo de Pagamento que será impresso e entregue ao cliente."
+   },
+   {
+    "pergunta": "Como funciona «Recebimento de títulos da Matriz e Filial» em «Como realizar recebimentos de notas e duplicatas no WP PDV»?",
+    "resposta": "No webPostoPDV, é possível visualizar os títulos a receber tanto da Matriz quanto da Filial, desde que a matriz esteja devidamente configurada na filial. Para isso, acesse a filial desejada e, na aba Faturamento/NFe, selecione a Matriz correspondente.\nEm Administração -> Rede -> Financeiro, marque a opção “Recebimento no PDV exibir Títulos da Matriz/Filial”.\nApós a configuração, as notas e duplicatas da Matriz e Filial serão exibidas para realizar o recebimento."
+   },
+   {
+    "pergunta": "Como alterar a Logo do WP PDV?",
+    "resposta": "Para inserir sua Logo no webPostoPDV, crie uma pasta como o nome de \"imagens\" com letras minúsculas na pasta C:\\Quality conforme o caminho abaixo.\nCria a pasta e coloque o nome \"imagens\" com os caracteres minúsculos.\nDentro da pasta imagens, insira o arquivo da logo no formato PNG, com o nome \"CaixaLivre.png\" com a resolução máxima de 619x332 px.\nReinicie o seu webPostoPDV e pronto, a logo está inserida!"
+   },
+   {
+    "pergunta": "Como funciona «Comprovantes» em «Troca de Valores»?",
+    "resposta": "Ao final do processo irá imprimir os comprovantes de Troca de valores e Entrada e a Saída escolhida."
+   },
+   {
+    "pergunta": "Como funciona «Taxa» em «Troca de Valores»?",
+    "resposta": "O campo “Taxa” apresenta o valor a ser descontado do total devolvido ao cliente.\nEste valor, que pode ser fixo ou percentual, é configurado no cadastro da administradora.\nPor padrão o desconto é em valor fixo, marcado a caixa de seleção ao lado fará que o desconto seja percentual."
+   }
+  ]
+ },
+ {
+  "nome": "webPosto - WP PDV - Geral",
+  "descricao": "Perguntas e respostas do manual webPosto (WP PDV). 150 perguntas.",
+  "faqs": [
    {
     "pergunta": "O que é «Parametrizações básicas para implantar o WP PDV» e como funciona?",
     "resposta": "Esta página orienta o cadastro e as configurações iniciais para colocar o PDV do webPosto em funcionamento. Aqui você encontrará os passos para cadastrar funcionários e permissões, registrar produtos (LMC/LMP e fiscais) e configurar tanques, bombas e bicos. Também descrevemos a configuração do PDV para emissão fiscal, incluindo as chaves essenciais de NFC-e (CSC, ID do CSC e séries) e, quando aplicável, SAT/NFC-e."
@@ -7318,10 +7444,6 @@
     "resposta": "Para liberar esse desconto, vá em cadastro de PDV, na aba configurações, e altere a chave [PDV - Permite desconto no fim do cupom] para “SIM”. Assim, o desconto será aplicado no final do cupom, não apenas item a item."
    },
    {
-    "pergunta": "Como fazer a instalação e Configuração?",
-    "resposta": "- Postgres 12 (versão recomendada)\n- Postgres 9 (versão obsoleta)\n- Configurações da Automação e Impressora (WP PDV)\n- Configuração de Login com Cartão Identfid no WP PDV\n- Configuração de PDV Auxiliar\n- Configuração do Pulser\n- Medidores de Tanque\n- Carga e Descarga para Telemed\n- Como realizar uma manutenção no Banco de Dados"
-   },
-   {
     "pergunta": "Como funciona a integração «Integração com terminais de Busca de Preço» com o webPosto?",
     "resposta": "O serviço webPostoBuscaPreco é responsável pela integração com equipamentos de consulta de preços, permitindo a leitura do código de barras e a exibição do valor do produto ao cliente. O funcionamento ocorre por meio da geração automática de um arquivo .txt, contendo os dados atualizados de produtos e respectivos preços, consumido pelos equipamentos integrados.\nAtualmente, o serviço é homologado para dispositivos das fabricantes Sweda, Gertec e Elgin."
    },
@@ -7362,10 +7484,6 @@
     "resposta": "Depois de habilitado a chave, a opção de recarga irá aparecer no PDV em lançamentos - [F3], também poderá ser ativado diretamente pelo atalho Shift + Ctrl + R. Após os lançamentos, é possível observar os valores totalizados em Serviços e na aba Serviços dentro do fechamento de caixa."
    },
    {
-    "pergunta": "O que é «Impressoras» e como funciona?",
-    "resposta": "- Instalando impressora Elgin I9 pela porta COM\n- Instalando impressora Elgin I9 pelo Spooler\n- Instalando impressora Epson TM-T20 pela porta COM\n- Instalando impressora Epson TM-T20 pelo Spooler\n- Instalando impressora Bematech 4200 pela Porta COM\n- Instalando impressora Bematech 4200 pelo Spooler\n- Instalando impressora Bematech 2800 pela Porta COM\n- Instalando Impressora Sweda SI-250\n- Configuração para imprimir código de barras de abastecimentos via Impressora de Disparo"
-   },
-   {
     "pergunta": "Como fazer a instalação da Gaveta?",
     "resposta": "Para instalação da gaveta, Conecte o cabo RJ11 na saída presente impressora fiscal, o cabo é parecido com o de internet, porem menor.\nFeita a conexão ative a gaveta na configuração do PDV que utiliza.\nO funcionário deve possuir a permissão para abrir a gaveta, presente no cadastro de funcionários.\nExecutando essas configurações ao finalizar a venda a gaveta será aberta normalmente, ao finalizar uma venda e imprimir o cupom ela será aberta, e ao apertar a tecla de atalho [Alt+G]\nPor questões de segurança a Gaveta possui a chave [PDV-Permite Venda somente com Gaveta Fechada] não permitindo a venda, a menos que a gaveta esteja fechada.\nChave só funciona corretamente caso a impressora esteja configurada como SERIAL"
    },
@@ -7400,10 +7518,6 @@
    {
     "pergunta": "Como funciona «Cartão Aferição» em «Cartão Identifid»?",
     "resposta": "Tipo de Cartão Aferiçãoem Cadastro de Cartão Identfid, abastecimentos feitos com esse cartão já recebem baixa como aferição.\nPermissão de funcionário para permitir a baixa do abastecimento que foi gerado com o cartão de aferição como venda."
-   },
-   {
-    "pergunta": "O que é «Integrações» e como funciona?",
-    "resposta": "Com Liberação (Contrato)\n- Sled\n- PostoAki\n- Scanntech\n- Carteira Digital\n  - Picpay\n  - Mercado Pago\n- Target Conta Digital (TMPay)\n- Integração Fidelidade CRM & Bônus\n  - Charrua (Fidelidade)\n- Xuliz\n- MercaFacil - Gestão de Clientes\n- Cancela de Estacionamento Sanvitron\n  - Integração Sanvitron - Cadastro de IdProduto por Cliente\n- FideliMax\n- Meu Posto App\n- PromoFlex\n- ClubPetro (Meta e Fidelidade)\n- Fidelicash (Desconto na Pista)\n- Abrahão cardápio digital\n- Ponto Cash\n- Cibus\n- 99 Abastece\n- Gaspass\n- Gas4US\n- Apetrus\n- Integração com o Ifood Mercado\n  - Liberação do aplicativo webPosto - Somente para o time do webPosto-Comercial\n- Super Troco\n- PIX Sicredi\n- PoshCash\n- Xodó APP\n- PontuaX - Siga Multiplicando\n- Value4u\n- ClubGas (Envio de Informações)\n- ClubGas com webPostoPDV Fidelidade\n- Integração com o Ze Delivery\n- Como funciona o WP ID\n- Integração RTI Gotas\n- Hubii\nSem Liberação (Contrato)\n- webPostoPDV Fidelidade\n- Conecta\n  - Aceite (Conecta)\n  - Configurações (Conecta)\n  - Vínculo de Produtos (Conecta)\n  - Km de Vantagens (Conecta)\n  - Abastece Aí Digitado (Conecta)\n  - Abastece Aí QrCode (Conecta)\n  - Pró-Frotas (Conecta)\n  - Clube Vip (Conecta)\n  - Jet Oil (Conecta)\n  - Oferta é Sua (Conecta)\n  - Resumo de Conferência (Conecta)\n  - Conciliação KMV Abastece Aí (Conecta)\n  - Relatórios (Conecta)\n- Epay\n- Petrobras (Vibra)\n  - BR Mania\n  - Motor de Promoções (BR Mania)\n  - Premmia (BR Mania)\n  - Premmia (Pista)\n  - Premmia (Pontuação WebPostoPay)\n  - Relatórios BR Mania\n  - Vídeos resumidos de Promoções e Premmia (BR Mania)\n- Cofres\n  - Integração de Cofres\n- Ticketlog\n- Ame Digital\n- Troca de arquivos com o Lubrax + System (Inforlub) e CheckApp\n- Integração com Duchas\n- Shell (Raízen)\n  - Selcon\n  - Shell Box (Loja)\n  - Shell Box (Pista)\n- Integração com o Baratão Combustíveis\n- Sem Parar\n  - Validar comunicação SemParar\n- CRM ROCK com webPostoPDV Fidelidade\n- SouTag\n- Trocopay (Rodobank)"
    },
    {
     "pergunta": "O que é «Atualizador do WP PDV e Serviços» e como funciona?",
@@ -7860,204 +7974,6 @@
   ]
  },
  {
-  "nome": "webPosto - WP PDV - Acessando e conhecendo o WP PDV",
-  "descricao": "Perguntas e respostas do manual webPosto (WP PDV). 48 perguntas.",
-  "faqs": [
-   {
-    "pergunta": "O que é «Tela inicial» e como funciona?",
-    "resposta": "No PDV, o login pode ser feito de duas maneiras:\n- Digitando código de usuário e senha.\n- Usando a biometria.\nEssas congurações são feitas no Cadastro de funcionário no webPosto.\nApós o login e senha será solicitado para fazer a abertura de turno, pressionando [F10]. Depois conrme a abertura do turno. O turno é definido por funcionário."
-   },
-   {
-    "pergunta": "Como funciona «Abertura de Caixa» em «Tela inicial»?",
-    "resposta": "Após a abertura do turno, a próxima tela será a de confirmação da abertura de caixa com [F10], todo usuário que “acessar” o PDV pela primeira vez, o sistema ira solicitar essa abertura, independente do turno. Para usar essa função de fechamento de caixa basta pressionar [F7]:"
-   },
-   {
-    "pergunta": "Como funciona «Informações do PDV» em «Tela inicial»?",
-    "resposta": "Tela principal possui algumas informações do PDV:\n1. Parte superior possui data, turno aberto e operador.\n2. Logo abaixo os bicos congurados, contendo número do bico, tipo de combustível, quantidade de abastecimentos por turno e abaixo valor do último abastecimento feito.\n3. No canto inferior esquerdo é um campo de livre digitação para digitar os atalhos dos bicos ou outras funções que mostraremos mais adiante.\n4. No canto inferior direito possui o menu contendo [Venda], [Lançamento], [Caixa/Turno], [Consulta] e [Outros]."
-   },
-   {
-    "pergunta": "O que significa cada campo de «Tela inicial»?",
-    "resposta": "Os três ícones que ficam abaixo da imagem do PDV, no canto esquerdo superior, indicam o funcionamento dos serviços do Concentrador, Impressora e Integra, da esquerda para a direita. O ícone em verde significa que os serviços estão funcionando plenamente, em amarelo que algum erro está ocorrendo, em vermelho sinaliza algum erro grave ou que o serviço está sem funcionar. Se o ícone da direita estiver em amarelo ou vermelho, as informações do PDV podem não estar sendo integradas no webPosto Retaguarda. Caso algum ícone sinalizador esteja amarelo ou vermelho, será necessário que o Suporte verifique a causa para realizar a correção."
-   },
-   {
-    "pergunta": "O que é «Aprimoramentos do PDV» e como funciona?",
-    "resposta": "Acesse os menus do sistema clicando no canto inferior direito, tais como: Venda, Lançamentos, Caixa/Turno, Consulta e Outros:"
-   },
-   {
-    "pergunta": "Como funciona «Menu Venda» em «Aprimoramentos do PDV»?",
-    "resposta": "Temos todas as operações feitas até agora, só que de uma forma mais manual, para cada operação de venda possui um ícone correspondente.\n[Incluir Abastecimento] - serve para abrir a tela de abastecimentos pendentes.\n[Incluir produto] - serve para produtos que não são do tipo Combustível."
-   },
-   {
-    "pergunta": "Como funciona «Menu Lançamentos» em «Aprimoramentos do PDV»?",
-    "resposta": "Neste menu apresentamos uma variedade de lançamentos financeiros."
-   },
-   {
-    "pergunta": "Como funciona «Menu Caixa/Turno» em «Aprimoramentos do PDV»?",
-    "resposta": "Neste menu, você pode facilmente efetuar o fechamento e abertura de caixa e turno."
-   },
-   {
-    "pergunta": "O que é «Abastecimentos pendentes» e como funciona?",
-    "resposta": "Digite a letra A-[Abastecimentos] ou B-[Bicos] no canto inferior esquerdo e pressionar [ENTER], será apresentado na tela todos os abastecimentos. Se pressionar a tecla [Barra de Espaço] ou clicando 2x no abastecimento, esse registro será selecionado para tela de venda.\nPara apresentar na tela os abastecimentos especícos de um determinado bico basta digitar a letra [B] acompanhado do número do bico e pressionar [ENTER], ou clicar 2x no bico desejado:"
-   },
-   {
-    "pergunta": "Como funciona «Selecionando abastecimento por valor» em «Abastecimentos pendentes»?",
-    "resposta": "Basta digitar [A] acompanhado pelo valor desejado, caso tenha somente um abastecimento no valor escolhido, o PDV já vai abrir a tela para Fechar a Venda, caso contrário, abrirá a tela para selecionar o abastecimento desejado. Pode ser feito em sequência para vários abastecimentos:"
-   },
-   {
-    "pergunta": "O que é «Finalizar a venda com cliente identificado» e como funciona?",
-    "resposta": "Basta pressionar a tecla [F12] na tela principal logo após pressionar:\n[ F4 ]Identicação da venda - seleciona cliente já cadastrado no sistema [F5] Identicar cliente - liberado para cliente que não está cadastrado no sistema.\nApós a Identicação do cliente, já vai aparecer a tela de nalização de venda com o cliente identicado, agora basta selecionar os abastecimentos:"
-   },
-   {
-    "pergunta": "Como funciona «Selecionando os abastecimentos» em «Finalizar a venda com cliente identificado»?",
-    "resposta": "Se desejar poderá incluir produtos na venda com cliente identicado ou não, utilizando o [F11]:\nFinalizando a venda [F10], depois que as formas de pagamentos foram selecionadas, pressione [F10] novamente:\nIdenticando cliente na tela de fechamento da venda, com abastecimentos já selecionados [F12]:\n[F4] Identicação da venda - seleciona cliente já cadastrado no sistema [F5] Identicar cliente - liberado para cliente que não está cadastrado no sistema. Após preencher os dados para Identicação de cliente basta pressionar [F10] para voltar a tela de fechamento da venda."
-   },
-   {
-    "pergunta": "Como funciona «Fechando a venda [F10]» em «Finalizar a venda com cliente identificado»?",
-    "resposta": "Selecionar a forma de pagamento desejada e pressionar [F10]:"
-   },
-   {
-    "pergunta": "O que é «Finalizar a venda sem identificar o cliente» e como funciona?",
-    "resposta": "Com os abastecimentos selecionados, basta pressionar [F10] ou clicar em Fechar Venda, assim o PDV abrirá a tela de Forma de Pagamento para escolher o tipo de pagamento permitido.\nEsses tipos de pagamentos podem ser selecionados através das teclas de atalho:\n- -Cartão [P]: -Dinheiro [D]; -Cartão [P]\n- -Notas [N]: -Cheque [C]; -Cheque pré [H]\n- -TEF [T]: -Carta [R]; -Vale [V]\n- -Pré-pago [G]"
-   },
-   {
-    "pergunta": "Como funciona «Usando forma de pagamento diversos [F2]» em «Finalizar a venda sem identificar o cliente»?",
-    "resposta": "Pressionando [F2] o PDV habilitará as formas de pagamentos disponíveis no sistema, assim poderá selecionar mais de um tipo de pagamento, caso queira limpar as formas de pagamento e selecionar outra basta pressionar [F9].\nApós selecionar os tipos de pagamentos, será necessário clicar em confirmar ou pressionar [F10], a partir desse momento o sistema irá abrir a tela para impressão da NFCe."
-   },
-   {
-    "pergunta": "Como fazer a consulta de NFCe no WP PDV?",
-    "resposta": "Para consultar NFCe feitas, basta pressionar [CTRL] + [E] na tela principal, depois navegar entre as opções: Autorizadas [F1], Contingência [F2], Com Erro [F3], Canceladas [F4], Inutilizadas [F5], Todas [F6]."
-   },
-   {
-    "pergunta": "Como funciona «Cancelamento da NFCe ou SAT» em «Consulta de NFCe no WP PDV»?",
-    "resposta": "Navegue até a tela de Autorizadas [F1], selecione o registro e na parte inferior da tela de consulta clique em Cancelar, será solicitado o motivo."
-   },
-   {
-    "pergunta": "Como funciona «Inutilizando a NFCe» em «Consulta de NFCe no WP PDV»?",
-    "resposta": "Pode ser feita com os documentos em Contingência [F2] ou Com Erro [F3], para fazer esse procedimento basta selecionar o registro e clicar em Inutilizar."
-   },
-   {
-    "pergunta": "Como funciona «Corrigindo a NFCe ou cliente» em «Consulta de NFCe no WP PDV»?",
-    "resposta": "Só pode ser corrigido quando a NFCe estiver em Contingência [F2] ou Com Erro [F3] sendo assim basta selecionar o registro e clicar em Corrigir ou Corrigir Cliente. Enviar por E-mail, reimprimir ou visualizar, somente com as notas autorizadas."
-   },
-   {
-    "pergunta": "Como dar baixa em um abastecimento como Aferição?",
-    "resposta": "Para fazer aferição, digite B [Bicos] ou A [Abastecimentos] no canto inferior esquerdo da tela principal do PDV. Quando todos os abastecimentos aparecerem na tela, pressione a tecla [A]. Na parte superior da tela de abastecimentos pendentes, surgirá a mensagem: ‘Selecione os abastecimentos para aferição’. Selecione-os usando a [barra de espaço] do teclado.\nApós selecionar os abastecimentos para aferição, pressione [A] novamente. Surgirá a mensagem ‘Confirma Abastecimentos como Aferição’. Clique em [SIM].\nUWPb5QJ86w.mp4"
-   },
-   {
-    "pergunta": "O que é «Fechamento de Turno» e como funciona?",
-    "resposta": "No fechamento de Turno a primeira tela que apresenta é a de NFC-e pendente, será necessário corrigir os documentos para que o Caixa no webPosto[Retaguarda] seja fechado:\nA tela seguinte é referente às movimentações feitas durante o turno que está sendo fechado, apuração de caixa em valores, encerrantes, aferições, produtos, vendas, cheques, cartões, notas, carta frete, despesas e caixas:\nApurado, apresenta os valores movimentados no caixa, gerando um Valor Disponível que seria o [total da primeira coluna] menos [total da segunda coluna] como segue na imagem:"
-   },
-   {
-    "pergunta": "Como funciona «Encerrantes» em «Fechamento de Turno»?",
-    "resposta": "Mostra o Inicial e Final do turno, e vendas pendentes por produtos:"
-   },
-   {
-    "pergunta": "Como funciona «Aferições» em «Fechamento de Turno»?",
-    "resposta": "Lista quantidades, produtos, funcionários de todas aferições feitas."
-   },
-   {
-    "pergunta": "Como funciona «Produtos» em «Fechamento de Turno»?",
-    "resposta": "Lista todos os produtos movimentados agrupando-os por grupo e produto."
-   },
-   {
-    "pergunta": "Como funciona «Vendas» em «Fechamento de Turno»?",
-    "resposta": "Mostra todas as vendas agrupando-os por forma de pagamento, exemplo:\n[Grupo 1] Lista um resumo de todas as formas de pagamento. [Grupo 2] Detalhes de cartões. [Grupo 3] Detalhes de Notas. [Grupo 4] Detalhes em Dinheiro."
-   },
-   {
-    "pergunta": "Como funciona «Cartões» em «Fechamento de Turno»?",
-    "resposta": "Apresenta os cartões por Administradora e separando por autorização e cupom:"
-   },
-   {
-    "pergunta": "Como funciona «Caixas» em «Fechamento de Turno»?",
-    "resposta": "Onde há filtros de turnos do dia, quanto de turnos de datas anteriores:\n1- Filtra movimentos de caixa por operador ou caixa. 2 - Filtra por turnos de datas anteriores.\nFinalizando o fechamento de Turno, nessa etapa pode ser fechado todos os caixas ou somente o caixa em questão, clicando em [Fechar Caixa Selecionado] ou [Fechar Todos os Caixas], por último pressione [F10] ou clique em [Conrma]. Na próxima tela será solicitado os relatórios para impressão, selecione o relatório ou não, e pressione [F10]:"
-   },
-   {
-    "pergunta": "O que é «Ajustes e legendas dos Bicos» e como funciona?",
-    "resposta": "Ao pressionar o [botão direito] do mouse abaixo dos bicos, é possível abrir os menus de Legenda e configurações."
-   },
-   {
-    "pergunta": "Como funciona «Menu Legenda» em «Ajustes e legendas dos Bicos»?",
-    "resposta": "Mostra todas as legendas de cores dos bicos, de acordo com a movimentação:"
-   },
-   {
-    "pergunta": "Como funciona «Menu de congurações» em «Ajustes e legendas dos Bicos»?",
-    "resposta": "É possível ajustar a quantidade de linhas e colunas para a apresentação dos ícones dos bicos:\n[Linhas +]: aumenta o número de linhas, quanto mais linhas menores serão os ícones. [Linhas - ]: diminui o número de linhas, quanto menos linhas maiores serão os ícones. [Colunas +]: aumenta o número de colunas, quanto mais colunas mais ícones caberão na tela. [Colunas - ]: diminui o número de colunas, quanto menos colunas menos espaço para os ícones."
-   },
-   {
-    "pergunta": "O que é «Operações do WP PDV» e como funciona?",
-    "resposta": "Pressionando o [botão direito] do mouse a direita da tela do PDV, é aberto o menu geral, onde possui todas as operações do PDV:"
-   },
-   {
-    "pergunta": "Como lançar uma Despesa no WP PDV?",
-    "resposta": "Para classificar um plano de contas para lançamentos de despesas na pista basta selecionar o tipo como Despesa Operacional.\nMais informações em Plano de Contas.\nNo Menu de Lançamentos [F3], há a opção de Despesas [F9], preencha o valor em dinheiro e classifique o plano de conta associado a despesa que está sendo lançada.\nApós confirmar será impresso um comprovante."
-   },
-   {
-    "pergunta": "Como realizar um Suprimento de Caixa no WP PDV?",
-    "resposta": "Em alguns cenários, é necessário colocar valores em dinheiro no caixa, para isso realizamos o lançamento de um Suprimento. Acesse o Menu de Lançamentos [F3], pelo Menu principal ou diretamente pelo atalho [Ctrl+S].\nSelecione a Conta, preencha o valor do suprimento, classifique e digite uma observação caso necessário."
-   },
-   {
-    "pergunta": "Como fazer a consulta de Tabela de Produtos no WP PDV?",
-    "resposta": "Para consultar a tabela de produtos no PDV utilize o atalho de teclado [CTRL] + [F6], assim o sistema exibirá uma tela onde os produtos poderão ser filtrados por Estoque, Centro de Custo, Grupo de Produtos, assim como um campo para pesquisar por um produto específico.\nAlém de listar os produtos é possível exportar os produtos filtrados para arquivo do Excel (XLS) utilizando o atalho [F1], para PDF com o atalho [F2] e imprimir utilizado o atalho [F3]."
-   },
-   {
-    "pergunta": "Como fazer a consultar tabela de Clientes no WP PDV?",
-    "resposta": "Para consultar a tabela de clientes no PDV, utilize o atalho [CTRL] + [F5], o sistema exibirá uma tela onde será possível pesquisar os clientes e, ao selecioná-lo, verificar diversas informações do mesmo, como Dados Cadastrais [F3], Contatos [F4], Tabela de Preço [F5], Veículos [F7], Motorista [F8] e as vendas realizadas para esse cliente selecionado.\nConheça mais atalhos do PDV clicando aqui."
-   },
-   {
-    "pergunta": "O que é «Unificar abastecimento no WP PDV» e como funciona?",
-    "resposta": "Para unificar abastecimentos no PDV utilize o atalho de teclado [CTRL] + [ALT] + [U], o sistema abrirá uma tela onde será possível selecionar os abastecimentos para unificar, conforme exemplo abaixo:\nClicando em Unificar - [F10] o sistema pedirá uma confirmação e fará a unificação dos abastecimentos selecionados para poderem ser baixados como um único abastecimento.\nPara unificar os abastecimentos eles devem ser sequenciais, ou seja, possuir encerrantes contínuos, e devem iniciar do mais antigo para o mais novo."
-   },
-   {
-    "pergunta": "O que é «Atalhos do WP PDV» e como funciona?",
-    "resposta": "Ao acessar a tela principal do PDV, basta clicar com o botão direito do mouse e navegar até Funções > Configurar Atalhos do PDV. Nessa seção, é possível personalizar os atalhos do PDV, substituindo os atalhos padrões pelos novos 'Atalho Configurado'. Para isso, insira o atalho desejado e confirme a seleção, garantindo que não haja repetições de atalhos.\nPara verificar as teclas de atalho de vendas do PDV, basta digitar “?” no canto inferior esquerdo do PDV:"
-   },
-   {
-    "pergunta": "Como funciona «Abastecimento» em «Atalhos do WP PDV»?",
-    "resposta": "- Abastecimento: DESCRIÇÃO: Aferição; ATALHOS: [A]\n- Abastecimento: DESCRIÇÃO: Marcar abastecimento e nalizar; ATALHOS: [Ctrl] + [Enter]\n- Abastecimento: DESCRIÇÃO: Finalizar em Dinheiro; ATALHOS: [D]\n- Abastecimento: DESCRIÇÃO: Fracionar; ATALHOS: [F]\n- Abastecimento: DESCRIÇÃO: Marcar todos; ATALHOS: [M]\n- Abastecimento: DESCRIÇÃO: Finalizar em Notas; ATALHOS: [N]\n- Abastecimento: DESCRIÇÃO: Finalizar em Carta Frete; ATALHOS: [R]\n- Abastecimento: DESCRIÇÃO: Finalizar em Créditos (Vale); ATALHOS: [V]\n- Abastecimento: DESCRIÇÃO: Finalizar em Pré-Pago; ATALHOS: [G]\n- Abastecimento: DESCRIÇÃO: Finalizar em Cheque-Pré; ATALHOS: [H]\n- Abastecimento: DESCRIÇÃO: Filtrar por operador; ATALHOS: [Alt] + [O]\n- Abastecimento: DESCRIÇÃO: Finalizar em Cartão (POS); ATALHOS: [P]\n- Abastecimento: DESCRIÇÃO: Finalizar em TEF; ATALHOS: [T]\n- Abastecimento: DESCRIÇÃO: Finalizar em Cheque; ATALHOS: [C]\n- Abastecimento: DESCRIÇÃO: Marcar abastecimento; ATALHOS: [Space]"
-   },
-   {
-    "pergunta": "Como funciona «Pagamento» em «Atalhos do WP PDV»?",
-    "resposta": "- Pagamento: DESCRIÇÃO: Desconto; ATALHOS: [F4]\n- Pagamento: DESCRIÇÃO: Pré-Pago; ATALHOS: [G]\n- Pagamento: DESCRIÇÃO: Troco em Vale; ATALHOS: [F8]\n- Pagamento: DESCRIÇÃO: Cheque Troco; ATALHOS: Shift + CTRL + T\n- Pagamento: DESCRIÇÃO: Limpar Pagamentos; ATALHOS: [F9]\n- Pagamento: DESCRIÇÃO: Diversos; ATALHOS: [F2]\n- Pagamento: DESCRIÇÃO: Valores; ATALHOS: [Alt] + [V]\n- Pagamento: DESCRIÇÃO: Dinheiro; ATALHOS: [D]\n- Pagamento: DESCRIÇÃO: Cartão (POS); ATALHOS: [P]\n- Pagamento: DESCRIÇÃO: TEF; ATALHOS: [T]\n- Pagamento: DESCRIÇÃO: Cheque; ATALHOS: [C]\n- Pagamento: DESCRIÇÃO: Notas; ATALHOS: [N]\n- Pagamento: DESCRIÇÃO: Carta Frete; ATALHOS: [R]\n- Pagamento: DESCRIÇÃO: Créditos (Vale); ATALHOS: [V]\n- Pagamento: DESCRIÇÃO: Acréscimo; ATALHOS: [F5]\n- Pagamento: DESCRIÇÃO: Cheque-Pré; ATALHOS: [H]"
-   },
-   {
-    "pergunta": "Como funciona «Telas do Sistema» em «Atalhos do WP PDV»?",
-    "resposta": "- Telas do Sistema: DESCRIÇÃO: Conrma; ATALHOS: [F10]\n- Telas do Sistema: DESCRIÇÃO: Cancela; ATALHOS: [Esc]"
-   },
-   {
-    "pergunta": "Como funciona «Venda» em «Atalhos do WP PDV»?",
-    "resposta": "- Venda: DESCRIÇÃO: Despesas; ATALHOS: [F9]\n- Venda: DESCRIÇÃO: Empréstimo; ATALHOS: [F8]\n- Venda: DESCRIÇÃO: Vale funcionário; ATALHOS: [Shift] + [Ctrl] + [F]\n- Venda: DESCRIÇÃO: Suprimento; ATALHOS: [Ctrl] + [S]\n- Venda: DESCRIÇÃO: Pré-pago; ATALHOS: [Ctrl] + [G]\n- Venda: DESCRIÇÃO: Serviço; ATALHOS: [Ctrl] + [O]\n- Venda: DESCRIÇÃO: Recebimento de clientes; ATALHOS: [Ctrl] + [W]\n- Venda: DESCRIÇÃO: Abastecimento manual; ATALHOS: [Ctrl] + [I]\n- Venda: DESCRIÇÃO: Vale cliente; ATALHOS: [Shift] + [Ctrl] + [V]\n- Venda: DESCRIÇÃO: Ativa/Desativa Contingência; ATALHOS: [Ctrl] + [Alt] + [C]\n- Venda: DESCRIÇÃO: Pré-venda; ATALHOS: [Shift] + [Ctrl] + [P]\n- Venda: DESCRIÇÃO: Encerrar PDV; ATALHOS: [Ctrl] + [F12]\n- Venda: DESCRIÇÃO: Cancelar; ATALHOS: [Esc]\n- Venda: DESCRIÇÃO: Novo login; ATALHOS: [Alt] + [F5]\n- Venda: DESCRIÇÃO: Congurar atalhos do PDV\n- Venda: DESCRIÇÃO: Menu; ATALHOS: [Ctrl] + [A]\n- Venda: DESCRIÇÃO: Menu principal - Opções; ATALHOS: [Shift] + [Ctrl] + [F1]\n- Venda: DESCRIÇÃO: Troca de preço; ATALHOS: [Ctrl] + [P]\n- Venda: DESCRIÇÃO: Abertura de Caixa; ATALHOS: [Alt] + [F7]\n- Venda: DESCRIÇÃO: Fechamento de Caixa; ATALHOS: [F7]\n- Venda: DESCRIÇÃO: Abertura de Turno; ATALHOS: [Ctrl] + [Alt] + [F7]\n- Venda: DESCRIÇÃO: Fechamento de Turno; ATALHOS: [Ctrl] + [F7]\n- Venda: DESCRIÇÃO: Movimentação; ATALHOS: [Ctrl] + [F2]\n- Venda: DESCRIÇÃO: Lançamentos; ATALHOS: [Ctrl] + [F3]\n- Venda: DESCRIÇÃO: Nf-e; ATALHOS: [Ctrl] + [F]"
-   },
-   {
-    "pergunta": "Como funciona «Outros» em «Atalhos do WP PDV»?",
-    "resposta": "- Outros: DESCRIÇÃO: Estornar Aferição; ATALHOS: [Alt] + [R]\n- Outros: DESCRIÇÃO: Importar/Excluir Inforlub; ATALHOS: [SHIFT]+ [I]\n- Outros: DESCRIÇÃO: Exportar Inforlub; ATALHOS: [SHIFT] + [E]\n- Outros: DESCRIÇÃO: Funções TEF; ATALHOS: [Alt] + [A]\n- Outros: DESCRIÇÃO: Configurações do PDV; ATALHOS: [Alt] + [P]\n- Outros: DESCRIÇÃO: Excluir Abastecimento; ATALHOS: [Ctrl] + [Alt] + [A]\n- Outros: DESCRIÇÃO: Troca de Valores; ATALHOS: [Ctrl] + [Alt] + [T]\n- Outros: DESCRIÇÃO: Abre Gaveta; ATALHOS: [Alt] + [G]\n- Outros: DESCRIÇÃO: Reimprimir Último; ATALHOS: [Alt] + [Y]\n- Outros: DESCRIÇÃO: Grupo/Produto; ATALHOS: [Ctrl] + [Alt] + [L]\n- Outros: DESCRIÇÃO: Ativa/Desativa NFe; ATALHOS: [Ctrl] + [Alt] + [N]\n- Outros: DESCRIÇÃO: Ativa/Desativa Contingência; ATALHOS: [Ctrl] + [Alt] + [C]\n- Outros: DESCRIÇÃO: OS webOil; ATALHOS: [Alt] + [W]\n- Outros: DESCRIÇÃO: OS JetOil; ATALHOS: [Ctrl] + [J]\n- Outros: DESCRIÇÃO: Resgate KMV; ATALHOS: [Ctrl] + [Alt] + [K]\n- Outros: DESCRIÇÃO: Bloquear leitura do Concentrador; ATALHOS: [Ctrl] + [B]"
-   },
-   {
-    "pergunta": "Como realizar recebimentos de notas e duplicatas no WP PDV?",
-    "resposta": "É possível realizar recebimentos de Notas e Duplicatas diretamente pelo webPostoPDV."
-   },
-   {
-    "pergunta": "Como realizar um recebimento no webPostoPDV?",
-    "resposta": "No menu Lançamentos [F3] do webPostoPDV, é possível realizar o recebimento de Notas e Duplicatas de um cliente. Para isso, identifique o cliente utilizando o atalho [Ctrl + W] e, em seguida, selecione a opção Receber Notas [1].\nSelecione o cliente que deseja receber notas ou duplicatas.\nSelecione o(s) registro(s) que deseja realizar o recebimento, e após isso selecione as formas de recebimento, que poderão ser:\nDinheiro [F1], Cheque [F2], Cartão [F3] que poderá ser via TEF ou POS, Vale [F8], Pré-Pago [F9], Transferência [F11] ou Carta Frete [F12].\nApós isso serão exibidas as respectivas telas de cada prazo.\nExemplo do comprovante de Recibo de Pagamento que será impresso e entregue ao cliente."
-   },
-   {
-    "pergunta": "Como funciona «Recebimento de títulos da Matriz e Filial» em «Como realizar recebimentos de notas e duplicatas no WP PDV»?",
-    "resposta": "No webPostoPDV, é possível visualizar os títulos a receber tanto da Matriz quanto da Filial, desde que a matriz esteja devidamente configurada na filial. Para isso, acesse a filial desejada e, na aba Faturamento/NFe, selecione a Matriz correspondente.\nEm Administração -> Rede -> Financeiro, marque a opção “Recebimento no PDV exibir Títulos da Matriz/Filial”.\nApós a configuração, as notas e duplicatas da Matriz e Filial serão exibidas para realizar o recebimento."
-   },
-   {
-    "pergunta": "Como alterar a Logo do WP PDV?",
-    "resposta": "Para inserir sua Logo no webPostoPDV, crie uma pasta como o nome de \"imagens\" com letras minúsculas na pasta C:\\Quality conforme o caminho abaixo.\nCria a pasta e coloque o nome \"imagens\" com os caracteres minúsculos.\nDentro da pasta imagens, insira o arquivo da logo no formato PNG, com o nome \"CaixaLivre.png\" com a resolução máxima de 619x332 px.\nReinicie o seu webPostoPDV e pronto, a logo está inserida!"
-   },
-   {
-    "pergunta": "Como funciona «Comprovantes» em «Troca de Valores»?",
-    "resposta": "Ao final do processo irá imprimir os comprovantes de Troca de valores e Entrada e a Saída escolhida."
-   },
-   {
-    "pergunta": "Como funciona «Taxa» em «Troca de Valores»?",
-    "resposta": "O campo “Taxa” apresenta o valor a ser descontado do total devolvido ao cliente.\nEste valor, que pode ser fixo ou percentual, é configurado no cadastro da administradora.\nPor padrão o desconto é em valor fixo, marcado a caixa de seleção ao lado fará que o desconto seja percentual."
-   }
-  ]
- },
- {
   "nome": "webPosto - WP PDV - Instalação e Configuração (WP PDV)",
   "descricao": "Perguntas e respostas do manual webPosto (WP PDV). 34 perguntas.",
   "faqs": [
@@ -8201,7 +8117,7 @@
  },
  {
   "nome": "webPosto - WP PDV - Integrações (WP PDV)",
-  "descricao": "Perguntas e respostas do manual webPosto (WP PDV). 369 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP PDV). 372 perguntas.",
   "faqs": [
    {
     "pergunta": "Como funciona a integração «Sled» com o webPosto?",
@@ -8238,6 +8154,10 @@
    {
     "pergunta": "Como funciona «Liberação do Contrato» em «Scanntech»?",
     "resposta": "ATENÇÃO! Para usar a integração Scanntech, entre em contato com o setor comercial para liberar o contrato."
+   },
+   {
+    "pergunta": "Como configurar «Scanntech»?",
+    "resposta": "Caminho: Administração > Integrações > Scanntech\n- Após a liberação do contrato, informe:\n1. Empresa Scanntech (código fornecido pela Scanntech)\n2. Filial (código fornecido pela Scanntech)"
    },
    {
     "pergunta": "Como funciona «Cadastro de Código de Barras» em «Scanntech»?",
@@ -8294,6 +8214,10 @@
    {
     "pergunta": "Como configurar «Target Conta Digital (TMPay)»?",
     "resposta": "[TMPay-Usuário Estabelecimento]\n[TMPay-Senha Estabelecimento]\nEstas informações são obtidas com os integradores da Target."
+   },
+   {
+    "pergunta": "Como configurar «Target Conta Digital (TMPay)» (Configuração no Banco Local)?",
+    "resposta": "Também é necessário preencher o campo [PRO_DS_IDENTIFICADOR_TMPAY] na tabela de Produtos no banco local com as informações correspondentes abaixo.\n- GNV: GASNV\n- ETANOL: ETNAD\n- DIESEL: DSLCM\n- GASOLINA ADITIVADA: GSLPR"
    },
    {
     "pergunta": "Como funciona «Cadastro de Administradoras» em «Target Conta Digital (TMPay)»?",
@@ -8640,6 +8564,10 @@
     "resposta": "A Apetrus é uma Startup que traz inovações tecnológicas para o mercado de abastecimento de combustível, visando desenvolver soluções que proporcionem maior comodidade, benefícios e impacto social na vida das pessoas. Seus valores fundamentais incluem comodidade, benefícios, impacto social e segurança.\nAtenção! Para utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração."
    },
    {
+    "pergunta": "Quais são os pré-requisitos de «Apetrus»?",
+    "resposta": "1- Possuir aplicativo da Apetrus:\n- Google Play: https://play.google.com/store/apps/details?id=apetrus.com.br.appcliente&hl=pt_BR\n- App Store: https://apps.apple.com/us/app/apetrus/id1475980211\n2- Contrato Comercial;"
+   },
+   {
     "pergunta": "Como funciona «Integração» em «Apetrus»?",
     "resposta": "TOKEN: Implementado direto no código, e não possui relação com o posto. Para indicar para a APETRUS qual posto quer realizar alguma ação, seja para pegar informações ou alterá-las, basta enviar o CNPJ na requisição, dessa forma: posto=cnpj."
    },
@@ -8920,10 +8848,6 @@
     "resposta": "Atenção: Os pedidos originados em plataformas parceiras não caem automaticamente para faturamento no PDV. É obrigatório realizar previamente o aceite do pedido dentro do portal da Hubii.\n1 - Identificação de Novos Pedidos.\n- A coluna lateral direita \"Aguardando Resposta\" permanece fixa na tela, independentemente do menu acessado no portal da Hubii (Dashboard, Pedidos, Produtos, etc.);\n- Assim que um novo pedido for gerado em plataformas parceiras, ele será exibido nessa barra lateral acompanhado do tempo limite de atendimento (SLA / Coleta);\n- Clique sobre o card do pedido para abrir a visualização detalhada de produtos, valores e dados da entrega.\n2 - Aceite e Confirmação do Pedido.\n- Na tela de detalhes do pedido, confira a lista de produtos e quantidades;\n- Na barra inferior de ação, clique no botão verde Aceitar;\n- Na janela de confirmação que será exibida (\"Aceitar Pedido?\"), selecione Aceitar pedido;\nImportante: Após a confirmação do aceite no portal da Hubii, o pedido é integrado em tempo real e fica disponível para atendimento e faturamento no menu de Delivery do webPostoPDV."
    },
    {
-    "pergunta": "Como funciona a integração «Sem Liberação (Contrato)» com o webPosto?",
-    "resposta": "- webPostoPDV Fidelidade\n- Conecta\n- Epay\n- Petrobras (Vibra)\n- Cofres\n- Ticketlog\n- Ame Digital\n- Troca de arquivos com o Lubrax + System (Inforlub) e CheckApp\n- Integração com Duchas\n- Shell (Raízen)\n- Integração com o Baratão Combustíveis\n- Sem Parar\n- CRM ROCK com webPostoPDV Fidelidade\n- SouTag\n- Trocopay (Rodobank)"
-   },
-   {
     "pergunta": "Como funciona a integração «webPostoPDV Fidelidade» com o webPosto?",
     "resposta": "A integração webPostoPDV Fidelidade tem o objetivo de integrar com uma fidelidade de uma forma genérica. Ou seja sem a necessidade de desenvolvimento por parte do time webPosto.\nSendo assim a fidelidade que tem o interesse de integrar com webPostoPDV, basta desenvolver a sua rotina de fidelidade para as APIs do PDV, sem a necessidade de uma liberação de contrato comercial.\nAtualmente essa rotina só funciona no webPostoPDV e webPostoPay.\nFidelidades já integradas:\n- Fidelizec\n- Clubgas\n- VantagensGulf\n- Clube_Fidelidade_CRM\n- CLUBE_CERTO\n- CLUBE_TRAPEZIO\n- SwitchPass\n- PMDF\n- RETORNA_MAIS\n- LEVA+\n- Orbitech\nVídeo do fluxo de funcionamento no webPostoPDV:\nIntegração Fidelidade API Generica - ALTERAÇÃO.mp4"
    },
@@ -8962,6 +8886,10 @@
    {
     "pergunta": "Que cuidados devo ter com «Configurações (Conecta)»?",
     "resposta": "Será permitida a venda de produtos locais distribuídos da seguinte forma:\na. 20 produtos locais para a loja; b. 30 produtos locais para a padaria. (Somente lojas com padaria); c. 1.000 produtos locais para a pista; As franquias de lubrificação (Jet Oil e Jet Oil Motos) não utilizarão produtos locais."
+   },
+   {
+    "pergunta": "Como funciona «Cadastro de PDV» em «Configurações (Conecta)»?",
+    "resposta": "Dentro do Cadastro de PDV deverá ser selecionado qual Componente este PDV pertence, inclusive para os PDV do tipo Mobile (Pay).\n- Área de Abastecimento (Pista)\n- AM/PM (Conveniência/Loja)\n- Jet Oil (Troca de Óleo)"
    },
    {
     "pergunta": "Que cuidados devo ter com «Configurações (Conecta)» (Atenção as regras descritas no Cadastro de PDV)?",
@@ -9683,7 +9611,7 @@
  },
  {
   "nome": "webPosto - Outros módulos",
-  "descricao": "Perguntas e respostas do manual webPosto (Agendamento de relatório, Integrações e Módulos, Migração, Portal Contábil, WP Abastece, WP Alerta, WP Conveniência (PDV), WP PDV AutoAtendimento (Windows), WP Promo). 78 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (Agendamento de relatório, Migração, Portal Contábil, WP Abastece, WP Alerta, WP Conveniência (PDV), WP PDV AutoAtendimento (Windows), WP Promo). 77 perguntas.",
   "faqs": [
    {
     "pergunta": "Como fazer a configuração do webConveniência - PDV Conveniência?",
@@ -9736,6 +9664,10 @@
    {
     "pergunta": "O que é «WP Alerta: o que é?» e como funciona?",
     "resposta": "O WP Alerta é uma ferramenta destinada ao monitoramento de atrasos, pendências e falhas operacionais do estabelecimento.\nA ferramenta permite acompanhar indicadores importantes da operação e identificar situações que necessitam de atenção, possibilitando uma atuação preventiva antes que uma pendência gere impactos maiores para o estabelecimento.\nPor meio dos alertas, o usuário consegue visualizar informações de forma centralizada, identificar os itens que apresentam atraso e consultar detalhes relacionados a cada ocorrência."
+   },
+   {
+    "pergunta": "Quais são os benefícios de «WP Alerta: o que é?»?",
+    "resposta": "O uso do WP Alerta contribui para:\n- Centralizar o acompanhamento de pendências;\n- Facilitar a identificação de atrasos;\n- Priorizar situações críticas;\n- Reduzir a necessidade de verificações manuais;\n- Aumentar a visibilidade sobre falhas operacionais;\n- Permitir uma atuação preventiva;\n- Facilitar o acompanhamento da normalização dos processos."
    },
    {
     "pergunta": "Como acessar «WP Alerta: o que é?»?",
@@ -9838,6 +9770,10 @@
     "resposta": "Qualquer pessoa pode fazer o download do aplicativo webPosto Abastece e se cadastrar, usufruindo dos benefícios de um usuário de rede não vinculada. Por outro lado, um usuário de rede vinculada é aquele que possui vínculo com um cliente registrado que utiliza a ferramenta webFrota; para isso, é preciso que esse usuário esteja cadastrado como motorista. Além disso, o app pode ser utilizado em conjunto com o webPostoPromo para acompanhar promoções e acumular ou resgatar cashback\nBaixe o aplicativo\n- Cadastro de Usuário (WP Abastece)\n- Primeiro acesso (WP Abastece)\n- Vinculando o app (WP Abastece)\n- Operações do PDV"
    },
    {
+    "pergunta": "Como fazer o cadastro de Usuário (WP Abastece)?",
+    "resposta": "Qualquer pessoa, indiferente de ser cliente do posto ou não, pode baixar e se cadastrar no webPostoAbastece. Basta buscar o aplicativo na Play Store (por enquanto disponível apenas para sistema Android), baixar e efetuar seu cadastro seguindo os passos abaixo.\n1º\n2º\n3º\n4º"
+   },
+   {
     "pergunta": "O que é «Primeiro acesso (WP Abastece)» e como funciona?",
     "resposta": "Após concluir o cadastro, o usuário pode realizar o login e começar a utilizar o aplicativo imediatamente. Nesse momento, ele já terá acesso aos benefícios de um usuário de rede não vinculada, podendo cadastrar seus veículos pessoais, realizar abastecimentos pelo aplicativo e gerenciar esses abastecimentos por meio do histórico disponível."
    },
@@ -9910,14 +9846,6 @@
     "resposta": "Vá em Relatórios selecione os filtros e clique em Gerar, assim o sistema irá baixar um PDF do Relatório, conforme abaixo:"
    },
    {
-    "pergunta": "Como funciona «Integrações (EDI)» em «Integrações e Módulos»?",
-    "resposta": "Configuração EDI\nConfiguração EDI\nConfiguração EDI\nConfiguração EDI"
-   },
-   {
-    "pergunta": "Como funciona «Sem Liberação (Contrato)» em «Integrações e Módulos»?",
-    "resposta": "- webPostoPDV Fidelidade\n- Conecta\n- Epay\n- Petrobras (Vibra)\n- Cofres\n- Ticketlog\n- Ame Digital\n- Troca de arquivos com o Lubrax + System (Inforlub) e CheckApp\n- Integração com Duchas\n- Shell (Raízen)\n- Integração com o Baratão Combustíveis\n- Sem Parar\n- CRM ROCK com webPostoPDV Fidelidade\n- SouTag\n- Trocopay (Rodobank)\n- Recolhedoras de Comandas\n- G7: TECNIBRA; MN; HENRY; MORPHEUS"
-   },
-   {
     "pergunta": "O que mostra o relatório «Agendamento de relatório» e como gerá-lo?",
     "resposta": "Esta página apresenta o Agendamento de Relatório do webPosto Retaguarda, recurso disponível para automatizar a geração e o envio de relatórios por e-mail ou WhatsApp. O conteúdo explica os requisitos de liberação, o funcionamento das sugestões de agendamento e o processo de ativação e configuração, incluindo dados do agendamento, expressão Cron, prompts e contatos de envio. Ao final, são apresentados exemplos práticos de utilização."
    },
@@ -9940,10 +9868,6 @@
    {
     "pergunta": "Como funciona «Ativar Agendamento de Relatório» em «Agendamento de relatório»?",
     "resposta": "Para ativar o Agendamento de Relatório, clique no agendamento que deseja ativar.\nApós clicar, é possível editar o agendamento conforme a necessidade do usuário:\n- Descrição: Informe um nome ou resumo para identificar o relatório agendado.\n- Situação: Define se o agendamento está ativo ou inativo. Somente agendamentos ativos são executados.\n- Agendamento CronMinutoHorasDia do mêsMêsDia da semana: Define a frequência e os horários de execução do relatório por meio de uma expressão Cron.Minuto: minuto da execução; Horas: hora da execução; Dia do mês: dia do mês; Mês: mês de execução; Dia da semana: dia da semana.\n- Prompt: Informe o texto ou as instruções que serão utilizadas para orientar a geração do relatório agendado.Inserir o prompt é opcional; o agendamento de relatório funciona mesmo sem ele.\n- E-mail: Informe o endereço de e-mail que receberá o relatório agendado.\n- WhatsApp: Informe o número de WhatsApp que receberá as notificações ou o relatório agendado, quando essa opção estiver disponível (caso haja integração com WhatsApp). WhatsApp (Envios)\nNão requer configuração de e-mail em Administração > Filial"
-   },
-   {
-    "pergunta": "Como fazer a migração?",
-    "resposta": "- Restauração do banco limpo\n- Backup do banco de dados\n- Restauração de banco limpo\n- Realizar backup de um banco\n- Como realizar o download migrador\n- Como baixar o executável do Implantação\n- Como configurar o Migrador\n- Como converter os dados utilizando o migrador\n- Formatando os dados nos padrões do webPosto\n- Como enviar os dados para o servidor utilizando o Implantação\n- Scripts úteis e planilha padrão para migração de dados"
    },
    {
     "pergunta": "O que é «Restauração do banco limpo» e como funciona?",
@@ -10321,7 +10245,7 @@
  },
  {
   "nome": "webPosto - WP Pay",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Pay). 78 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Pay). 77 perguntas.",
   "faqs": [
    {
     "pergunta": "O que é «WP Pay» e como funciona?",
@@ -10402,10 +10326,6 @@
    {
     "pergunta": "Quais filtros posso usar em «Cadastros básicos para utilizar o webPostoPay»?",
     "resposta": "Para auxiliar na configuração utilize o arquivo abaixo para filtrar as principais chaves de configuração do PDV, abaixo segue o arquivo para download e como utilizar."
-   },
-   {
-    "pergunta": "Como instalar o webPostoPay nas Smarts POS?",
-    "resposta": "Nesta página, você encontrará instruções para instalar o aplicativo webPostoPay nas máquinas Smart POS, além da lista de modelos homologados que são compatíveis com o aplicativo.\n- Rede: L400 (POS E SITEF), N960K\n- Gertec: GPOS700, GPOS720, GPOS760, GPOS780\n- Cielo (LIO): LIO V2, V3 e DX8000\n- Stone: A8, P2, L3 OU L300\n- Safrapay: A910, P2 e A8\n- Getnet: A8, N910, P2, P3 e DX8000\n- PagBank: A930, P2 e GPOS780\n- VeroPay: P2 e L300\n- Bin Caixa Sicredi (Sitef - TEF de terceiros): DX8000\n- Unica Max: GPOS700 e GPOS700X\n- Sipag: P2, DX8000\n- Clover: Flex 3 (C405)\n- Punto: N910"
    },
    {
     "pergunta": "Como funciona «Vero Pay» em «Como instalar o webPostoPay nas Smarts POS»?",
@@ -10639,12 +10559,8 @@
  },
  {
   "nome": "webPosto - TEF",
-  "descricao": "Perguntas e respostas do manual webPosto (TEF). 31 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (TEF). 27 perguntas.",
   "faqs": [
-   {
-    "pergunta": "O que é «TEF» e como funciona?",
-    "resposta": "- Cadastro e Configuração (TEF)\n- Instalação VPN Gsurf para TEF hospedado\n- Configuração de TEF Móvel\n- Adquirentes e Cartões (TEF)\n- Pix / TEF - Bancos e Dados para Configuração\n- TEF de Terceiros\n- Revenda / TEF"
-   },
    {
     "pergunta": "Como fazer o cadastro e Configuração?",
     "resposta": "Primeiro, necessário enviar e-mail para tef@webposto.com.br\nPode entrar em contato com o comercial da QUALITY (27) 3062-5275 solicitando informações do contrato TEF.\nou dependendo da localidade, pode entrar em contato com a revenda da sua região. ( O contato será passado pelo comercial).\nCom o contrato fechado, o comercial da quality vai passar uma planilha para preencher com as seguintes informações\n- Razão Social;\n- CNPJ;\n- Endereço Completo do Cliente;\n- Email;\n- Adquirente que o cliente irá utilizar;\n- Número Lógico ou número do estabelecimento das adquirentes;\n- Informar multibandeira (que bandeira vai passar na adquirente);\n- Quantidade de Pinpads para quantidades de OTP(contando com aparelhos que vão utilizar WebpostoPay).\nOBSERVAÇÂO: É extremamente importante informar se o cliente utiliza algum sistema de TEF (Transferência Eletrônica de Fundos) de outra empresa no estabelecimento.\nÉ essencial considerar esta informação ao prestar suporte ou realizar qualquer tipo de integração ou manutenção nos sistemas do cliente.\nPontos a serem observados:\nCompatibilidade: Verificar a compatibilidade entre nossos sistemas e o TEF da empresa utilizada pelo cliente.\nDuplicação de cnpj: autorizando a duplicação do cnpj em nosso servidor sitef ( Prazo de até 2 dias úteis para a liberação).\nSuporte Técnico: Quaisquer questões técnicas relacionadas ao TEF devem ser direcionadas ao suporte da empresa fornecedora do TEF.\nImagem da planilha\nSe alguma adquirente solicitar algumas informações sobre o tef da Quality, informe os dados abaixo.\nEmpresa: Quality Automação\nSistema: WebPosto\nTEF: Sitef Software Express\nComunicação: Via VPN\nhttps://youtu.be/_CltL35-fXk\nConfiguração utilizando os dados recebidos do email\nDepois de receber o email do solicitante com os dados do tef, com o nome, adquirente e quantidade de terminais (pinpad), vai ser criado pelo setor responsável, um cadastro na sitef para inserir esses dados de adquirentes e cartões que o solicitante informou e vai ser criado as OTP com base na quantidade de pinpad."
@@ -10686,24 +10602,12 @@
     "resposta": "Esse informativo é para orientar sobre os principais cartões utilizados no TEF da sitef express.\nVai apresentar nome do cartão, o código e como é a imagem do cadastro na sitef express\nMulti-bandeira - são módulos que passam bandeiras como Master, elo, visa etc\nEssas informações serão atualizadas ao passar do tempo.\nVEJA O VÍDEO ABAIXO DE APRESENTAÇÃO DA PAGINA\nhttps://youtu.be/dXOuK2pdePk\nEsses códigos são fornecidos pelas autorizadoras dos cartões para o cliente.\nQuando o cliente entra em contato com alguma adquirente de cartão, e informa que vai utilizar tef, ( no nosso caso é o TEF da Sitef soft express), é combinado qual o cnpj, valor e conta bancaria.\nCom essas informações, é passado um código lógico para o cliente encaminhar para empresa, que é responsável do suporte do TEF ( Nesse caso a Quality).\nOBS: Cada adquirente tem um jeito de passar o código para o cliente, pode ser por portal, email, WhatsApp.\nE quando é configurado no portal da SITEF, não tem cadastro de valores, não seleciona conta bancaria e nem visualiza em qual cnpj ou a conta que está caindo as transações.\nConfiguração no portal SITEF é para cadastro de números lógicos, roteamento de bandeiras, associação de produtos.\nImportante\nQuando for solicitar um tipo de cartão, pergunte a autorizadora do cartão em qual módulo ele transaciona no TEF da SITEF SOFTEXPRESS."
    },
    {
-    "pergunta": "Como funciona «ADIQ ( Multi-bandeira, Inovepay)» em «Adquirentes e Cartões»?",
-    "resposta": "Associação de Combustível: Não\nMulti-bandeira (Crédito / Débito): Sim\nAtualmente ele transaciona os cartões: Multi-bandeira, Inovepay\nDados e códigos Solicitados ( CÓD. ESTABELECIMENTO e ID CHECKOUT (E-COMMERCE))\nEXEMPLO\nCÓD. ESTABELECIMENTO = 017006491031080\nID CHECKOUT (E-COMMERCE) = Não precisa preencher\nImagem abaixo como é inserido na sitef"
-   },
-   {
-    "pergunta": "Como funciona «BIN ( Multi-Bandeira, Sicredi)» em «Adquirentes e Cartões»?",
-    "resposta": "Associação de Combustível: Não\nMulti-bandeira (Crédito / Débito): Sim\nAtualmente ele transaciona os cartões: Multi-bandeira, Sicredi\nDados e códigos Solicitados ( CÓD. ESTABELECIMENTO e TERMINAL VIRTUAL)\nEXEMPLO\nCÓD. ESTABELECIMENTO = 91750372\nTERMINAL VIRTUAL = TFl13595\nImagem abaixo como é inserido na sitef"
-   },
-   {
     "pergunta": "Como funciona «CARDSE ( Ticket log/GoodCard, PIX, PicPay, Senff, GreenCard, Wizeo e Pluxee, TruckPag, Flex Frota ETC…)» em «Adquirentes e Cartões»?",
     "resposta": "Obs: Este módulo contém varias autorizadoras\nhttps://youtu.be/o75uXhMUP5I\nAssociação de Combustível: Sim\nMulti-bandeira (Crédito / Débito): Não\nCartão Especifico no Multi-bandeira: Sim ( GoodCard, Greencard, Verocard, Senff, Megavale, Volus, PicPay Adquirencia)\nAtualmente ele transaciona os cartões:\nAccentiv, Aspeb, Ticket Log, Goldi Card, Fleet Card, Day Card, Green Card Frota, Verde Card, Good Card, JGV, RVCards, Rede Use, SoftLab, NuCash, Veloe, IzPay, Banco Pan, Wizeo, Pluxee, Valorem, Vee PassePag LivCard Mercado Pago MoneyPag BorbaNet Soul Pay Zoop Sled Tecpay Linx iti(itau) SocialPay RedePay JCN Verocard Fancard http://Pag.Ai Sub CredPag XPago TruckPag FixPay ConPay BeeVale PulsarPay Audax BrinksPay SiapNet PicPay CD Mooz Wenov Acqio ABM Cash PagSeguro-PagBank Meu Vale Vegascard Bk Bank Oro Card Ideal Uauh ConnectyPay Brasil Cash ZoomPay Ebanx AME Digital 008 Card Lift SC3 PayNet UpBrasil Bamex BelloCard Sem Parar > CTF Frota ViaSoft Cash Berti ComproPay PayGo Zema Nova Era Wynk Pay Face Sysprocard SenffMultibandeira Senff SomaPay Rappi Banco 24 Horas Bracov Valecon Card Famili Card Hello Conductor Cornershop FastPay Ticket Convenix Infocards BsCash http://Pag.Ai Adquirente Bitz Gopoints Compusis Intellisys BigCard CSE Volus Mury…\nDados e códigos Solicitados\nAlguns códigos de estabelecimentos, são preenchidos automaticamente, outros são preenchidos com Zero + CNPJ, e outros, são uma quantidade de caracteres e completando o espaço com Zeros.\nAlguns cartões que passam dentro de autorizadoras\nPLUXEE passa dentro do WIZEO\nONECARD passa dentro do COMPUSIS\nFLEX FROTA passa dentro do REDE USE\nNUTRICARD passa dentro do BONUSCRED-NUTRICARD\nVELOZCARD passa dentro do ORGPAY\nROTACARD passa dentro do GREEN CARD"
    },
    {
     "pergunta": "Como funciona «CIELO ( Multi-bandeira, Alelo e Veloe Go, Visa Flex Card)» em «Adquirentes e Cartões»?",
     "resposta": "https://youtu.be/98xWzmCE_HQ\nAssociação de Combustível: Não\nMulti-bandeira (Crédito / Débito): Sim\nCartão Especifico no Multi-bandeira: Sim ( ALELO)\nAtualmente ele transaciona os cartões: Multi-bandeira, Alelo Auto, Alelo Alimentação, Alelo Beneficio, Alelo Refeição, Flex car visa vale, Sodexo, VR\nDados e códigos Solicitados ( TERMINAL LÓGICO)\nEXEMPLO\nOs números fornecidos pela Cielo “ TERMINAL LÓGICO”, tem um padrão para utilizar no tef.\nEle sempre começa com 41 ou 42, e vem entre 8 a 9 caracteres, fora isso é para POS\n41121489 ou 41121489-3\n42121489 ou 41121489-8\nImagem abaixo como é inserido na sitef\nObservações Importantes\nAté o momento, no tef, os cartões ALELOS só transacionam no modulo da CIELO na sitef express.\nPrecisa solicitar uma carga full da cielo.\nPara solicitar, precisa preencher os dados abaixo, e abrir um chamado na quality no setor TEF.\nPara utilizar o tef da quality com adquirente cielo, certifique-se que o cliente não tenha um tef com adquirente cielo ativo, porque no momento que solicitar a carga full para cielo, o antigo tef vai parar de funcionar.\nEXEMPLO DOS DADOS DO EMAIL\nDados do cliente\nRazão social: Empresa Fulanos\nCnpj: 01.123.456/0001-78\nEstado: ES\nNúmero lógico: 41121489-3\nIntegradora: ( Sitef Software express)\nEmail: edson.fulano@hotmail.com.\nAo encaminhar o email para o suporte da quality, para enviar para cielo, se os dados estiverem todos corretos, irá receber esse retorno da cielo:\nRecebendo esse email, solicite o setor da quality para dar uma carga no módulo da cielo na sitef.\nOBSERVAÇÃO: Se no cliente, estiver funcionando um TEF (terceiros) com adquirente CIELO funcionando, no momento que solicitar a carga full para cielo, os cartões da cielo do outro tef vão parar de funcionar.\nEntão, é importante informar isso para os clientes e revendas."
-   },
-   {
-    "pergunta": "Como funciona «COMPROCARD» em «Adquirentes e Cartões»?",
-    "resposta": "Associação de Combustível: Não\nMulti-bandeira (Crédito / Débito): Não\nAtualmente ele transaciona os cartões:\nDados e códigos Solicitados ( CÓDIGO ESTABELECIMENTO)\nEXEMPLO\nCÓDIGO ESTABELECIMENTO = 182742\nImagem abaixo como é inserido na sitef"
    },
    {
     "pergunta": "Como funciona «CTF FROTA ( Sem parar)» em «Adquirentes e Cartões»?",
@@ -10769,7 +10673,7 @@
  },
  {
   "nome": "webPosto - WP cotações",
-  "descricao": "Perguntas e respostas do manual webPosto (WP cotações). 64 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP cotações). 65 perguntas.",
   "faqs": [
    {
     "pergunta": "O que é «WP cotações» e como funciona?",
@@ -10806,6 +10710,10 @@
    {
     "pergunta": "O que é «Dashboard» e como funciona?",
     "resposta": "O Dashboard apresenta informações resumidas sobre as cotações. Para consultar os dados completos de uma cotação, utilize a opção Ver detalhes, disponível na área Cotações Recentes.\nNa parte superior são apresentados os seguintes indicadores:\n- Grupos: Apresenta a quantidade de Grupos de Cotação cadastrados\n- Cotações: Apresenta a quantidade de cotações registradas no sistema\n- Resposta: Apresenta o percentual relacionado às respostas das cotações\n- Concluídas: Apresenta a quantidade de cotações concluídas"
+   },
+   {
+    "pergunta": "Como funciona «Status das Cotações» em «Dashboard»?",
+    "resposta": "A área Status das Cotações apresenta a quantidade de cotações de acordo com o status atual:\n- Pendentes\n- Enviadas\n- Recebidas\n- Concluídas"
    },
    {
     "pergunta": "Como funciona «Cotações Últimos 7 Dias» em «Dashboard»?",
@@ -11031,12 +10939,8 @@
  },
  {
   "nome": "webPosto - WP IA",
-  "descricao": "Perguntas e respostas do manual webPosto (WP IA). 35 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP IA). 36 perguntas.",
   "faqs": [
-   {
-    "pergunta": "O que é «WP IA» e como funciona?",
-    "resposta": "- WP IA: o que é?\n- WP IA: Chat\n- WP IA: Agentes\n- WP IA: Tarefas\n- WP IA: Dashboard\nLink acesso web\nhttps://wp-ia.qualityautomacao.com.br/"
-   },
    {
     "pergunta": "O que é «WP IA: o que é?» e como funciona?",
     "resposta": "O WP IA reúne recursos para consultar informações do WebPosto, programar consultas recorrentes e acompanhar rotinas disponíveis no sistema.\nOs recursos estão organizados nas áreas Chat, Tarefas e Agentes. O consumo dos créditos pode ser acompanhado pela opção Configurações."
@@ -11064,6 +10968,10 @@
    {
     "pergunta": "O que é «WP IA: Chat» e como funciona?",
     "resposta": "A área Chat permite realizar consultas sobre as informações disponíveis no WebPosto. O usuário pode escrever uma pergunta."
+   },
+   {
+    "pergunta": "Como funciona «Iniciar uma conversa» em «WP IA: Chat»?",
+    "resposta": "1. Acesse a área Chat.\n2. Clique em Novo Chat.\n3. Digite uma pergunta.\n4. Envie a consulta.\n5. Analise a resposta apresentada."
    },
    {
     "pergunta": "Como funciona «Selecionar um perfil de IA» em «WP IA: Chat»?",
@@ -11156,6 +11064,10 @@
    {
     "pergunta": "Quando utilizar?",
     "resposta": "- Para acompanhar vendas, faturamento, ticket médio, produtos, combustíveis, frentistas ou filiais.\n- Para organizar indicadores em um único painel.\n- Para analisar dados por período ou filial.\n- Para exibir informações em TV ou monitor sem liberar acesso ao WP IA."
+   },
+   {
+    "pergunta": "Quais são os benefícios de «WP IA: Dashboard»?",
+    "resposta": "- Criação de gráficos por linguagem natural.\n- Atualização dos dados conforme o período consultado.\n- Organização visual dos indicadores.\n- Compartilhamento seguro por link público, somente para visualização."
    },
    {
     "pergunta": "Como funciona «Perfil necessário» em «WP IA: Dashboard»?",
@@ -11315,8 +11227,12 @@
  },
  {
   "nome": "webPosto - WP Frota",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Frota). 26 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Frota). 27 perguntas.",
   "faqs": [
+   {
+    "pergunta": "O que é «WP Frota» e como funciona?",
+    "resposta": "Acesse o webFrota\n- WP Frota.\n- Acesso do cliente (WP Frota)\n- WP Frota: Menus\n- Ordem de Abastecimento (WP Frota e WP PostoAbastece)"
+   },
    {
     "pergunta": "O que é «WP Frota» e como funciona?",
     "resposta": "O webFrota é uma ferramenta de otimização da rotina de trabalho, de comunicação ágil e eficaz entre o posto e o cliente final. Traz facilidade de acesso a relatórios, boletos, notas e etc. Além de cadastro de veículos e motoristas da frota.\nAtenção! Para utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração."
@@ -11425,7 +11341,7 @@
  },
  {
   "nome": "webPosto - WP Android",
-  "descricao": "Perguntas e respostas do manual webPosto (WP Android). 53 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (WP Android). 51 perguntas.",
   "faqs": [
    {
     "pergunta": "Como fazer a configuração Conveniência?",
@@ -11478,10 +11394,6 @@
    {
     "pergunta": "O que é «Histórico de vendas Conveniência» e como funciona?",
     "resposta": "O Histórico de vendas é representado pelo símbolo do relógio na tela principal.\nÉ possível visualizar todas as vendas efetuada no webPostoConveniência e no PDV principal.\nAo pressionar por um tempo, é possível reimprimir a venda ou cancelar."
-   },
-   {
-    "pergunta": "O que é «Operações Conveniência» e como funciona?",
-    "resposta": "Ao pressionar o ícone de engrenagem é possível acessar o painel de operações\nNo painel é encontrado os seguintes itens\n1 - Menu TEF\n2 - Fechamento de caixa\n3 -Fechamento de turno\n4 - Sangria\n5 - Suprimento\n6 - Relatório de fechamento\n7 - Relatório de vendas\n8 - Sair"
    },
    {
     "pergunta": "O que é «Menu TEF (PDV Android)» e como funciona?",
@@ -11542,10 +11454,6 @@
    {
     "pergunta": "O que é «PDV Autoatendimento Android» e como funciona?",
     "resposta": "Com o PDV Autoatendimento Android é possível utilizar o aplicativo no modo Papa Filas (leitura de mesas ou comandas de abastecimento) e no modo de Pedidos."
-   },
-   {
-    "pergunta": "Como funciona «Lista de Ponto de Venda de Autoatendimento Android Homologados» em «PDV Autoatendimento Android»?",
-    "resposta": "- Marca: Modelo; Link do Fabricante\n- Sunmi (Tectoy): K2 Mini; TecToy - Sunmi K2 mini\n- POSTech: CCL K270A; POSTech - K270A\n- POSTech: K156A; POStech - K156A\n- Gertec: SK210; SK210 - Gertec"
    },
    {
     "pergunta": "Como configurar «PDV Autoatendimento Android»?",
@@ -11643,7 +11551,7 @@
  },
  {
   "nome": "webPosto - APIs webPosto",
-  "descricao": "Perguntas e respostas do manual webPosto (APIs webPosto). 47 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (APIs webPosto). 42 perguntas.",
   "faqs": [
    {
     "pergunta": "O que é «Utilizando API REST» e como funciona?",
@@ -11698,32 +11606,8 @@
     "resposta": "Atenção:\nPara utilização do endpoint /INTEGRACAO/V1/FINANCEIROS_EXCLUSAO, precisa ser verificado se a configuração abaixo está ativa, para não gerar confusão na hora de analisar o retorno do endpoint.\nEssa configuração gera 2 registros na exclusão (1- Documentos a Receber, 1- Movimento de conta).\nPadrão das rotas: as rotas desta página seguem o formato atual, com /INTEGRACAO/V1/, o mesmo usado na documentação Swagger. As rotas no formato antigo, sem V1 (por exemplo, /INTEGRACAO/ABASTECIMENTO), continuam funcionando. Integrações que já usam o formato antigo não precisam ser alteradas.\nOs campos de envio e de retorno de cada rota estão na Documentação Swagger."
    },
    {
-    "pergunta": "Como funciona «Integração Pedido Combustível» em «API´s Disponíveis»?",
-    "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/CLIENTES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}\nDELETE https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/DANFE\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/FATURAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/XML\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/STATUS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PRODUTOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/ENVIAR_PENDENTE/{unidade}\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/RECEBER_TITULO_EM_CARTAO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/XML_DIRETO"
-   },
-   {
-    "pergunta": "Como funciona «Clientes» em «API´s Disponíveis»?",
-    "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_EMPRESA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES/{codigoCliente}/PRAZOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_UNIDADE_NEGOCIO\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_FROTA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_FROTA_VEICULO/{clienteCodigo}\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_FROTA_VEICULO/{clienteCodigo}/{clienteVeiculoCodigo}"
-   },
-   {
-    "pergunta": "Como funciona «Produtos» em «API´s Disponíveis»?",
-    "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_EMPRESA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_ESTOQUES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_INVENTARIOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_LMC_LMP\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_META\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_COMISSAO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_ESTOQUE_EXTRATO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_ESTOQUE_PARADO"
-   },
-   {
-    "pergunta": "Como funciona «Integrações» em «API´s Disponíveis»?",
-    "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ABASTECIMENTOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ABASTECIMENTOS_ENCERRANTE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ADIANTAMENTOS_FORNECEDORES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ADMINISTRADORAS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ALTERACOES_PRECO_COMBUSTIVEL\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ARQUIVOS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ARQUIVOS/{tipoOrigem}/{origem}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/AUDITORIA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/BRINDES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/BRINDES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_COMPRA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_EDI_ARQUIVO_WEBPOSTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_PAGAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_REMESSA\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CHEQUES_PAGAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DRES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DUPLICATAS/{duplicataCodigo}/RECEBER\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ENVIOS_EMAIL\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ENVIOS_WHATSAPP\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ESTOQUES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORNECEDORES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORNECEDORES_UNIDADE_NEGOCIO\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/IMENDES/CORRIGIR_PRODUTOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/LANCAMENTOS_CONTABEIS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MOVIMENTACOES_CAIXA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MOVIMENTOS_CONTA\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MOVIMENTOS_CONTA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_ENTRADA/XML/{chaveNfe}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_MANIFESTACAO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SERVICOS/ITENS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/OFXS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PDVS_CONFIGURACAO\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PEDIDOS_COMPRAS\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRAZO_TABELA_PRECOS_ITENS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRAZO_TABELA_PRECOS/{id}/ITENS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PREMIACOES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PREMIACOES_CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PREMIACOES/MOVIMENTOS\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/AUTORIZA_PAGAMENTO_ABASTECIMENTOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/AUTORIZAR_NFES_SAIDA/{notaCodigo}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/BICOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/BOMBAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CAIXAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CAIXAS_APRESENTADO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CENTROS_CUSTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CHEQUES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/CNPJ_REDES_PAGPIX\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_ENTRADA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_ENTRADA/ITENS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_CLUBGAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DESPESAS_FINANCEIRO_REDE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FUNCIONARIOS_IDENTFID\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRECOS_IDENTIFID\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RECEBER_CARTOES\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RECEBER_TITULOS_CONVERTIDOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RELATORIOS_PERSONALIZADOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/SANGRIAS_CAIXA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/SUB_GRUPOS_REDE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_VIEW\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CONSUMO_CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CONTAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CONTAGEM_ESTOQUES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DFE_XMLS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DFE_XMLS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DUPLICATAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/EMPRESAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ESTOQUES_PERIODO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FINANCEIROS_EXCLUSAO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORMAS_PAGAMENTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORMAS_PAGAMENTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORNECEDORES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FUNCIONARIOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FUNCIONARIOS_META\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FUNCOES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS_CLIENTE\nPOST->https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS_CLIENTE\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS_CLIENTE/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS_META\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ICMS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/LANCAMENTOS_CONTABEIS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MAPAS_DESEMPENHO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MOVIMENTOS_CONTA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NFCES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NFCES/{id}/XMLS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SAIDA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SAIDA/XMLS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SAIDA_ITENS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SERVICO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PDVS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PEDIDO_COMBUSTIVEL/CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PEDIDOS_TRR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PIS_COFINS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PLACARES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PLANOS_CONTA_CONTABIL\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PLANOS_CONTA_GERENCIAL\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRAZOS\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/REAJUSTAR_ESTOQUES_PRODUTOS_COMBUSTIVEL\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/REAJUSTAR_PRODUTOS\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RECEBER_CHEQUES\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RECEBER_TITULOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/REVENDEDORES_ANP\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/SATS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TABELA_PRECOS_PRAZO\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TABELA_PRECOS_PRAZO/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TANQUE_ENTRADA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TANQUE_MEDIDA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TANQUE_MEDIDA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TANQUES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR_UNIFICADOS\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR/{id}\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR/PAGAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_RECEBER\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_RECEBER\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TRANSFERENCIAS_BANCARIAS\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TRANSFERENCIAS_BANCARIAS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TROCA_PRECOS_COMBUSTIVEIS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TROCA_PRECOS_PRODUTOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TROCAR_PRECOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VALES_CLIENTE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VALES_CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VALES_FUNCIONARIO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDA_CLIENTE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDA_PRODUTO\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VERIFICAR_LANCAMENTO_CONTABIL_EXCLUIDO\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/PEDIDOS_COMPRAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/PRODUTOS_ESTOQUE_EXTRATO\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/TITULOS_PAGAR/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/TRANSFERENCIAS_BANCARIAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/VENDAS/{idList}"
-   },
-   {
-    "pergunta": "Como funciona «Venda» em «API´s Disponíveis»?",
-    "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS_FORMA_PAGAMENTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS/ITENS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS/{idList}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS/ITENS/FIDELIDADE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS_RESUMO"
-   },
-   {
     "pergunta": "Como funciona «Webhooks» em «API´s Disponíveis»?",
     "resposta": "Cadastro das URLs que recebem avisos automáticos do webPosto. Para usar webhooks, a filial precisa ter o contrato de webhook liberado pelo comercial.\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS/{id}\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS/{id}"
-   },
-   {
-    "pergunta": "Como funciona «Relatórios» em «API´s Disponíveis»?",
-    "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/RELATORIO/MAPA_DESEMPENHO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/RELATORIO/PRODUTIVIDADE_FUNCIONARIO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/RELATORIO/RELATORIO_PERSONALIZADO/{relatorioCodigo}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/RELATORIO/VENDA_PERIODO"
    },
    {
     "pergunta": "O que é «Utilizando APIs para integrações específicas» e como funciona?",
@@ -11752,6 +11636,10 @@
    {
     "pergunta": "Como funciona «Autenticação e formato» em «Webhooks de Integração»?",
     "resposta": "- As chamadas usam a mesma chave de integração das demais rotas /INTEGRACAO, enviada no parâmetro chave da URL ou no cabeçalho X-API-Key. Veja Obter Chave de Integração e Utilizando API REST.\n- O corpo das requisições e das respostas é JSON (Content-Type: application/json).\n- A rota antiga /INTEGRACAO/WEBHOOK, sem V1, continua funcionando."
+   },
+   {
+    "pergunta": "Como funciona «Tipos de evento» em «Webhooks de Integração»?",
+    "resposta": "O campo tipo define qual informação o webhook envia. Valores aceitos:\n- VENDA: Venda\n- PRODUTO_UNIDADE_NEGOCIO: Produto\n- TITULO_PAGAR: Título a pagar\n- NOTA_DUPLICATA: Duplicata\n- LANCAMENTO_CONTABIL: Lançamento contábil"
    },
    {
     "pergunta": "Como funciona «Listar webhooks» em «Webhooks de Integração»?",
@@ -11837,12 +11725,8 @@
  },
  {
   "nome": "webPosto - BI (Business Intelligence)",
-  "descricao": "Perguntas e respostas do manual webPosto (BI (Business Intelligence)). 73 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (BI (Business Intelligence)). 70 perguntas.",
   "faqs": [
-   {
-    "pergunta": "O que mostra o painel «BI (Business Intelligence)»?",
-    "resposta": "- BI e KPI’S\n- BI - Funcionário\n- BI - Estoque\n- BI - Conveniência\n- BI Posto-Conveniência\n- Procedimento de como habilitar o Horus BI para novos clientes e informações sobre o suporte\n- Horus BI (Aplicação padrão webPosto)"
-   },
    {
     "pergunta": "O que mostra o painel «BI e KPI’S»?",
     "resposta": "BI (Business Intelligence) é uma ferramenta para monitorar e acompanhar estratégias e demandas que foram planejadas no seu posto e te ajudar na tomada de decisões.\nÉ uma ferramenta bastante interativa, o que garante ao usuário meios de explorar melhor os resultados demonstrados nas telas. Além disso existem outras vantagens, tais como:\n- Gráficos intuitivos;\n- Plataforma personalizável;\n- Criação de KPI’S de acordo com sua necessidade;\n- Monitoramento de equipe, gastos, lucros e estoque.\nOs elementos básicos de visualização que constituem um BI são:\n- Cards;\n- Tabelas;\n- Gráficos;\n- KPI’s (que será melhor detalhado abaixo).\nOs elementos elencados acima são comumente conhecidos como Dashboard.\nEm relação a termos técnicos os principais elementos são:\n- Visualização.\n- Banco de dados/API ou qualquer outra fonte de dados\n- ETLS (serve para transferir dados da fonte para dentro do BI)\n- Data Mining (a Escolha dos dados que serão colocados na BI)\n- OLAP (que ajuda no processo de responder mais rapidamente as interações)"
@@ -11870,10 +11754,6 @@
    {
     "pergunta": "Como funciona «Estoque de Combustíveis» em «BI - Estoque»?",
     "resposta": "Todas as KPI’s presentes nele tem em outras lâminas"
-   },
-   {
-    "pergunta": "Como funciona «Análise Mensal de Estoques» em «BI - Estoque»?",
-    "resposta": "- Perda/Sobra\n- % Perda/Sobra\n- Estoque escritural médio\n- Média de Litros em Estoque por dias do mês"
    },
    {
     "pergunta": "O que mostra o painel «BI - Conveniência»?",
@@ -11934,10 +11814,6 @@
    {
     "pergunta": "De onde vêm os dados de «Conveniência - Estoque»?",
     "resposta": "Quantidade em Estoque > Relatórios > Estoque > Produto\n- Coluna a ser analisada: Qtd;\n- Produtos devem pertencer aos Grupos do tipo Conveniência;\n- Produtos Ativos que não sejam: Combustíveis, Kits ou Uso e Consumo;\nPreço Custo > Relatórios > Estoque > Produto\n- Coluna a ser analisada: P. Custo R$;\n- Produtos devem pertencer aos Grupos do tipo Conveniência;\n- Produtos Ativos que não sejam: Combustíveis, Kits ou Uso e Consumo;\nValor em Estoque >\n- Preço Custo x Quantidade em Estoque\nMédia de Estoque >\n- Somatório do Valor do Estoque no final de cada mês / Quantidade de meses do ano analisado\nGiro de Vendas (7 dias) >\n- Faturamento do período / Intervalos de 7 dias contidos no período analisado\n- Exemplo: se o período selecionado no filtro é 01/08/2024 - 30/09/2024 ( 61 dias), existem 8,71 intervalos contidos, já que 61/7 = 8,71\nROI >\n- Lucro Bruto do Período / CMV do período\nQuantidade Vendida > Relatórios > Vendas > Vendas por Período\n- Coluna a ser analisada: Quantidade;\n- Para Conveniência: aplicar filtro de Centro de Custo nos configurados como “Conveniência”, assim como proposto emConveniência - Home."
-   },
-   {
-    "pergunta": "O que mostra o painel «BI Posto-Conveniência»?",
-    "resposta": "Nesse relatório que reúne os principais indicadores do negócio, o gestor terá uma versão simplificada, precisa e sólida da saúde de seus empreendimentos. Após a contratação do serviço de BI com o time comercial webPosto, o gestor terá acesso portal de relatórios de Business Intelligence no link abaixo com ousuário (caracteres maiúsculos) e senha do Retaguarda.\nhttps://qualityautomacao.com.br/bi/#/login\n- BI Posto-Conveniência - Home\n- BI Posto-Conveniência - Consolidado\n- BI Posto-Conveniência - Posto\n- BI Posto - Conveniência - Conveniência\n- BI Posto - Conveniência - Estoque\n- BI Posto - Conveniência - Simulador"
    },
    {
     "pergunta": "O que mostra o painel «BI Posto-Conveniência - Home»?",
@@ -12135,12 +12011,8 @@
  },
  {
   "nome": "webPosto - Parceiros",
-  "descricao": "Perguntas e respostas do manual webPosto (Parceiros). 22 perguntas.",
+  "descricao": "Perguntas e respostas do manual webPosto (Parceiros). 21 perguntas.",
   "faqs": [
-   {
-    "pergunta": "O que é «Parceiros» e como funciona?",
-    "resposta": "O portal PARCEIROS é um CRM de integração entre a Quality e suas Revendas. A plataforma centraliza a gestão de máquinas, redes e filiais, além do controle de usuários, técnicos da Quality e das Revendas, em um único ambiente integrado.\nAcesse o CRM Parceiros\n- Alterar Sequência de NFe\n- Login Rápido com o usuário de suporte\n- Monitorar Serviços\n- Como atualizar a versão do webPostoPDV pelo site de Parceiros\n- Filiais - Status de implantação (flag Implantado) no site de Parceiros\n- Filiais - Login Rápido por filial no site de Parceiros"
-   },
    {
     "pergunta": "Como alterar Sequência de NFe?",
     "resposta": "O primeiro passo é ter uma nota com a situação “Em Digitação” no Retaguarda, após isso, acesse o site\ndos representantes Parceiros, e siga os passos a seguir:\nFaça o login.\nAcessar o menu Filial.\nBusque pela lial que deseja fazer a alteração e na aba “Ações”, clique na engrenagem.\nNo “Gerenciador Cadastro da Filial”, selecione Alterar Sequência NFe, preencha com o Número NFe e\nNúmero de série. Clique em Salvar.\nAs próximas notas virão com o número sequencial ao que foi preenchido."
