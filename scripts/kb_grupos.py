@@ -1,6 +1,6 @@
 """Agrupa base-ia/webposto-perguntas-respostas.json em bases de conhecimento de tamanho prático.
 
-Uso: python3 scripts/kb_grupos.py  ->  base-ia/importacao-mongo.json
+Uso: python3 scripts/kb_grupos.py  ->  base-ia/importacao-mongo.json (31 bases) e importacao-mongo-unica.json (1 base)
 Respostas que são só índice de subpáginas são removidas.\nRegras: módulos com mais de 150 perguntas viram uma base por assunto (assuntos com menos de 20
 perguntas vão para "<módulo> - Geral"); módulos com menos de 20 perguntas vão juntos em "Outros módulos".
 """
@@ -50,6 +50,11 @@ for name, rs in groups.items():
         "faqs": [{"pergunta": r["pergunta"], "resposta": r["resposta"]} for r in rs],
     })
 json.dump(out, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+# versão com uma base só, com todas as perguntas
+unica = [{"nome": "webPosto - Todas as perguntas e respostas",
+          "descricao": f"Todas as perguntas e respostas do manual webPosto. {len(rows)} perguntas.",
+          "faqs": [{"pergunta": r["pergunta"], "resposta": r["resposta"]} for r in rows]}]
+json.dump(unica, open(OUT.replace(".json", "-unica.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 for g in out:
     print(f"{len(g['faqs']):5}  {g['nome']}")
 print(f"{len(out)} bases, {sum(len(g['faqs']) for g in out)} perguntas -> {OUT}")
