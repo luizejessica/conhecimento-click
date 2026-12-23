@@ -1,0 +1,58 @@
+[
+ {
+  "modulo": "WP Alerta",
+  "assunto": "",
+  "pagina": "WP Alerta: o que é?",
+  "pergunta": "O que é «WP Alerta: o que é?» e como funciona?",
+  "resposta": "O WP Alerta é uma ferramenta destinada ao monitoramento de atrasos, pendências e falhas operacionais do estabelecimento.\nA ferramenta permite acompanhar indicadores importantes da operação e identificar situações que necessitam de atenção, possibilitando uma atuação preventiva antes que uma pendência gere impactos maiores para o estabelecimento.\nPor meio dos alertas, o usuário consegue visualizar informações de forma centralizada, identificar os itens que apresentam atraso e consultar detalhes relacionados a cada ocorrência."
+ },
+ {
+  "modulo": "WP Alerta",
+  "assunto": "",
+  "pagina": "WP Alerta: o que é?",
+  "pergunta": "Quais são os benefícios de «WP Alerta: o que é?»?",
+  "resposta": "O uso do WP Alerta contribui para:\n- Centralizar o acompanhamento de pendências;\n- Facilitar a identificação de atrasos;\n- Priorizar situações críticas;\n- Reduzir a necessidade de verificações manuais;\n- Aumentar a visibilidade sobre falhas operacionais;\n- Permitir uma atuação preventiva;\n- Facilitar o acompanhamento da normalização dos processos."
+ },
+ {
+  "modulo": "WP Alerta",
+  "assunto": "",
+  "pagina": "WP Alerta: o que é?",
+  "pergunta": "Como acessar «WP Alerta: o que é?»?",
+  "resposta": "O usuário e a senha utilizados no WP Alerta são os mesmos do WP Retaguarda.\nPra acessar:\nhttps://wp-alerta.qualityautomacao.com.br/\nO suporte consegue fazer login com o usuário suporte usando o login rápido do site do parceiro.\nO WP alerta não requer liberação de contrato para utilização."
+ },
+ {
+  "modulo": "WP Alerta",
+  "assunto": "",
+  "pagina": "WP Alerta: o que é?",
+  "pergunta": "O que significa cada campo de «WP Alerta: o que é?»?",
+  "resposta": "- Filtro do intervalo de datas a ser analisado.\n- Sincronizar dados com o retaguarda\n- Exibir apenas os cards com dados ou todos os cards, inclusive os sem alerta.\n- Personalizar o Dashboard.\n- Ativa ou desativa o modo noturno."
+ },
+ {
+  "modulo": "WP Alerta",
+  "assunto": "",
+  "pagina": "WP Alerta: o que é?",
+  "pergunta": "Como funciona «Dashboard» em «WP Alerta: o que é?»?",
+  "resposta": "Este dashboard é uma ferramenta estratégica que traduz dados operacionais complexos em informações visuais e acionáveis. Ele permite que um gestor, entenda onde estão os principais gargalos da operação e tome decisões para corrigi-los."
+ },
+ {
+  "modulo": "WP Alerta",
+  "assunto": "",
+  "pagina": "WP Alerta: o que é?",
+  "pergunta": "Como funciona «Alerta de LMC» em «WP Alerta: o que é?»?",
+  "resposta": "Entre os indicadores monitorados pelo WP Alerta está o acompanhamento do LMC (Livro de Movimentação de Combustíveis).\nEsse alerta identifica os combustíveis que estão há mais tempo sem um novo registro no LMC. As informações podem ser consultadas para todas as filiais da rede.\nNo canto superior direito da tela, está disponível o filtro de período. Esse recurso permite definir o intervalo utilizado na consulta dos dados apresentados.\nApós selecionar o Filtro desejado, será apresentado na tela os Registros Consolidados, estes registros são divididos em dois modelos:\n1- Produto LMC Desatualizado: Produto LMC desatualizado é um produto cujo registro de LMC não recebeu uma nova atualização dentro do período esperado pelo sistema.\n2- Maior Atraso de LMC: Maior Atraso de LMC é um agrupamento que apresenta os registros com maior atraso."
+ },
+ {
+  "modulo": "WP Alerta",
+  "assunto": "",
+  "pagina": "WP Alerta: o que é?",
+  "pergunta": "Como funciona «Vendas sem Documento Fiscal» em «WP Alerta: o que é?»?",
+  "resposta": "O título \"Vendas s/Doc. Fiscal\" significa \"Vendas sem Documento Fiscal\",ou seja, vendas que foram registradas no sistema da loja, mas que não tiveram o documento fiscal emitido corretamente ou que tiveram problemas na autorização junto à SEFAZ.\n- NFC-e sem XML: A SEFAZ não recebeu o documento fiscal. A venda é considerada não declarada.\n- NF-e não autorizada: O documento não tem validade legal."
+ },
+ {
+  "modulo": "WP Alerta",
+  "assunto": "",
+  "pagina": "WP Alerta: o que é?",
+  "pergunta": "Como funciona «Auditoria de preços» em «WP Alerta: o que é?»?",
+  "resposta": "- Venda: custo maior que o preço Vendido: vendas que possuem o preço de custo maior que o de venda.\n- Venda: custo abaixo de 10% do preço vendido: venda que possui preço de custo 10% abaixo do preço de venda.\n- Venda: preço vendido abaixo de 10% do cadastrado: Identifica vendas em que o preço praticado no PDV ficou mais de 10% abaixo do preço cadastrado no sistema.\n- Vendas: abaixo do preço justificadas: São vendas que também foram realizadas abaixo do preço cadastrado, mas que possuem uma justificativa registrada no sistema.\n- Vendas: abaixo do preço, requer atenção: São vendas abaixo do preço cadastrado que não possuem justificativa ou que apresentam alguma irregularidade que demanda revisão"
+ }
+]

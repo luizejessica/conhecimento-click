@@ -1,0 +1,457 @@
+[
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "WP cotações",
+  "pergunta": "O que é «WP cotações» e como funciona?",
+  "resposta": "- Dashboard\n- Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes\n- Nova Cotação: Processo de Solicitação de Preços para Fornecedores\n- Cotações: Consulta, Detalhes e Comparação de Fornecedores\n- Sugerir Cotação\n- Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores\n- Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores\n- Configurações do WP Cotação: Inclusão de Produtos de Uso e Consumo nas Funcionalidades"
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "WP cotações",
+  "pergunta": "O que é «WP cotações»?",
+  "resposta": "O WP Cotação apoia o processo de compras, permitindo solicitar preços aos fornecedores, acompanhar as respostas recebidas, comparar propostas e gerar o Pedido de Compra.\nO sistema também disponibiliza recursos que auxiliam na identificação da necessidade de compra, na seleção de produtos e fornecedores e na consulta de preços.\nEsta página apresenta uma visão geral do funcionamento do WP Cotação. Para orientações detalhadas, consulte a página específica de cada funcionalidade."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "WP cotações",
+  "pergunta": "Como acessar «WP cotações»?",
+  "resposta": "A utilização do WP Cotação requer a liberação prévia do contrato pelo setor comercial.\nPara entrar no WP Cotação, utilize o mesmo usuário e a mesma senha usados para acessar o Retaguarda.\nLink de acesso: https://wp-cotacao.qualityautomacao.com.br/login"
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "WP cotações",
+  "pergunta": "Qual é o resumo rápido para usar «WP cotações»?",
+  "resposta": "Para instruções completas, regras e exemplos, consulte a página específica da funcionalidade."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "WP cotações",
+  "pergunta": "Como funciona «Dashboard» em «WP cotações»?",
+  "resposta": "Para que serve: acompanhar uma visão geral das cotações e do andamento do processo.\nFluxo rápido: Acessar Dashboard > Consultar indicadores > Visualizar cotações recentes > Acompanhar andamento"
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "WP cotações",
+  "pergunta": "Como funciona «Grupos de Cotação» em «WP cotações»?",
+  "resposta": "Para que serve: agilizar cotações recorrentes utilizando produtos e fornecedores previamente definidos.\nFluxo rápido: Criar grupo > Selecionar ou importar produtos > Selecionar fornecedores > Salvar grupo\nO grupo criado poderá ser utilizado posteriormente na criação de uma Nova Cotação."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "WP cotações",
+  "pergunta": "Como funciona «Nova Cotação» em «WP cotações»?",
+  "resposta": "Para que serve: criar e enviar uma cotação para solicitar preços aos fornecedores.\nFluxo rápido: Selecionar produtos > Selecionar e vincular fornecedores > Definir empresas/filiais > Revisar >\nEnviar cotação\nQuando utilizado um Grupo de Cotação, os produtos, fornecedores e vínculos cadastrados no grupo são carregados para agilizar o processo."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "WP cotações",
+  "pergunta": "Como funciona «Cotações» em «WP cotações»?",
+  "resposta": "Para que serve:\nConsultar as cotações criadas, acompanhar respostas e analisar as propostas dos fornecedores.\nFluxo rápido: Localizar cotação > Abrir detalhes > Acompanhar respostas > Registrar preços, quando necessário > Comparar propostas > Selecionar as opções de compra\nApós a análise das propostas, as informações podem ser utilizadas para dar continuidade ao processo de compra."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Dashboard",
+  "pergunta": "O que é «Dashboard» e como funciona?",
+  "resposta": "O Dashboard apresenta informações resumidas sobre as cotações. Para consultar os dados completos de uma cotação, utilize a opção Ver detalhes, disponível na área Cotações Recentes.\nNa parte superior são apresentados os seguintes indicadores:\n- Grupos: Apresenta a quantidade de Grupos de Cotação cadastrados\n- Cotações: Apresenta a quantidade de cotações registradas no sistema\n- Resposta: Apresenta o percentual relacionado às respostas das cotações\n- Concluídas: Apresenta a quantidade de cotações concluídas"
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Dashboard",
+  "pergunta": "Como funciona «Status das Cotações» em «Dashboard»?",
+  "resposta": "A área Status das Cotações apresenta a quantidade de cotações de acordo com o status atual:\n- Pendentes\n- Enviadas\n- Recebidas\n- Concluídas"
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Dashboard",
+  "pergunta": "Como funciona «Cotações Últimos 7 Dias» em «Dashboard»?",
+  "resposta": "Apresenta graficamente as informações das cotações referentes aos últimos sete dias."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Dashboard",
+  "pergunta": "Como funciona «Grupos de Cotação» em «Dashboard»?",
+  "resposta": "Apresenta os Grupos de Cotação cadastrados, juntamente com a quantidade de produtos e fornecedores vinculados.\nA opção Ver todos direciona para a tela Grupos de Cotação."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Dashboard",
+  "pergunta": "Como funciona «Cotações Recentes» em «Dashboard»?",
+  "resposta": "Apresenta as cotações mais recentes com informações como:\n- Data: Data de criação da cotação\n- Quantidade de produtos: Quantidade de produtos incluídos na cotação\n- Quantidade de fornecedores: Quantidade de fornecedores participantes da cotação.\n- Respostas recebidas: Quantidade de fornecedores que já responderam à cotação.\n- Status: Situação atual da cotação."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes",
+  "pergunta": "O que é «Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes» e como funciona?",
+  "resposta": "O Grupo de Cotação permite cadastrar previamente produtos e fornecedores utilizados em cotações recorrentes.\nDessa forma, ao criar uma nova cotação, o usuário pode selecionar um grupo já cadastrado, evitando selecionar novamente os mesmos produtos e fornecedores.\nA tela apresenta informações como:\n- nome do grupo;\n- quantidade de produtos;\n- quantidade de fornecedores;\n- fornecedores vinculados;\n- empresas/filiais vinculadas;\n- opções de edição e exclusão."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes",
+  "pergunta": "Como funciona «Novo Grupo de Cotação» em «Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes»?",
+  "resposta": "Para criar um grupo, acesse Grupos de Cotação e clique em Novo Grupo."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes",
+  "pergunta": "Como funciona «Nome do Grupo» em «Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes»?",
+  "resposta": "Informe um nome para identificar o grupo. O preenchimento é obrigatório."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes",
+  "pergunta": "O que é «Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes»?",
+  "resposta": "Campo opcional para incluir informações adicionais sobre o grupo."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes",
+  "pergunta": "Como funciona «Incluir Produtos» em «Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes»?",
+  "resposta": "Clique em Incluir Produtos, em seguida selecione uma categoria para visualizar os produtos disponíveis.\nOs produtos podem ser pesquisados por:\n- Nome;\n- Código;\n- Referência.\nA tela também apresenta informações como código, referência e estoque atual."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes",
+  "pergunta": "Como funciona «Desmarcar Todos» em «Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes»?",
+  "resposta": "Remove as seleções realizadas.\nApós finalizar, clique em Confirmar Seleção."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes",
+  "pergunta": "Como funciona «Importar Excel» em «Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes»?",
+  "resposta": "A opção Importar Excel permite incluir produtos no Grupo de Cotação a partir de uma planilha.\nSão aceitos arquivos nos formatos .xlsx,.xls e.csv.\nPara que os produtos sejam identificados corretamente:\n- a planilha deve possuir os códigos de barras dos produtos;\n- os códigos devem conter somente números;\n- os produtos precisam estar cadastrados no Retaguarda com os respectivos códigos de barras;\n- códigos repetidos são desconsiderados durante a importação.\nA importação adiciona os produtos à seleção do grupo.\nPara concluir o cadastro do Grupo de Cotação, é necessário informar o nome do grupo e possuir pelo menos um produto e um fornecedor."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes",
+  "pergunta": "Como funciona «Incluir Fornecedores» em «Grupos de Cotação: Cadastro e Gestão de Produtos e Fornecedores para Cotações Recorrentes»?",
+  "resposta": "Clique em Incluir Fornecedores.\nÉ possível pesquisar fornecedores por:\n- Nome;\n- CNPJ;\n- Cidade."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Nova Cotação: Processo de Solicitação de Preços para Fornecedores",
+  "pergunta": "O que é «Nova Cotação: Processo de Solicitação de Preços para Fornecedores» e como funciona?",
+  "resposta": "A opção Nova Co tação permite criar uma cotação para solicitar preços aos fornecedores.\nO processo é dividido em três etapas, que orientam desde a escolha dos produtos até a finalização da cotação:\n1. Selecionar os produtos que serão cotados;\n2. Selecionar os fornecedores e definir quais produtos cada um deverá cotar;\n3. Definir as empresas/filiais e finalizar a cotação.\nA opção + Nova Cotação, disponível em Cotações, direciona para esta mesma funcionalidade."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Nova Cotação: Processo de Solicitação de Preços para Fornecedores",
+  "pergunta": "Como funciona «Etapa 1: Selecionar Produtos» em «Nova Cotação: Processo de Solicitação de Preços para Fornecedores»?",
+  "resposta": "Nesta etapa são definidos os produtos que farão parte da cotação.\nOs produtos podem ser selecionados de duas maneiras."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Nova Cotação: Processo de Solicitação de Preços para Fornecedores",
+  "pergunta": "Como funciona «Utilizar Grupo de Cotação» em «Nova Cotação: Processo de Solicitação de Preços para Fornecedores»?",
+  "resposta": "O uso de um Grupo de Cotação é opcional. Ao selecionar um grupo, os produtos, fornecedores e vínculos cadastrados serão carregados automaticamente e poderão ser alterados antes de continuar."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Nova Cotação: Processo de Solicitação de Preços para Fornecedores",
+  "pergunta": "Como funciona «Selecionar manualmente» em «Nova Cotação: Processo de Solicitação de Preços para Fornecedores»?",
+  "resposta": "Clique em Incluir Produtos, selecione uma categoria e escolha os produtos que deseja cotar.\nÉ possível pesquisar por:\n- Nome;\n- Código;\n- Referência.\nDepois de selecionados, são apresentadas informações como código, nome, categoria e data da última cotação.\nApós finalizar, clique em Próximo : Selecionar Fornecedores."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Nova Cotação: Processo de Solicitação de Preços para Fornecedores",
+  "pergunta": "Como funciona «Etapa 2: Selecionar e Vincular Fornecedores» em «Nova Cotação: Processo de Solicitação de Preços para Fornecedores»?",
+  "resposta": "Nesta etapa são selecionados os fornecedores que participarão da cotação e definidos os produtos que cada um deverá cotar.\nClique em Incluir Fornecedores e escolha os fornecedores que participarão.\nA busca pode ser realizada por:\n- Nome;\n- CNPJ;\n- Cidade."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Nova Cotação: Processo de Solicitação de Preços para Fornecedores",
+  "pergunta": "Como funciona «Vincular Produtos aos Fornecedores» em «Nova Cotação: Processo de Solicitação de Preços para Fornecedores»?",
+  "resposta": "Após selecionar os fornecedores, defina quais produtos cada um deverá cotar.\nIsso permite, por exemplo, enviar certos produtos a um Fornecedor e outros a Fornecedores diferentes. Portanto, não é necessário vincular todos os produtos a todos os Fornecedores."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Nova Cotação: Processo de Solicitação de Preços para Fornecedores",
+  "pergunta": "Como funciona «Limpar Vínculos» em «Nova Cotação: Processo de Solicitação de Preços para Fornecedores»?",
+  "resposta": "Remove os vínculos realizados, permitindo refazer a seleção."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Nova Cotação: Processo de Solicitação de Preços para Fornecedores",
+  "pergunta": "Como funciona «Etapa 3: Definir Empresas/Filiais e Finalizar a Cotação» em «Nova Cotação: Processo de Solicitação de Preços para Fornecedores»?",
+  "resposta": "Nesta etapa são definidas as empresas ou filiais que participarão da cotação e realizada a finalização do processo."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Cotações: Consulta, Detalhes e Comparação de Fornecedores",
+  "pergunta": "O que é «Cotações: Consulta, Detalhes e Comparação de Fornecedores» e como funciona?",
+  "resposta": "A tela Cotações permite consultar e acompanhar as solicitações já criadas."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Cotações: Consulta, Detalhes e Comparação de Fornecedores",
+  "pergunta": "Como funciona «Consulta» em «Cotações: Consulta, Detalhes e Comparação de Fornecedores»?",
+  "resposta": "Busca: Permite pesquisar por código ou fornecedor.\nStatus: Filtra as cotações pelo status.\nPeríodo: Define o intervalo de datas.\nOcultar vencidas: Oculta da listagem as cotações consideradas vencidas.\nCada cotação apresenta código, data de criação, status, quantidade de produtos e quantidade de respostas."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Cotações: Consulta, Detalhes e Comparação de Fornecedores",
+  "pergunta": "Como funciona «Detalhes da Cotação» em «Cotações: Consulta, Detalhes e Comparação de Fornecedores»?",
+  "resposta": "Clique em Ver Detalhes para consultar os produtos e acompanhar os fornecedores.\nSão apresentadas informações como:\n- Código da cotação: Código utilizado para identificar a cotação no sistema.\n- Data e hora: Data e horário em que a cotação foi criada.\n- Status: Situação atual da cotação.\n- Produtos: Produtos incluídos na cotação.\n- Categoria: Categoria à qual o produto pertence.\n- Código do produto: Código utilizado para identificar o produto no sistema.\n- Fornecedores: Fornecedores vinculados à cotação.\n- Situação de cada fornecedor: Indica o andamento da participação de cada fornecedor."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Cotações: Consulta, Detalhes e Comparação de Fornecedores",
+  "pergunta": "Como funciona «Preencher Manualmente» em «Cotações: Consulta, Detalhes e Comparação de Fornecedores»?",
+  "resposta": "A opção Preencher Manualmente permite registrar os preços informados pelo fornecedor sem que ele precise responder diretamente pela solicitação."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Cotações: Consulta, Detalhes e Comparação de Fornecedores",
+  "pergunta": "Como funciona «Preencher Cotação» em «Cotações: Consulta, Detalhes e Comparação de Fornecedores»?",
+  "resposta": "Após informar os preços dos produtos na resposta do fornecedor, também podem ser preenchidas informações comerciais relacionadas à cotação.\n- Pedido Mínimo: Informa o valor mínimo definido pelo fornecedor\n- Data de Vencimento: Data limite de validade dos preços apresentados pelo fornecedor\n- Observações Gerais: Permite registrar informações adicionais, como pagamentos, prazos, etc\nCaso o fornecedor não possua um produto, o item pode ser desmarcado.\nApós concluir o preenchimento dos preços e das informações comerciais, clique em Salvar Cotação.\nApós preencher os dados manualmente e salvar, você será redirecionado para a página de detalhes da cotação, onde poderá realizar a comparação."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Cotações: Consulta, Detalhes e Comparação de Fornecedores",
+  "pergunta": "Como funciona «Exportar Planilha» em «Cotações: Consulta, Detalhes e Comparação de Fornecedores»?",
+  "resposta": "Gera um arquivo com os produtos para preenchimento dos preços."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Cotações: Consulta, Detalhes e Comparação de Fornecedores",
+  "pergunta": "Como funciona «Layout da planilha» em «Cotações: Consulta, Detalhes e Comparação de Fornecedores»?",
+  "resposta": "- 7891149103041: Produto: BRAHMA PILSEN GARRAFA 1 UNIDADE\nApós o preenchimento, utilize Importar Planilha.\nRecomenda-se não alterar os campos de identificação dos produtos."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Cotações: Consulta, Detalhes e Comparação de Fornecedores",
+  "pergunta": "Como funciona «Buscar Preços no Site» em «Cotações: Consulta, Detalhes e Comparação de Fornecedores»?",
+  "resposta": "Quando disponível para o fornecedor, a opção permite procurar os produtos no site do próprio fornecedor.\nDepois da busca, utilize Validar preços do site.\nQuando um produto é encontrado, o sistema apresenta o nome localizado e o preço encontrado.\nOs valores devem ser conferidos antes de salvar."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Sugerir Cotação",
+  "pergunta": "O que é «Sugerir Cotação» e como funciona?",
+  "resposta": "A opção Sugerir Cotação auxilia na criação de uma cotação utilizando movimentação, estoque e período de cobertura.\nAntes da seleção dos produtos, são definidos os critérios que serão utilizados para o cálculo da sugestão.\nFluxo:\nConfigurações > Produtos > Fornecedores > Filiais e Finalização"
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Sugerir Cotação",
+  "pergunta": "Como funciona «Dias de Cobertura» em «Sugerir Cotação»?",
+  "resposta": "Define para quantos dias será calculada a necessidade.\nExemplo: para possuir quantidade suficiente para os próximos 15 dias, informe 15."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Sugerir Cotação",
+  "pergunta": "Como funciona «Período completo» em «Sugerir Cotação»?",
+  "resposta": "Divide a quantidade vendida pelos dias entre a primeira e a última venda e também considera dias sem venda."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Sugerir Cotação",
+  "pergunta": "Como funciona «Dias configurados» em «Sugerir Cotação»?",
+  "resposta": "Divide pela quantidade de dias de movimentação configurada."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Sugerir Cotação",
+  "pergunta": "Como funciona «Apenas dias com venda» em «Sugerir Cotação»?",
+  "resposta": "Considera somente os dias em que houve saída."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Sugerir Cotação",
+  "pergunta": "Como funciona «Cálculo da Sugestão» em «Sugerir Cotação»?",
+  "resposta": "A fórmula apresentada pelo sistema é:\nSugestão de compra = (VMD × Dias de Cobertura) Saldo"
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Sugerir Cotação",
+  "pergunta": "Como funciona «Desativado» em «Sugerir Cotação»?",
+  "resposta": "Envia os produtos sem informar as quantidades sugeridas."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Sugerir Cotação",
+  "pergunta": "Como funciona «Ativado» em «Sugerir Cotação»?",
+  "resposta": "Inclui as quantidades sugeridas na solicitação enviada ao fornecedor."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores",
+  "pergunta": "Como gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores?",
+  "resposta": "A funcionalidade Gerar Pedido permite identificar necessidades de compra e gerar um Pedido de Compra a partir das informações disponíveis no sistema, como movimentação dos produtos, saldo em estoque, período de cobertura e histórico de compras.\nO processo é organizado nas seguintes etapas:\nConfigurações do Pedido > Produtos > Fornecedores > Resumo dos Pedidos\nPrimeiro, são definidos os parâmetros que serão utilizados no cálculo da necessidade de compra. Em seguida, são selecionados os produtos e suas respectivas quantidades. Depois, são definidos os fornecedores que serão utilizados na geração do pedido. Por fim, o sistema apresenta o resumo dos pedidos antes da finalização."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores",
+  "pergunta": "Como configurar «Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores»?",
+  "resposta": "Antes da seleção dos produtos, são definidos os parâmetros que serão utilizados para auxiliar no cálculo da necessidade de compra."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores",
+  "pergunta": "Como funciona «Dias de Movimentação» em «Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores»?",
+  "resposta": "Define o período de movimentação que será considerado para análise dos produtos."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores",
+  "pergunta": "Como funciona «Dias de Cobertura» em «Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores»?",
+  "resposta": "Define o período para o qual se deseja manter quantidade disponível do produto.\nPor exemplo, ao informar 30 dias de cobertura, a análise considerará a necessidade de produto para atender ao período configurado."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores",
+  "pergunta": "Como funciona «Cálculo VMD» em «Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores»?",
+  "resposta": "Define a forma utilizada para calcular a Venda Média Diária (VMD).\nA VMD é utilizada como uma das informações para determinar a quantidade sugerida para compra."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores",
+  "pergunta": "Como funciona «Categorias» em «Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores»?",
+  "resposta": "Permite selecionar quais categorias de produtos serão apresentadas durante a geração do pedido."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores",
+  "pergunta": "Como funciona «Cálculo da Sugestão» em «Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores»?",
+  "resposta": "A sugestão apresentada pelo sistema utiliza a seguinte relação:\nSugestão = (VMD × Dias de Cobertura) Saldo\nA quantidade apresentada em Sug. funciona como referência para auxiliar o usuário na definição da quantidade que será efetivamente comprada."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores",
+  "pergunta": "Como funciona «Produtos» em «Gerar Pedido: Cálculo de Necessidades de Compra e Configurações de Fornecedores»?",
+  "resposta": "Após selecionar a empresa, o sistema apresenta os produtos disponíveis para composição do pedido.\nNesta etapa, a tela possui duas formas principais de visualização:"
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores",
+  "pergunta": "Como funciona a integração «Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores» com o webPosto?",
+  "resposta": "A integração Ipiranga/AmPm permite configurar a conexão com a API Blink para consultar preços disponibilizados pela AmPm.\nPara utilizar a integração, informe as credenciais do Portal Ipiranga, selecione os fornecedores correspondentes e autentique a conexão."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores",
+  "pergunta": "Como funciona «Credenciais do Portal Ipiranga» em «Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores»?",
+  "resposta": "Informe os dados nos campos:\n- Usuário do Portal;\n- Senha do Portal.\nDepois de preencher os campos, clique em Salvar Configuração."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores",
+  "pergunta": "Como funciona «Fornecedores Ipiranga» em «Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores»?",
+  "resposta": "Selecione os fornecedores cadastrados no sistema que correspondem à Ipiranga/AmPm.\nÉ possível pesquisar os fornecedores por nome ou CNPJ. Marque na lista os fornecedores que deverão utilizar a integração e clique em Salvar Configuração.\nQuando um fornecedor selecionado participar de uma cotação, o sistema disponibilizará a opção Buscar preços AmPm."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores",
+  "pergunta": "Como funciona «Autenticação Blink API» em «Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores»?",
+  "resposta": "A integração precisa ser autenticada para realizar a comunicação com a API."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores",
+  "pergunta": "Como funciona «Conectar Automaticamente» em «Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores»?",
+  "resposta": "Para realizar a conexão automática:\n1. Preencha o usuário e a senha do Portal Ipiranga.\n2. Clique em Salvar Configuração.\n3. Clique em Conectar Automaticamente.\nO sistema acessa o Portal Ipiranga utilizando as credenciais salvas, seleciona a empresa principal e gera automaticamente o token JWT necessário para a integração.\nO token JWT gerado possui validade de 24 horas."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores",
+  "pergunta": "Como funciona «Conectar manualmente com token» em «Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores»?",
+  "resposta": "Para realizar a conexão manual:\n1. Acesse redeipiranga.com.br e faça login.\n2. Selecione a empresa principal configurada anteriormente.\n3. Acesse Pedidos > AmPm > Suprimentos.\n4. Clique em Acessar AmPm Suprimentos.\n5. Na URL apresentada, copie o token no formato XXXX-XXXX-XXXX-XXXX.\n6. Cole o token no campo da integração.\n7. Clique em Conectar.\nUtilize a conexão manual com token somente se a conexão automática falhar."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores",
+  "pergunta": "Como funciona «Testar Conexão» em «Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores»?",
+  "resposta": "Após salvar a configuração e autenticar a integração, clique em Testar Conexão para verificar a comunicação configurada."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores",
+  "pergunta": "Qual é o passo a passo de «Integração Ipiranga / AmPm: Consulta de Preços via API Blink e Configuração de Fornecedores»?",
+  "resposta": "Para utilizar a integração:\n1. Selecione o fornecedor do Retaguarda correspondente à Ipiranga/AmPm na área Fornecedores Ipiranga.\n2. Inclua o fornecedor selecionado em uma cotação.\n3. Na cotação, utilize a opção Buscar preços AmPm.\n4. O sistema buscará os preços disponibilizados pela AmPm por meio da integração e preencherá os valores retornados na cotação.\nAnalise os valores retornados pela integração antes de utilizá-los na cotação."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Configurações do WP Cotação: Inclusão de Produtos de Uso e Consumo nas Funcionalidades",
+  "pergunta": "O que é «Configurações do WP Cotação: Inclusão de Produtos de Uso e Consumo nas Funcionalidades» e como funciona?",
+  "resposta": "A funcionalidade Configurações permite definir quais tipos de produto serão considerados nas funcionalidades do WP Cotação."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Configurações do WP Cotação: Inclusão de Produtos de Uso e Consumo nas Funcionalidades",
+  "pergunta": "Como funciona «Tipos de Produto» em «Configurações do WP Cotação: Inclusão de Produtos de Uso e Consumo nas Funcionalidades»?",
+  "resposta": "A área Tipos de Produto permite incluir os produtos classificados como Uso e Consumo nas funcionalidades relacionadas."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Configurações do WP Cotação: Inclusão de Produtos de Uso e Consumo nas Funcionalidades",
+  "pergunta": "Como incluir produtos de Uso e Consumo?",
+  "resposta": "1. Acesse Configurações.\n2. Na área Tipos de Produto, ative a opção Incluir produtos de Uso e Consumo (tipo U).\n3. Clique em Salvar Configurações.\nApós salvar, os produtos classificados como tipo U passam a ser incluídos nas áreas Gerar Pedido, Sugerir Cotação, Nova Cotação e Produtos."
+ },
+ {
+  "modulo": "WP cotações",
+  "assunto": "",
+  "pagina": "Configurações do WP Cotação: Inclusão de Produtos de Uso e Consumo nas Funcionalidades",
+  "pergunta": "Quando utilizar?",
+  "resposta": "Ative essa configuração quando for necessário incluir produtos de Uso e Consumo nos processos de cotação e compra.\nAntes de ativar a configuração, verifique se os produtos estão corretamente classificados como tipo U."
+ }
+]

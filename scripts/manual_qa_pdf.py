@@ -6,6 +6,7 @@ Uso:
     (GET /wiki/rest/api/content?spaceKey=webPosto&type=page&limit=100&start=N&expand=body.view,ancestors)
   Saída: guia/manual-perguntas-respostas-webposto.pdf (arquivo único)
          guia/manual-por-modulo/NN-modulo.pdf (um arquivo por módulo)
+  Com --texto: base-ia/*.json, *.csv e *.md (texto puro, para importar em bases de conhecimento de IA)
 
 Cada página vira uma pergunta principal (a partir do título) e perguntas extras a partir das seções
 (Visão geral, Filtros, Colunas, Passo a passo...). Notas de atualização e seções internas são ignoradas.
@@ -510,12 +511,74 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+# ---------------------------------------------------------------- exportação para importar em bases de IA
+
+def answer_text(ans):
+    lines, n_ol = [], {}
+    for st, m in ans:
+        t = plain(m).strip()
+        if isinstance(st, tuple):
+            kind, depth = st
+            if kind == "ol":
+                n_ol[depth] = n_ol.get(depth, 0) + 1
+                lines.append("  " * depth + f"{n_ol[depth]}. {t}")
+            else:
+                lines.append("  " * depth + f"- {t}")
+        else:
+            n_ol = {}
+            if st == "more":
+                continue
+            lines.append(t)
+    return "\n".join(lines).strip()
+
+
+def export_text(mods, folder):
+    """Gera JSON, CSV e Markdown (texto puro) com todas as perguntas, no total e por módulo."""
+    import csv
+    os.makedirs(folder, exist_ok=True)
+
+    def rows(ms):
+        out = []
+        for mod, items in ms:
+            for sec, p, qas in items:
+                for q, ans in qas:
+                    out.append({"modulo": mod, "assunto": sec or "", "pagina": clean(p["title"]),
+                                "pergunta": q, "resposta": answer_text(ans)})
+        return out
+
+    def write(ms, base, title):
+        rs = rows(ms)
+        with open(f"{base}.json", "w", encoding="utf-8") as f:
+            json.dump(rs, f, ensure_ascii=False, indent=1)
+        with open(f"{base}.csv", "w", encoding="utf-8-sig", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(rs[0]), delimiter=";")
+            w.writeheader(); w.writerows(rs)
+        with open(f"{base}.md", "w", encoding="utf-8") as f:
+            f.write(f"# {title}\n\n")
+            cur = (None, None)
+            for r in rs:
+                if (r["modulo"], r["assunto"]) != cur:
+                    cur = (r["modulo"], r["assunto"])
+                    f.write(f"\n## {r['modulo']}" + (f" > {r['assunto']}" if r["assunto"] else "") + "\n\n")
+                f.write(f"### {r['pergunta']}\n\n{r['resposta']}\n\n")
+        return len(rs)
+
+    n = write(mods, f"{folder}/webposto-perguntas-respostas", "webPosto - Perguntas e Respostas")
+    print(f"{folder}: {n} perguntas (arquivo completo)")
+    for mod, items in mods:
+        k = write([(mod, items)], f"{folder}/{slug(mod)}", f"webPosto - {mod} - Perguntas e Respostas")
+        print(f"  {slug(mod)}: {k}")
+
+
 MIN_QUESTIONS = 40   # módulos menores que isso vão juntos em "Outros módulos"
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    if len(sys.argv) < 2:
         sys.exit(__doc__)
     mods = collect(sys.argv[1])
+    if "--texto" in sys.argv:
+        export_text(mods, f"{ROOT}/base-ia")
+        sys.exit()
     # 1) arquivo único
     n = render(mods, OUT, "Retaguarda, PDV, Pay, BI, Mobile e demais módulos",
                "Manual de Perguntas e Respostas webPosto")

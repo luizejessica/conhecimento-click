@@ -1,0 +1,191 @@
+[
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota",
+  "pergunta": "O que é «WP Frota» e como funciona?",
+  "resposta": "Acesse o webFrota\n- WP Frota.\n- Acesso do cliente (WP Frota)\n- WP Frota: Menus\n- Ordem de Abastecimento (WP Frota e WP PostoAbastece)"
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota.",
+  "pergunta": "O que é «WP Frota» e como funciona?",
+  "resposta": "O webFrota é uma ferramenta de otimização da rotina de trabalho, de comunicação ágil e eficaz entre o posto e o cliente final. Traz facilidade de acesso a relatórios, boletos, notas e etc. Além de cadastro de veículos e motoristas da frota.\nAtenção! Para utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota.",
+  "pergunta": "Como funciona «Liberação Comercial» em «WP Frota»?",
+  "resposta": "Para utilizar o webFrota é necessário realizar a liberação feita pelo setor comercial."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota.",
+  "pergunta": "Como funciona «Liberação de acesso» em «WP Frota»?",
+  "resposta": "Com a filial liberada para utilizar o módulo webFrota, o próximo passo é o posto liberar os clientes que podem usufruir do recurso. No webPosto, basta acessar o menu Cadastro > Clientes, buscar o cliente e selecionar a opção Usa Frota."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "WP Frota.",
+  "pagina": "Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota",
+  "pergunta": "O que é «Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota» e como funciona?",
+  "resposta": "Módulo: webFrota > Relatório > Histórico Consumo | Configuração: Retaguarda > Administração > Rede > Financeiro | Referências: QP-39516 - Getting issue details... STATUS (coluna Anexos) e QP-39552 - Getting issue details... STATUS (parâmetro da rede)"
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "WP Frota.",
+  "pagina": "Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota",
+  "pergunta": "O que é «Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota»?",
+  "resposta": "Objetivo: permitir que o cliente da frota baixe, pelo webFrota, os anexos da venda registrados no PAY no momento do abastecimento — fotos (ex.: placa do veículo) e assinaturas da promissória — a partir da nova coluna Anexos do relatório Histórico Consumo.\nQuando utilizar: quando o dono da frota precisa confirmar se o veículo abastecido realmente pertence à empresa ou conferir a assinatura do motorista na venda a prazo. Antes, essas imagens só ficavam disponíveis no Retaguarda do posto."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "WP Frota.",
+  "pagina": "Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota",
+  "pergunta": "Quais são os benefícios de «Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota»?",
+  "resposta": "- O cliente da frota confere sozinho a foto e a assinatura de cada abastecimento, sem precisar pedir ao posto.\n- Mais segurança contra abastecimentos indevidos em veículos que não são da frota.\n- Download organizado: os anexos de cada venda são salvos numa pasta própria, com data e hora.\n- O posto decide, por rede, se libera ou não essa informação no webFrota."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "WP Frota.",
+  "pagina": "Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota",
+  "pergunta": "Quais são os pré-requisitos de «Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota»?",
+  "resposta": "- Parâmetro Permitir exibição de anexos da venda no webFrota marcado no Retaguarda (Administração > Rede > Financeiro).\n- Vendas com anexos gravados pelo PAY: fotos (tipo 60) e/ou assinaturas (tipo 47). Outros tipos de arquivo não são exibidos.\n- Acesso do cliente ao webFrota.\n- Navegador: Chrome ou Edge (salva direto na pasta escolhida) ou Firefox (baixa um arquivo.zip)."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "WP Frota.",
+  "pagina": "Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota",
+  "pergunta": "Como acessar «Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota»?",
+  "resposta": "Menu no sistema: webFrota > Relatório > Histórico Consumo > coluna Anexos\nConfiguração (posto): Retaguarda > Administração > Rede > Financeiro > Permitir exibição de anexos da venda no webFrota\nLink de acesso: portal do webFrota (o mesmo usado pelo cliente para consultar o histórico de consumo).\nPerfil necessário: usuário do webFrota com acesso ao menu Relatório > Histórico Consumo. A liberação do parâmetro é feita no Retaguarda pelo posto.\nPrint da tela:\nObservação: a QP cita o relatório “Notas Emitidas”, mas a implementação foi feita em Relatório > Histórico Consumo, porque as fotos e assinaturas ficam ligadas à venda (títulos a receber), e não às notas de saída."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "WP Frota.",
+  "pagina": "Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota",
+  "pergunta": "Qual é o resumo rápido para usar «Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota»?",
+  "resposta": "Fluxo resumido:\n[Relatório > Histórico Consumo] > [Filtrar período/cliente] > [Clicar no ícone da coluna Anexos] > [Escolher a pasta e permitir] > [Anexos salvos]\n- 1: Ação: Acesse Relatório > Histórico Consumo e filtre o período.; Resultado esperado: A lista de vendas mostra a coluna Anexos, antes de Ações.\n- 2: Ação: Clique no ícone de download da venda desejada (“Baixar anexos”).; Resultado esperado: Chrome/Edge: abre o seletor de pasta. Firefox: baixa um.zip.\n- 3: Ação: Escolha a pasta, clique em Selecionar pasta e em Permitir.; Resultado esperado: Aviso “Anexos salvos com sucesso.” e pasta Arquivos dd-mm-aa_hh-mm-ss criada com as imagens."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "WP Frota.",
+  "pagina": "Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota",
+  "pergunta": "Como funciona «Liberar o parâmetro no Retaguarda (posto)» em «Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota»?",
+  "resposta": "1. No Retaguarda, acesse Administração > Rede > Financeiro.\n2. Marque Permitir exibição de anexos da venda no webFrota e salve.\n3. O cliente deve fechar e abrir de novo o Histórico Consumo (ou recarregar a página) para a coluna aparecer."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "WP Frota.",
+  "pagina": "Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota",
+  "pergunta": "Como funciona «Consultar as vendas no Histórico Consumo» em «Histórico de Consumo - Coluna Anexos (fotos e assinaturas do PAY) no webFrota»?",
+  "resposta": "1. No webFrota, acesse Relatório > Histórico Consumo.\n2. Clique no filtro (funil), informe o Cliente e o Período de Data e clique em Filtrar.\n3. A coluna Anexos aparece entre Posto e Ações.\nPrint da tela:"
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "Acesso do cliente (WP Frota)",
+  "pergunta": "O que é «Acesso do cliente (WP Frota)» e como funciona?",
+  "resposta": "Após a liberação do cliente final para utilizar o webFrota, basta ele efetuar o cadastro e o primeiro acesso. Para se cadastrar o cliente precisa acessar o sistema do webFrota, através do link, clicar em [Criar conta] e preencher com as informações solicitadas.\nAo informar o CPF/CNPJ, automaticamente o sistema já irá trazer a Rede que aquele cliente está cadastrado. Nos campos “Usuário” e “Senha” é onde o cliente irá preencher com suas informações de login, para acessos futuros.\nNo primeiro acesso, o sistema disponibiliza um breve tutorial de 10 passos, mostrando algumas particularidades do sistema. No lado esquerdo da tela estão os menus e ao centro a dashboard, com algumas informações cadastradas."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota: Menus",
+  "pergunta": "O que é «WP Frota: Menus» e como funciona?",
+  "resposta": "Atenção! Para utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota: Menus",
+  "pergunta": "Como funciona «Home» em «WP Frota: Menus»?",
+  "resposta": "Acesso a tela principal e dashboard do sistema, o histórico de consumo facilita a visualização das Vendas ou Litragem por período, de acordo com o filtro que desejar."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota: Menus",
+  "pergunta": "Como funciona «Veículos» em «WP Frota: Menus»?",
+  "resposta": "Aqui o cliente pode cadastrar os veículos de sua frota, limitar o valor e litragem que os veículos podem abastecer e definir dias da semana para abastecimento bem como centro de custo de cada veículo."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota: Menus",
+  "pergunta": "Como funciona «Motoristas» em «WP Frota: Menus»?",
+  "resposta": "Neste menu o cliente irá cadastrar os motoristas, definir senha de cada um e se possível vincular veículos a cada um deles, ou deixar em aberto para vincular no momento da baixa."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota: Menus",
+  "pergunta": "Como funciona «Centro de Custo» em «WP Frota: Menus»?",
+  "resposta": "O cliente pode cadastrar quantos centros de custo desejar e vincular aos veículos, a ser utilizado para organizar o faturamento quando necessário por centro de custo."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota: Menus",
+  "pergunta": "Como funciona «Usuários» em «WP Frota: Menus»?",
+  "resposta": "O cliente pode editar suas preferências de usuário e cadastrar novos usuários.\nO primeiro usuário criado possui acesso total à lista de permissões, exibida em formato de múltipla seleção, permitindo que ele configure suas próprias permissões e defina quais estarão disponíveis para os demais usuários do portal."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota: Menus",
+  "pergunta": "Como funciona «Ordem de Abastecimento» em «WP Frota: Menus»?",
+  "resposta": "Na opção Ordem de Abastecimento é possível criar ordens para serem utilizadas pelos motoristas vinculados a Rede no app webPosto Abastece."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "WP Frota: Menus",
+  "pergunta": "Como funciona «Relatórios» em «WP Frota: Menus»?",
+  "resposta": "1. Histórico de consumo: o cliente poderá visualizar o consumo dos veículos de sua frota, podendo classificar por centro de custo, veículos, motoristas, etc.\n2. Duplicatas: o cliente tem acesso a todas as duplicatas lançadas para o sistema, podendo efetuar o pagamento, caso já tenha sido emitido boleto.\n3. Notas emitidas: o cliente pode visualizar todas NFCe's lançadas em seu nome, podendo imprimir ou gerar o XML da mesma.\n4. Auditoria: possibilitam verificar todas as operações de cada usuário do sistema deste cliente."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "Ordem de Abastecimento (WP Frota e WP PostoAbastece)",
+  "pergunta": "O que é «Ordem de Abastecimento (WP Frota e WP PostoAbastece)» e como funciona?",
+  "resposta": "Para utilizar a validação da Ordem de Abastecimento utilizando o app webPosto Abastece de forma obrigatória são necessárias algumas configurações no Retaguarda."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "Ordem de Abastecimento (WP Frota e WP PostoAbastece)",
+  "pergunta": "Como funciona «Cadastro de Cliente» em «Ordem de Abastecimento (WP Frota e WP PostoAbastece)»?",
+  "resposta": "Será necessário marcar as opções Exige Ordem Abastecimento e Exige QR Code."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "Ordem de Abastecimento (WP Frota e WP PostoAbastece)",
+  "pergunta": "Como funciona «Vincular o APP webPostoAbastece ao cadastro de Motorista» em «Ordem de Abastecimento (WP Frota e WP PostoAbastece)»?",
+  "resposta": "No app clique na opção Vincular e faça a leitura do QR do webFrota."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "Ordem de Abastecimento (WP Frota e WP PostoAbastece)",
+  "pergunta": "Como funciona «Utilizando a Ordem de Abastecimento sem o APP» em «Ordem de Abastecimento (WP Frota e WP PostoAbastece)»?",
+  "resposta": "No webFrota ao criar a ordem de abastecimento marque a opção Permite Validação sem App.\nA opção de “Tanque Cheio” só irá aparecer caso a capacidade do tanque no cadastro de Veículo do webFrota estiver configurada.\nNo cadastro de cliente não é necessário marcar nenhuma opção de Identificação na aba Frota.\nNo webPosto PDV ao identificar o Motorista e a placa, e Fechar a Venda, selecione a opção Carteira Digital e webPostoAbastece, e irá abrir a lista de Ordens de abastecimento disponíveis."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "Ordem de Abastecimento (WP Frota e WP PostoAbastece)",
+  "pergunta": "Como funciona «Flag \"Exige Ordem WebFrota\" — Cadastro de Cliente» em «Ordem de Abastecimento (WP Frota e WP PostoAbastece)»?",
+  "resposta": "No cadastro de Cliente, aba Frota, existe o campo Exige Ordem WebFrota. Quando essa flag está marcada, o PDV passa a validar se o número informado no campo Ordem de Abastecimento — na tela de Dados da Venda — existe e está disponível no WebFrota (ordem interna, sem uso do aplicativo)."
+ },
+ {
+  "modulo": "WP Frota",
+  "assunto": "",
+  "pagina": "Ordem de Abastecimento (WP Frota e WP PostoAbastece)",
+  "pergunta": "Como funciona «Consulta de Ordens de Abastecimento no PDV» em «Ordem de Abastecimento (WP Frota e WP PostoAbastece)»?",
+  "resposta": "Na tela de Dados da Venda, há um botão ao lado do campo Ordem de Abastecimento que permite consultar as ordens disponíveis. Ao acioná-lo, o sistema exibe um grid com as ordens filtradas pela combinação de Cliente + Motorista + Produto selecionados.\nO botão é exibido somente quando todas as condições abaixo são atendidas:\n- Cliente informado\n- Motorista informado\n- Placa informada\n- Cliente configurado com \"Utiliza frota\"\nValidação da Ordem Selecionada\nAo selecionar uma ordem no grid, o PDV executa as mesmas validações aplicadas às ordens de abastecimento. Se já houver itens na venda, o sistema verifica se os produtos da venda constam na ordem selecionada. Caso algum produto não seja permitido pela ordem, o PDV bloqueia a operação conforme a regra vigente.\nIntegração com o Banco Local do PDV\nA funcionalidade consome a validação configurada no cadastro de Cliente ( Frota > Exige Ordem WebFrota), integrando essa regra ao banco local do PDV. Com a flag ativa, ao sair do campo de ordem ou navegar para outro campo/botão da tela, o PDV verifica automaticamente se o número digitado corresponde a uma ordem válida e ainda disponível no WebFrota."
+ }
+]

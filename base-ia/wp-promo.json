@@ -1,0 +1,100 @@
+[
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "WP Promo",
+  "pergunta": "O que é «WP Promo» e como funciona?",
+  "resposta": "Acesse o webPostoPromo\n- Configurações (WP Promo)\n- Promoções (WP Promo)\n- Campanhas (WP Promo)"
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Configurações (WP Promo)",
+  "pergunta": "O que é «Configurações (WP Promo)» e como funciona?",
+  "resposta": "Atenção! Para utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração.\nhttps://qualityautomacao.com.br/webpostopromo/"
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Configurações (WP Promo)",
+  "pergunta": "Como funciona «Liberação no Retaguarda» em «Configurações (WP Promo)»?",
+  "resposta": "O Acesso (Login e Senha) utilizado é o acesso do Usuário do Retaguarda vinculado ao Perfil liberado em Permissões do Retaguarda."
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Configurações (WP Promo)",
+  "pergunta": "Como configurar «Configurações (WP Promo)»?",
+  "resposta": "Marcar a chave PDV-Utiliza campanha de CashBack para aparecer o QR ao final da venda."
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Configurações (WP Promo)",
+  "pergunta": "Como acessar «Configurações (WP Promo)»?",
+  "resposta": "Para fazer o login basta preencher o mesmo Usuário e Senha do Retaguarda. No Primeiro acesso será solicitada a liberação do dispositivo.\nPara liberar vá em Administração > Dispositivos no Retaguarda, encontre o dispositivo, clique com o botão direito do mouse e após em Liberar.\nAo fazer login o usuário irá visualizar a tela inicial abaixo contém um painel em Home, com os itens descritos em seguida.\nTotal de Cashback: total de Cashback que foi distribuído.\nCashback Resgatado: total resgatado pelos clientes.\nCashback Aberto: total que está disponível nas carteiras dos clientes para resgate.\nBônus Distribuído: cashback inicial disponível para os clientes."
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Configurações (WP Promo)",
+  "pergunta": "Como funciona «QR Codes» em «Configurações (WP Promo)»?",
+  "resposta": "Há dois QR Codes que podem ser impressos e disponibilizados na pista: um para os usuários realizarem o download do aplicativo webPosto Abastece, e outro para poderem vincular o app a Rede."
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Promoções (WP Promo)",
+  "pergunta": "O que é «Promoções (WP Promo)» e como funciona?",
+  "resposta": "No webPosto Promo é possível ter várias promoções criadas e também ativas, para criar uma nova promoção clique no + no canto superior direito. As promoções ativas irão aparecer no app webPostoAbastece.\nNa primeira etapa em Produto é necessário preencher todas as informações abaixo e selecionar uma imagem.\nObs.:\n- Status: poderá ser criada como Rascunho (sendo assim a Promoção não aparecerá no webPosto Abastece), ou como Ativo;\n- Grupo de Produto: selecione o Grupo de Produto;\n- Produto: selecione o Produto (apenas um por promoção);\n- Qtd Condicional Para Ganhar Desconto: o mínimo necessário para ganhar Desconto;\n- Objetivo Venda Quantidade: o quanto se deseja vender na Promoção;\n- Filiais: quais filiais irão participar da Promoção.\nNa aba Validade deve-se determinar os Dias da Semana que irá valer a Promoção, e também a Data de Início e de Término. Se desejar também poderá configurar o horário de Início e de Término.\nEm Estoque deve-se determinar o Estoque Promocional (digitar a quantidade desejada) ou utilizar a Quantidade total em estoque, após isso é só clicar no.\nO Próximo passo é determinar o tipo de desconto da promoção, o Valor Promocional (de acordo com o tipo de desconto), as formas de pagamento, e caso tenha cartão, os tipos de cartão.\nA última etapa é o Checkout da Promoção, onde se poderá verificar o resumo das informações cadastradas.\nApós Salvar, a Promoção está criada com sucesso!"
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Promoções (WP Promo)",
+  "pergunta": "Como funciona «Cashback» em «Promoções (WP Promo)»?",
+  "resposta": "Beneficiados com Cashback Nesta tela é determinada a quantidade de clientes beneficiados com valor inicial de cashback por usuário. O Sistema irá retornar o valor total há ser desembolsado."
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Promoções (WP Promo)",
+  "pergunta": "Como funciona «Acúmulo Máximo por Usuário» em «Promoções (WP Promo)»?",
+  "resposta": "- Limite de Acúmulo: limite de acúmulo máximo de Cashback no app webPostoAbastece do cliente;\n- Limite quantidade acúmulo Diário: quantas vezes poderá ler o QR Code da Campanha no PDV em um dia;\n- Limite acúmulo máximo por valor/dia: limite de acúmulo máximo de Cashback no app webPostoAbastece do cliente por dia."
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Promoções (WP Promo)",
+  "pergunta": "Como funciona «Bonificação dos Frentistas» em «Promoções (WP Promo)»?",
+  "resposta": "Valor por Cadastro de cliente realizado no Frentista logado no PDV.\nObs.: O Frentista poderá acompanhar o seu saldo de Cashback pelo aplicativo webPosto Abastece"
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Campanhas (WP Promo)",
+  "pergunta": "O que é «Campanhas (WP Promo)» e como funciona?",
+  "resposta": "Atenção! É permitido cadastrar várias campanhas com status ativo por dias da semana desde não tenham conflito entre os dias da semana, ou seja, os dias da semana não podem ser iguais.\nAo cadastrar ou editar uma campanha para o mesmo dia da semana caso esteja com o status ativo, a mensagem de erro é retornada.\nNa primeira tela em Campanha o cliente deverá preencher o Título, Data Final da Campanha, selecionar uma imagem, e adicionar as Regras para a campanha.\nPara adicionar Item a Campanha clique no. Selecione o Grupo de Produto, o Produto, o tipo de desconto (Porcentagem ou Valor por Quantidade de Venda). Após clique em Adicionar.\nApós configurar tudo clique em Salvar."
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Campanhas (WP Promo)",
+  "pergunta": "Como configurar «Campanhas (WP Promo)»?",
+  "resposta": "Para ativar o QR Code ao final da venda, que será lido pelo aplicativo webPosto Abastece, configure a chave \"PDV - Utiliza campanha de Cashback\" com o valor \"SIM\"."
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Campanhas (WP Promo)",
+  "pergunta": "Como funciona «Prêmio» em «Campanhas (WP Promo)»?",
+  "resposta": "Para criar um Prêmio vá em Cashback > Prêmio e clique no botão no canto superior direito. Após isso selecione o Produto, faça upload de uma imagem, selecione o estoque a ser utilizado e qual é o valor de resgate de Cashback deste Prêmio."
+ },
+ {
+  "modulo": "WP Promo",
+  "assunto": "",
+  "pagina": "Campanhas (WP Promo)",
+  "pergunta": "Como funciona «Resgate de Cashback no webPostoPDV» em «Campanhas (WP Promo)»?",
+  "resposta": "Ao finalizar a venda após a tela de impressão de cupom será apresentado o QR Code na tela a ser lido no app webPostoAbastece.\nQUALITYPDV_PAF_3TrRZYvpnu.mp4"
+ }
+]

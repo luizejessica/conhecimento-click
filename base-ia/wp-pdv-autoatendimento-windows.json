@@ -1,0 +1,37 @@
+[
+ {
+  "modulo": "WP PDV AutoAtendimento (Windows)",
+  "assunto": "",
+  "pagina": "WP PDV AutoAtendimento (Windows)",
+  "pergunta": "O que é «WP PDV AutoAtendimento (Windows)» e como funciona?",
+  "resposta": "Este material visa mostrar a configuração do PDV Autoatendimento utilizado no fluxo de pedidos e pagamento antes do consumo, e também no modo Papa Filas. A Instalação do PDV é a mesma do Instalação e Configuração (WP PDV), o que muda são alguns parâmetros (Chaves de Configuração do PDV e configuração das Imagens)."
+ },
+ {
+  "modulo": "WP PDV AutoAtendimento (Windows)",
+  "assunto": "",
+  "pagina": "WP PDV AutoAtendimento (Windows)",
+  "pergunta": "Como funciona «Cadastro de Produtos» em «WP PDV AutoAtendimento (Windows)»?",
+  "resposta": "O campo Posição Touch e o Preço de Venda deverão ser maior do que 0."
+ },
+ {
+  "modulo": "WP PDV AutoAtendimento (Windows)",
+  "assunto": "",
+  "pagina": "WP PDV AutoAtendimento (Windows)",
+  "pergunta": "Como configurar «WP PDV AutoAtendimento (Windows)»?",
+  "resposta": "O PDV será do Tipo Conveniência e será necessário configurar algumas chaves do grupo RESTAURANTE.\nRES-PDV de AutoAtendimento\nPara ativar o AutoAtendimento marque a chave acima como SIM\nRES-Código usuário para Login no sistema de AutoAtendimento\nDeverá ser criado um cadastro de Funcionário e informar a referência em nesta chave\nRES-PDV de AutoAtendimento - Permite adicionar produtos pelo código de barras\nHabilita a busca do produto pelo código de barras."
+ },
+ {
+  "modulo": "WP PDV AutoAtendimento (Windows)",
+  "assunto": "",
+  "pagina": "WP PDV AutoAtendimento (Windows)",
+  "pergunta": "Como funciona «Imagens» em «WP PDV AutoAtendimento (Windows)»?",
+  "resposta": "Em C:\\Quality\\Imagens\\AutoAtendimentoestão as pastas com as Imagens que serão exibidas no PDV Autoatendimento, as pastas são organizadas da seguinte forma:\n- Cabeçalho de Venda (JPG)\n- Grupos (JPG e PNG)\n- Início (JPG)\n- Produtos (JPG e PNG)\nOs Grupos e Imagens deverão ser nomeados com os códigos de referência do Retaguarda com 5 dígitos."
+ },
+ {
+  "modulo": "WP PDV AutoAtendimento (Windows)",
+  "assunto": "",
+  "pagina": "WP PDV AutoAtendimento (Windows)",
+  "pergunta": "Como funciona «Papa Filas» em «WP PDV AutoAtendimento (Windows)»?",
+  "resposta": "Para utilizar o PDV Autoatendimento como um Papa Filas basta marcar a chave abaixo como NÃO."
+ }
+]

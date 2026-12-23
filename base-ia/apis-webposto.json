@@ -1,0 +1,345 @@
+[
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "APIs webPosto",
+  "pergunta": "O que é «APIs webPosto» e como funciona?",
+  "resposta": "- Utilizando API REST\n- Obter Chave de Integração\n- Documentação Swagger\n- API´s Disponíveis\n- Utilizando APIs para integrações específicas\n- Webhooks de Integração\n- API de Integração: Títulos a Pagar Unificados\n- API de Integração: Produtos - Obrigatoriedade do CBS/IBS"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando API REST",
+  "pergunta": "O que é «Utilizando API REST» e como funciona?",
+  "resposta": "Veja antes:\nDocumentação Swagger - webPosto - Confluence (atlassian.net)\nObter Chave de Integração - webPosto - Confluence (atlassian.net)"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando API REST",
+  "pergunta": "O que é «Utilizando API REST»?",
+  "resposta": "API REST, também conhecida como API RESTful, é uma API (Interface de Programação de Aplicações) em conformidade com as restrições do estilo de arquitetura REST, permitindo a interação com serviços web RESTful. REST é a sigla em inglês para \"Representational State Transfer\", que em português significa \"transferência de estado representacional\".\nAPI é um conjunto de definições e protocolos usado no desenvolvimento e na integração de aplicações. Às vezes, APIs são descritas como um contrato entre um provedor e um usuário de informações, estabelecendo o conteúdo exigido pelo consumidor (a chamada) e o conteúdo exigido pelo produtor (a resposta).\nREST não é um protocolo ou padrão, mas sim um conjunto de restrições de arquitetura. Os desenvolvedores de API podem implementar a arquitetura REST de maneiras variadas.\nPense nas APIs como um mediador entre os usuários ou clientes e os recursos ou serviços web que eles querem obter. As APIs também servem para que organizações compartilhem recursos e informações e, ao mesmo tempo, mantenham a segurança, o controle e a obrigatoriedade de autenticação por permitirem determinar quem tem acesso e o que pode ser acessado"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando API REST",
+  "pergunta": "Como funciona «Uma requisição consiste em» em «Utilizando API REST»?",
+  "resposta": "- Um verbo ou método HTTP, que define que tipo de operação o servidor vai realizar;\n- Um header, com o cabeçalho da requisição que passa informações sobre a requisição;\n- Um path (caminho ou rota) para o servidor.\n- Informação no corpo da requisição, sendo esta informação opcional."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando API REST",
+  "pergunta": "Como funciona «Métodos HTTP» em «Utilizando API REST»?",
+  "resposta": "- O método GET (Consulta) é o método mais comum, geralmente é usado para solicitar que um servidor envie um recurso;\n- O método POST (Cadastro) foi projetado para enviar dados de entrada para o servidor. Na prática, é frequentemente usado para suportar formulários HTML;\n- O método PUT (Alteração) edita e atualiza todos os atuais dados do recurso de destino pelos dados passados na requisição;\n- O método Patch (Alteração) aplica modificações parciais em um recurso. Logo, é possível modificar apenas uma parte do recurso. Diferente do método PUT.\n- O método DELETE (Exclusão) que como o próprio nome já diz, deleta certo dado ou coleção do servidor."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando API REST",
+  "pergunta": "Como funciona «Código de retorno» em «Utilizando API REST»?",
+  "resposta": "- 200 (OK), requisição atendida com sucesso;\n- 201 (CREATED), objeto ou recurso criado com sucesso;\n- 204 (NO CONTENT), objeto ou recurso deletado com sucesso. Também é retornado em alterações (PUT ou PATCH) que não devolvem conteúdo;\n- 400 (BAD REQUEST), ocorreu algum erro na requisição (podem existir inumeras causas);\n- 401 (UNAUTHORIZED), chave de integração não encontrada ou contrato da filial inativo. Mensagem: \"Unidade de negócio não encontrada para a chave de Integração.\";\n- 403 (FORBIDDEN), a chave não tem permissão para a operação. Pode ocorrer quando a chave não está vinculada a um usuário (\"Nenhum usuário configurado para uso.\"), quando o perfil do usuário vinculado não tem permissão para a rotina (\"Usuario não tem permissão (...) para executar esta operação.\") ou quando a rota não está liberada para a chave (retorno sem mensagem);\n- 404 (NOT FOUND), rota ou coleção não encontrada;\n- 412 (PRECONDITION FAILED), o recurso exige um contrato que a filial não possui. Exemplo: webhooks sem contrato (\"Para utilizar webhooks, entre em contato com o comercial.\");\n- 429 (TOO MANY REQUESTS), o limite de requisições por minuto da chave foi excedido. Veja o tópico Limite de requisições abaixo;\n- 500 (INTERNAL SERVER ERROR), ocorreu algum erro no servidor.\nPrincipais mensagens do erro 400: \"API-Key não informada.\" (chave não enviada), \"Chave informada é inválida.\" (chave com tamanho diferente de 36 caracteres) e \"GET com Body não permitido em produção.\" (consulta enviada com corpo)."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando API REST",
+  "pergunta": "Como funciona «Limite de requisições» em «Utilizando API REST»?",
+  "resposta": "- Cada chave de integração tem um limite de requisições por minuto, definido conforme o contrato. Para saber o limite de uma chave, consulte o suporte.\n- Quando o limite é excedido, a API retorna o erro 429 com a mensagem \"Limite de requisições alcançado. Tente novamente em N segundos.\" e o cabeçalho Retry-After, com o tempo de espera em segundos.\n- A rota CONSUMO_CLIENTES tem limite próprio de 30 requisições por minuto.\n- Para reduzir a quantidade de chamadas, use a paginação: o parâmetro limite define a quantidade de registros por página (máximo de 2000) e o parâmetro ultimoCodigo busca a página seguinte."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando API REST",
+  "pergunta": "Como funciona «Utilizando o Postman para obter dados dos Endpoints» em «Utilizando API REST»?",
+  "resposta": "Link para download do Postman: https://www.postman.com/downloads/\nFaça o download/instalação do programada postman. (Ao iniciar o programa ele solicita para criar login, é opcional esse login).\nO Postman é uma ferramenta que dá suporte à documentação das requisições feitas pela API. Ele possui ambiente para a documentação, execução de testes de APIs e requisições em geral.\nTodos os endpoint do webPosto, utilizam como parâmetro o campo CHAVE=sad54a64sda4s6d46a4s6d46a4sd. Como obter essa chave Obter Chave de Integração\nA chave também pode ser enviada no cabeçalho HTTP X-API-Key, em vez do parâmetro na URL. A chave tem 36 caracteres. Não envie o cabeçalho Authorization nas chamadas feitas com a chave: se ele tiver um token vencido, a API retorna erro 401."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando API REST",
+  "pergunta": "Como funciona «Criando Request» em «Utilizando API REST»?",
+  "resposta": "A criação das request serve para iniciar a integração com a API, utilizando os métodos ( GET, POST, PUT, PATCH, DELETE). Podem ser criadas de duas formas, 1 criando uma request avulsa, 2 importando a collection informada no final desse manual."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Obter Chave de Integração",
+  "pergunta": "Como funciona a integração «Obter Chave de Integração» com o webPosto?",
+  "resposta": "Atenção! Para utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de API Integração.\nPara utilizar a API de Integração do webPosto, em qualquer integração por API ou no Power BI, será necessário obter a chave de Integração:\n1. Acessar o WebPosto e navegar até Administração>Integrações>Integração depois clicar em [Incluir] no tipo de integração, API Integração, para gerar a Chave.\n2. Após clicar em incluir, é obrigatório definir o Usuário do webPosto. O perfil desse usuário precisa ter permissão para as rotinas que serão consultadas ou alteradas pela API. Sem essa permissão, a API retorna erro 403.\n3. Depois que a chave foi gerada, é necessário clicar em salvar.\n4. Retornar a tela Administração>Integrações>Integração e copiar essa chave de Integração como na figura abaixo:\nIncluir:\nCopiar:\nDefinir Usuário:\nErros relacionados à chave:\n- 401 \"Unidade de negócio não encontrada para a chave de Integração.\": a chave está incorreta ou o contrato da filial está inativo. Confira a chave copiada e, se estiver correta, solicite ao comercial a verificação do contrato.\n- 403 \"Nenhum usuário configurado para uso.\": a chave não tem usuário vinculado. Defina o usuário conforme o passo 2.\n- 403 \"Usuario não tem permissão (Menu -> Rotina -> Função) para executar esta operação.\": o perfil do usuário vinculado não tem permissão para a rotina indicada na mensagem. Libere a permissão para o perfil ou vincule a chave a outro usuário.\nSegurança: a chave de integração tem 36 caracteres e dá acesso aos dados da filial. Não compartilhe a chave em conversas, e-mails ou prints. Ao pedir suporte, informe apenas a rota, os parâmetros e a mensagem de erro.\nPara saber como enviar a chave nas requisições (parâmetro na URL ou cabeçalho X-API-Key), veja Utilizando API REST."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Documentação Swagger",
+  "pergunta": "O que é «Documentação Swagger» e como funciona?",
+  "resposta": "https://web.qualityautomacao.com.br/webjars/swagger-ui/index.html?configUrl=/v3/api-docs/swagger-config#/Integra%C3%A7%C3%B5es\nOs prints desta página são de uma versão anterior do Swagger. A tela atual pode ter pequenas diferenças, mas o caminho para encontrar a rota, o método e os parâmetros é o mesmo. As rotas atuais usam o formato com V1 (por exemplo, /INTEGRACAO/V1/ABASTECIMENTOS). As rotas no formato antigo, sem V1, continuam funcionando."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Documentação Swagger",
+  "pergunta": "Como saber qual é o método do endpoint?",
+  "resposta": "No swagger já vem informando qual método o endpoint permite usar"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Documentação Swagger",
+  "pergunta": "Como saber qual é o parâmetro que o endpoint precisa?",
+  "resposta": "Agora sabemos que o endpoint INTEGRACAO/ABASTECIMENTO requer como obrigatório os parâmetros (dataInicial e dataFinal).\nOs demais parâmetros (tipoData, ultimoCodigo, limite) são opcionais.\nTodos os parâmetros devem ser escritos conforme estão no swagger.\nAtualização: no formato atual, a rota de abastecimentos é /INTEGRACAO/V1/ABASTECIMENTOS (a rota /INTEGRACAO/ABASTECIMENTO continua funcionando). Os parâmetros obrigatórios continuam sendo dataInicial e dataFinal. Os parâmetros opcionais atuais são: tipoData, ultimoCodigo, limite (máximo de 2000 registros por chamada), dataHoraAtualizacao, afericao e empresaCodigo."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API´s Disponíveis",
+  "pergunta": "O que é «API´s Disponíveis» e como funciona?",
+  "resposta": "Atenção:\nPara utilização do endpoint /INTEGRACAO/V1/FINANCEIROS_EXCLUSAO, precisa ser verificado se a configuração abaixo está ativa, para não gerar confusão na hora de analisar o retorno do endpoint.\nEssa configuração gera 2 registros na exclusão (1- Documentos a Receber, 1- Movimento de conta).\nPadrão das rotas: as rotas desta página seguem o formato atual, com /INTEGRACAO/V1/, o mesmo usado na documentação Swagger. As rotas no formato antigo, sem V1 (por exemplo, /INTEGRACAO/ABASTECIMENTO), continuam funcionando. Integrações que já usam o formato antigo não precisam ser alteradas.\nOs campos de envio e de retorno de cada rota estão na Documentação Swagger."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API´s Disponíveis",
+  "pergunta": "Como funciona «Integração Pedido Combustível» em «API´s Disponíveis»?",
+  "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/CLIENTES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}\nDELETE https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/DANFE\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/FATURAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/XML\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/STATUS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PRODUTOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/ENVIAR_PENDENTE/{unidade}\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/RECEBER_TITULO_EM_CARTAO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/PEDIDO_COMBUSTIVEL/V1/PEDIDOS/{id}/XML_DIRETO"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API´s Disponíveis",
+  "pergunta": "Como funciona «Clientes» em «API´s Disponíveis»?",
+  "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_EMPRESA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES/{codigoCliente}/PRAZOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_UNIDADE_NEGOCIO\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_FROTA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_FROTA_VEICULO/{clienteCodigo}\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CLIENTES_FROTA_VEICULO/{clienteCodigo}/{clienteVeiculoCodigo}"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API´s Disponíveis",
+  "pergunta": "Como funciona «Produtos» em «API´s Disponíveis»?",
+  "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_EMPRESA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_ESTOQUES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_INVENTARIOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_LMC_LMP\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_META\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_COMISSAO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_ESTOQUE_EXTRATO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS_ESTOQUE_PARADO"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API´s Disponíveis",
+  "pergunta": "Como funciona «Integrações» em «API´s Disponíveis»?",
+  "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ABASTECIMENTOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ABASTECIMENTOS_ENCERRANTE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ADIANTAMENTOS_FORNECEDORES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ADMINISTRADORAS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ALTERACOES_PRECO_COMBUSTIVEL\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ARQUIVOS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ARQUIVOS/{tipoOrigem}/{origem}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/AUDITORIA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/BRINDES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/BRINDES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_COMPRA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_EDI_ARQUIVO_WEBPOSTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_PAGAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_REMESSA\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CHEQUES_PAGAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DRES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DUPLICATAS/{duplicataCodigo}/RECEBER\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ENVIOS_EMAIL\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ENVIOS_WHATSAPP\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ESTOQUES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORNECEDORES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORNECEDORES_UNIDADE_NEGOCIO\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/IMENDES/CORRIGIR_PRODUTOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/LANCAMENTOS_CONTABEIS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MOVIMENTACOES_CAIXA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MOVIMENTOS_CONTA\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MOVIMENTOS_CONTA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_ENTRADA/XML/{chaveNfe}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_MANIFESTACAO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SERVICOS/ITENS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/OFXS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PDVS_CONFIGURACAO\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PEDIDOS_COMPRAS\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRAZO_TABELA_PRECOS_ITENS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRAZO_TABELA_PRECOS/{id}/ITENS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PREMIACOES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PREMIACOES_CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PREMIACOES/MOVIMENTOS\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRODUTOS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/AUTORIZA_PAGAMENTO_ABASTECIMENTOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/AUTORIZAR_NFES_SAIDA/{notaCodigo}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/BICOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/BOMBAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CAIXAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CAIXAS_APRESENTADO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CENTROS_CUSTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CHEQUES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/CNPJ_REDES_PAGPIX\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_ENTRADA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_ENTRADA/ITENS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CARTOES_CLUBGAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DESPESAS_FINANCEIRO_REDE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FUNCIONARIOS_IDENTFID\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRECOS_IDENTIFID\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RECEBER_CARTOES\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RECEBER_TITULOS_CONVERTIDOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RELATORIOS_PERSONALIZADOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/SANGRIAS_CAIXA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/SUB_GRUPOS_REDE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/CONSULTAR_VIEW\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CONSUMO_CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CONTAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/CONTAGEM_ESTOQUES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DFE_XMLS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DFE_XMLS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/DUPLICATAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/EMPRESAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ESTOQUES_PERIODO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FINANCEIROS_EXCLUSAO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORMAS_PAGAMENTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORMAS_PAGAMENTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FORNECEDORES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FUNCIONARIOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FUNCIONARIOS_META\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/FUNCOES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS_CLIENTE\nPOST->https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS_CLIENTE\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS_CLIENTE/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/GRUPOS_META\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/ICMS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/LANCAMENTOS_CONTABEIS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MAPAS_DESEMPENHO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/MOVIMENTOS_CONTA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NFCES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NFCES/{id}/XMLS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SAIDA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SAIDA/XMLS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SAIDA_ITENS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/NOTAS_SERVICO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PDVS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PEDIDO_COMBUSTIVEL/CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PEDIDOS_TRR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PIS_COFINS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PLACARES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PLANOS_CONTA_CONTABIL\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PLANOS_CONTA_GERENCIAL\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/PRAZOS\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/REAJUSTAR_ESTOQUES_PRODUTOS_COMBUSTIVEL\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/REAJUSTAR_PRODUTOS\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RECEBER_CHEQUES\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/RECEBER_TITULOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/REVENDEDORES_ANP\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/SATS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TABELA_PRECOS_PRAZO\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TABELA_PRECOS_PRAZO/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TANQUE_ENTRADA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TANQUE_MEDIDA\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TANQUE_MEDIDA\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TANQUES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR_UNIFICADOS\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR/{id}\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR/PAGAR\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_RECEBER\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_RECEBER\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TRANSFERENCIAS_BANCARIAS\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TRANSFERENCIAS_BANCARIAS/{id}\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TROCA_PRECOS_COMBUSTIVEIS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TROCA_PRECOS_PRODUTOS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/TROCAR_PRECOS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VALES_CLIENTE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VALES_CLIENTES\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VALES_FUNCIONARIO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDA_CLIENTE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDA_PRODUTO\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VERIFICAR_LANCAMENTO_CONTABIL_EXCLUIDO\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/PEDIDOS_COMPRAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/PRODUTOS_ESTOQUE_EXTRATO\nPATCH-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/TITULOS_PAGAR/{id}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/TRANSFERENCIAS_BANCARIAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V2/VENDAS/{idList}"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API´s Disponíveis",
+  "pergunta": "Como funciona «Venda» em «API´s Disponíveis»?",
+  "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS_FORMA_PAGAMENTO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS/ITENS\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS/{idList}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS/ITENS/FIDELIDADE\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/VENDAS_RESUMO"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API´s Disponíveis",
+  "pergunta": "Como funciona «Webhooks» em «API´s Disponíveis»?",
+  "resposta": "Cadastro das URLs que recebem avisos automáticos do webPosto. Para usar webhooks, a filial precisa ter o contrato de webhook liberado pelo comercial.\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS\nPOST-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS\nPUT-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS/{id}\nDELETE-> https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS/{id}"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API´s Disponíveis",
+  "pergunta": "Como funciona «Relatórios» em «API´s Disponíveis»?",
+  "resposta": "GET-> https://web.qualityautomacao.com.br/INTEGRACAO/RELATORIO/MAPA_DESEMPENHO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/RELATORIO/PRODUTIVIDADE_FUNCIONARIO\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/RELATORIO/RELATORIO_PERSONALIZADO/{relatorioCodigo}\nGET-> https://web.qualityautomacao.com.br/INTEGRACAO/RELATORIO/VENDA_PERIODO"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando APIs para integrações específicas",
+  "pergunta": "O que é «Utilizando APIs para integrações específicas» e como funciona?",
+  "resposta": "Essa integração serve para a EDI Equals consumir somente os endpoints (/INTEGRACAO/CARTAOe /INTEGRACAO/EMPRESAS). Ou seja, o token de acesso é restrito somente para os dois endpoints mencionado.\n- Com o endpoint de CARTAO a Equals consegue visualizar todos os cartões que o posto possui em (webPosto > Financeiro > Cartão), somente para visualização.\n- Com o endpoint de EMPRESAS a Equals consegue visualizar todos os dados cadastrais das filiais da rede (webPosto > Administração > Filial), somente para visualização.\n1º Liberação de contrato com o setor comercial da Quality:\nContrato a ser liberado: API - Integração - Equals\n(Cliente ou a revenda precisa entrar em contato com o setor comercial para liberação: carla.colodete@qualityautomacao.com)\nExemplo de um contrato criado no site dos parceiros:\n2º Criação do token:\nApós o setor comercial da Quality liberar o contrato, será necessário gerar o token de acesso.\n- Para criar o token de acesso, precisa entrar em (webPosto > Administração > Integrações > aba Integração - procurar a integração API - Integração - Equals).\n- Depois, precisa clicar em Incluir para gerar o token.\n- Com o token gerado na tela, basta clicar em Salvar.(Conforme imagem)\nApós o token gerado, o cliente precisa informar a Equals esse código:\n- Após salvar o token, basta entrar novamente na tela (webPosto > Administração > Integrações > aba Integração - procurar a integração API - Integração - Equals).\n- Clicar no botão Copiar para copiar a chave( token ) gerado, conforme imagem.\n- Depois é só enviar essa chave para Equals via (E-mail, whatsapp ou qualquer outro meio de contato)"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando APIs para integrações específicas",
+  "pergunta": "Como funciona «Api Integracao - Geral» em «Utilizando APIs para integrações específicas»?",
+  "resposta": "Essa integração libera o consumo para todos os endpoints da Quality Automação.\n1º Liberação de contrato com o setor comercial da Quality:\nContrato a ser liberado: API Integração\n(Cliente ou a revenda precisa entrar em contato com o setor comercial para liberação: carla.colodete@qualityautomacao.com)\nExemplo de um contrato criado no site dos parceiros:\n2º Criação do token:\nApós o setor comercial da Quality liberar o contrato, será necessário gerar o token de acesso.\n- Para criar o token de acesso, precisa entrar em (webPosto > Administração > Integrações > aba Integração - procurar a integração Api Integração.\n- Depois, precisa clicar em Incluir para gerar o token.\n- Com o token gerado na tela, basta clicar em Salvar.(Conforme imagem)\nApós o token gerado, pode ser usado para (Integrações com sistemas, sistemas de BI, entre outros)\n- Após salvar o token, basta entrar novamente na tela (webPosto > Administração > Integrações > aba Integração - procurar a integração Api Integração).\n- Clicar no botão Copiar para copiar a chave( token ) gerado, conforme imagem.\n- Depois é só utilizar no sistema desejado."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando APIs para integrações específicas",
+  "pergunta": "Como funciona «API Integração - GAIA» em «Utilizando APIs para integrações específicas»?",
+  "resposta": "Essa integração libera o consumo para os endpoints:\n/INTEGRACAO/EMPRESAS\n/INTEGRACAO/GRUPO\n/INTEGRACAO/PRODUTO\n/INTEGRACAO/PRODUTO_ESTOQUE\n/INTEGRACAO/PRODUTO_INVENTARIO\nOs endpoints liberados servem para integração com um sistema de contagem de estoque, onde o parceiro consulta os dados de estoque e retorna para o webPosto a contagem de cada produto.\n1º Liberação de contrato com o setor comercial da Quality:\nContrato a ser liberado: API - Integração - GAIA\n(Cliente ou a revenda precisa entrar em contato com o setor comercial para liberação: carla.colodete@qualityautomacao.com)\nExemplo de um contrato criado no site dos parceiros:\n2º Criação do token:\nApós o setor comercial da Quality liberar o contrato, será necessário gerar o token de acesso.\n- Para criar o token de acesso, precisa entrar em (webPosto > Administração > Integrações > aba Integração - procurar a integração API - Integração - GAIA.\n- Depois, precisa clicar em Incluir para gerar o token.\n- Com o token gerado na tela, basta clicar em Salvar.(Conforme imagem)\nApós o token gerado, pode ser usado para (Integrações com sistemas que precisam fazer contagem de estoque)\n- Após salvar o token, basta entrar novamente na tela (webPosto > Administração > Integrações > aba Integração - procurar a integração API - Integração - GAIA).\n- Clicar no botão Copiar para copiar a chave( token ) gerado, conforme imagem.\n- Depois é só utilizar no sistema desejado."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Utilizando APIs para integrações específicas",
+  "pergunta": "Como funciona «API Integração - Gesplan» em «Utilizando APIs para integrações específicas»?",
+  "resposta": "Essa integração é utilizada em conjunto com API Integração. Com esse contrato ativo, todo registro do financeiro que é excluído no webPosto é armazenado em uma tabela do banco de dados e disponibilizado no endpoint /INTEGRACAO/FINANCEIRO_EXCLUSAO.\nPrecisa ter o contrato Api - Integração liberado.\nPara fins de histórico de exclusão do modulo financeiro do webPosto.\n1º Liberação de contrato com o setor comercial da Quality:\nContrato a ser liberado: API - Integração - Gesplan\n(Cliente ou a revenda precisa entrar em contato com o setor comercial para liberação: carla.colodete@qualityautomacao.com)\nExemplo de um contrato criado no site dos parceiros:\n2º Criação do token:\nApós o setor comercial da Quality liberar o contrato, será necessário gerar o token de acesso.\n- Para criar o token de acesso, precisa entrar em (webPosto > Administração > Integrações > aba Integração - procurar a integração API - Integração - Gesplan.\n- Depois, precisa clicar em Incluir para gerar o token.\n- Com o token gerado na tela, basta clicar em Salvar.(Conforme imagem)\nApós o token gerado, pode ser usado para (Integrações com sistemas ou sistemas de analise de dados).\n- Após salvar o token, basta entrar novamente na tela (webPosto > Administração > Integrações > aba Integração - procurar a integração API - Integração - Gesplan).\n- Clicar no botão Copiar para copiar a chave( token ) gerado, conforme imagem.\n- Depois é só utilizar no sistema desejado.\nUtilização no programa Postman:"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Webhooks de Integração",
+  "pergunta": "Como funciona a integração «Webhooks de Integração» com o webPosto?",
+  "resposta": "Como consultar, cadastrar, alterar e excluir webhooks pela API de Integração do webPosto. Os exemplos usam valores fictícios.\nPré-requisito: para usar webhooks, a filial precisa ter o contrato de webhook liberado pelo setor comercial. Sem esse contrato, qualquer chamada a /INTEGRACAO/V1/WEBHOOKS retorna 412 com a mensagem \"Para utilizar webhooks, entre em contato com o comercial.\"\nContratos de webhook disponíveis, com o código do tipo de serviço correspondente:\n- 116: Webhook - Títulos a pagar\n- 117: Webhook - Títulos a receber\n- 631: Webhook - Vendas\n- 926: Webhook - Value Rodoil"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Webhooks de Integração",
+  "pergunta": "O que é «Webhooks de Integração»?",
+  "resposta": "As rotas /INTEGRACAO/V1/WEBHOOKS permitem gerenciar os webhooks da filial: listar os existentes, cadastrar, alterar e excluir.\n- GET: Rota: /INTEGRACAO/V1/WEBHOOKS; Ação: Lista os webhooks configurados para a filial; Resposta de sucesso: 200, lista de webhooks\n- POST: Rota: /INTEGRACAO/V1/WEBHOOKS; Ação: Cadastra um novo webhook para a filial; Resposta de sucesso: 200, código (id) do webhook criado\n- PUT: Rota: /INTEGRACAO/V1/WEBHOOKS/{id}; Ação: Altera um webhook da filial; Resposta de sucesso: 204, sem conteúdo\n- DELETE: Rota: /INTEGRACAO/V1/WEBHOOKS/{id}; Ação: Exclui um webhook da filial; Resposta de sucesso: 204, sem conteúdo\nNão existe rota para consultar um único webhook pelo código. Para ver um webhook específico, use a listagem (GET) e localize o id desejado."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Webhooks de Integração",
+  "pergunta": "Como funciona «Autenticação e formato» em «Webhooks de Integração»?",
+  "resposta": "- As chamadas usam a mesma chave de integração das demais rotas /INTEGRACAO, enviada no parâmetro chave da URL ou no cabeçalho X-API-Key. Veja Obter Chave de Integração e Utilizando API REST.\n- O corpo das requisições e das respostas é JSON (Content-Type: application/json).\n- A rota antiga /INTEGRACAO/WEBHOOK, sem V1, continua funcionando."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Webhooks de Integração",
+  "pergunta": "Como funciona «Tipos de evento» em «Webhooks de Integração»?",
+  "resposta": "O campo tipo define qual informação o webhook envia. Valores aceitos:\n- VENDA: Venda\n- PRODUTO_UNIDADE_NEGOCIO: Produto\n- TITULO_PAGAR: Título a pagar\n- NOTA_DUPLICATA: Duplicata\n- LANCAMENTO_CONTABIL: Lançamento contábil"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Webhooks de Integração",
+  "pergunta": "Como funciona «Listar webhooks» em «Webhooks de Integração»?",
+  "resposta": "GET /INTEGRACAO/V1/WEBHOOKS\nNão recebe parâmetros além da chave. Retorna uma lista com os webhooks configurados.\n- id: Tipo: inteiro; Descrição: Código do webhook\n- tipo: Tipo: texto; Descrição: Tipo de evento (ver item 2)\n- descricaoTipo: Tipo: texto; Descrição: Descrição do tipo de evento\n- ativo: Tipo: booleano; Descrição: Se o webhook está ativo\n- descricao: Tipo: texto; Descrição: Nome para identificar o webhook\n- urlDestino: Tipo: texto; Descrição: URL que recebe os dados\n- tipoAutenticacao: Tipo: texto ou null; Descrição: Tipo de autenticação exigido pela URL de destino\n- parametros: Tipo: objeto; Descrição: Parâmetros adicionais do webhook\nO token de autenticação (tokenAutenticacao) não é devolvido na listagem.\nGET https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS X-API-Key: SUA_CHAVE Resposta 200: [ { \"id\": 2048, \"tipo\": \"VENDA\", \"descricaoTipo\": \"Venda\", \"ativo\": true, \"descricao\": \"Webhook de vendas\", \"urlDestino\": \"https://meusistema.exemplo.com/webhook/vendas\", \"tipoAutenticacao\": \"Bearer\", \"parametros\": {} } ]"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Webhooks de Integração",
+  "pergunta": "Como funciona «Cadastrar webhook» em «Webhooks de Integração»?",
+  "resposta": "POST /INTEGRACAO/V1/WEBHOOKS\n- tipo: Tipo: texto; Obrigatório: Sim; Regras: Um dos valores do item 2\n- ativo: Tipo: booleano; Obrigatório: Não; Regras: Padrão true. Com false, o webhook fica cadastrado sem enviar dados\n- descricao: Tipo: texto; Obrigatório: Sim; Regras: Não pode ser vazio. Até 100 caracteres\n- urlDestino: Tipo: texto; Obrigatório: Sim; Regras: Não pode ser vazio. Deve ser uma URL válida. Até 300 caracteres\n- tipoAutenticacao: Tipo: texto; Obrigatório: Não; Regras: Até 100 caracteres (exemplo: Bearer). Pode ser null quando a URL não exige autenticação\n- tokenAutenticacao: Tipo: texto; Obrigatório: Não; Regras: Até 500 caracteres. Pode ser null\n- parametros: Tipo: objeto; Obrigatório: Não; Regras: Parâmetros adicionais. Envie {} quando não houver\nResposta: 200, com o código do webhook criado: { \"id\": número }.\nRegra de duplicidade: não é possível ter dois webhooks do mesmo tipo com a mesma urlDestino no contrato da filial. A tentativa retorna 400 com a mensagem \"Já existe um webhook do tipo Venda com esta URL para o contrato.\" (a mensagem mostra a descrição do tipo).\nPOST https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS X-API-Key: SUA_CHAVE Content-Type: application/json { \"tipo\": \"VENDA\", \"ativo\": true, \"descricao\": \"Webhook de vendas\", \"urlDestino\": \"https://meusistema.exemplo.com/webhook/vendas\", \"tipoAutenticacao\": \"Bearer\", \"tokenAutenticacao\": \"TOKEN_DO_SEU_SISTEMA\", \"parametros\": {} } Resposta 200: { \"id\": 2048 }"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Webhooks de Integração",
+  "pergunta": "Como funciona «Alterar webhook» em «Webhooks de Integração»?",
+  "resposta": "PUT /INTEGRACAO/V1/WEBHOOKS/{id}\nAltera o webhook do id informado na URL. O corpo é igual ao do cadastro, sem o campo tipo: o tipo de evento não pode ser alterado. Para trocar o tipo, exclua o webhook e cadastre outro.\n- ativo: Tipo: booleano; Obrigatório: Não; Regras: Com false, pausa o envio sem apagar o cadastro\n- descricao: Tipo: texto; Obrigatório: Sim; Regras: Não pode ser vazio. Até 100 caracteres\n- urlDestino: Tipo: texto; Obrigatório: Sim; Regras: Não pode ser vazio. Deve ser uma URL válida. Até 300 caracteres\n- tipoAutenticacao: Tipo: texto; Obrigatório: Não; Regras: Até 100 caracteres\n- tokenAutenticacao: Tipo: texto; Obrigatório: Não; Regras: Até 500 caracteres\n- parametros: Tipo: objeto; Obrigatório: Não; Regras: Parâmetros adicionais\nOs campos opcionais que não forem enviados, ou forem enviados como null, mantêm o valor atual. Os campos descricao e urlDestino devem ser sempre enviados.\nResposta: 204, sem conteúdo. Se o id não existir ou não pertencer ao contrato da filial, retorna 404 com a mensagem \"Webhook não encontrado.\". A regra de duplicidade do cadastro também vale na alteração.\nPUT https://web.qualityautomacao.com.br/INTEGRACAO/V1/WEBHOOKS/2048 X-API-Key: SUA_CHAVE Content-Type: application/json { \"ativo\": false, \"descricao\": \"Webhook de vendas (pausado)\", \"urlDestino\": \"https://meusistema.exemplo.com/webhook/vendas\" } Resposta 204 (sem conteúdo)"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "Webhooks de Integração",
+  "pergunta": "Como funciona «Excluir webhook» em «Webhooks de Integração»?",
+  "resposta": "DELETE /INTEGRACAO/V1/WEBHOOKS/{id}\nExclui o webhook do id informado. Não tem corpo. Resposta: 204, sem conteúdo. Se o id não existir ou não pertencer ao contrato da filial, retorna 404 com a mensagem \"Webhook não encontrado.\".\nPara apenas interromper o envio por um tempo, prefira alterar o webhook com \"ativo\": false."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Títulos a Pagar Unificados",
+  "pergunta": "Como funciona a integração «API de Integração: Títulos a Pagar Unificados» com o webPosto?",
+  "resposta": "Objetivo: o endpoint GET /INTEGRACAO/V1/TITULOS_PAGAR_UNIFICADOS retorna os títulos a pagar originais que foram unificados (mesclados) em um único título no webPosto. Assim, o sistema externo enxerga cada título que compôs a unificação, com número, descrição, datas, valor e parcela de origem.\nQuando utilizar: quando um sistema integrado (ERP, conciliação, BI) consulta os títulos a pagar pela API /INTEGRACAO/V1/TITULOS_PAGAR e encontra um título resultante de unificação. O endpoint TITULOS_PAGAR retorna somente o título agrupador, com o valor total; para saber quais títulos o compõem, o integrador consulta este novo endpoint."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Títulos a Pagar Unificados",
+  "pergunta": "Quais são os benefícios de «API de Integração: Títulos a Pagar Unificados»?",
+  "resposta": "- Rastreabilidade dos títulos que compuseram uma unificação, sem perder o detalhe de cada documento.\n- Conciliação financeira e auditoria dos dados integrados com o valor de cada título original.\n- Consulta por período (movimento ou vencimento) ou diretamente pelo código do título."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Títulos a Pagar Unificados",
+  "pergunta": "Quais são os pré-requisitos de «API de Integração: Títulos a Pagar Unificados»?",
+  "resposta": "- Chave de integração ativa, cadastrada no webPosto em Configurações > Parâmetros > Integrações.\n- O usuário vinculado à chave de integração precisa ter a permissão Inserir na tela Título a pagar (menu Financeiro), no perfil de permissões do usuário.\n- A chave de integração precisa estar vinculada às filiais cujos títulos serão consultados: o endpoint retorna apenas títulos dessas filiais.\n- Existência de títulos a pagar unificados no período ou no código consultado."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Títulos a Pagar Unificados",
+  "pergunta": "Como acessar «API de Integração: Títulos a Pagar Unificados»?",
+  "resposta": "Menu no sistema (configuração da chave): Configurações > Parâmetros > Integrações\nLink de acesso (endpoint): https://web.qualityautomacao.com.br/INTEGRACAO/V1/TITULOS_PAGAR_UNIFICADOS\nMétodo HTTP: GET\nPerfil necessário: usuário vinculado à chave de integração com a permissão Inserir na tela Título a pagar (Financeiro).\nObservação: a chave de integração (parâmetro chave) é obrigatória em todas as requisições. Se o usuário vinculado à chave não tiver a permissão, a requisição é recusada."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Títulos a Pagar Unificados",
+  "pergunta": "Qual é o resumo rápido para usar «API de Integração: Títulos a Pagar Unificados»?",
+  "resposta": "Fluxo resumido:\n[Gerar/obter a chave de integração] > [Consultar /INTEGRACAO/V1/TITULOS_PAGAR] > [Identificar o título unificado] > [Consultar TITULOS_PAGAR_UNIFICADOS pelo código ou por período] > [Ler a lista resultados]\n- Etapa: Ação; Resultado esperado\n- 1: Obter a chave de integração em Configurações > Parâmetros > Integrações.; Chave disponível e usuário vinculado com a permissão Inserir em Título a pagar.\n- 2: Consultar os títulos pela API /INTEGRACAO/V1/TITULOS_PAGAR.; Lista dos títulos a pagar; o título unificado aparece com o valor total.\n- 3: Chamar TITULOS_PAGAR_UNIFICADOS informando tituloPagarOrigemCodigo (código do título unificado) ou o período (dataInicial e dataFinal).; HTTP 200 com os títulos originais que compõem a unificação.\n- 4: Se o retorno tiver o limite de registros, repetir a chamada com ultimoCodigo.; Próxima página de resultados, até a lista voltar vazia."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Títulos a Pagar Unificados",
+  "pergunta": "Quais permissões são necessárias para «API de Integração: Títulos a Pagar Unificados»?",
+  "resposta": "1. No webPosto, acesse Configurações > Parâmetros > Integrações e identifique a chave de integração usada pelo sistema externo.\n2. Verifique qual usuário está vinculado a essa chave.\n3. No perfil de permissões desse usuário, no menu Financeiro, tela Título a pagar, marque a operação Inserir.\n4. Salve as permissões."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Títulos a Pagar Unificados",
+  "pergunta": "Como funciona «Consultar os títulos unificados por período» em «API de Integração: Títulos a Pagar Unificados»?",
+  "resposta": "1. Monte a requisição GET com chave, dataInicial e dataFinal (formato AAAA-MM-DD).\n2. Opcionalmente, informe dataFiltro = MOVIMENTO (padrão) ou VENCIMENTO para escolher a data usada no período.\n3. Envie a requisição. O retorno traz ultimoCodigo e a lista resultados com os títulos originais.\n4. Se a lista vier com 200 registros (limite padrão), repita a chamada informando ultimoCodigo com o valor recebido, até a lista voltar vazia."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Títulos a Pagar Unificados",
+  "pergunta": "Como funciona «Consultar pelo código do título» em «API de Integração: Títulos a Pagar Unificados»?",
+  "resposta": "1. Para listar todos os títulos que compõem uma unificação, informe tituloPagarOrigemCodigo com o código do título unificado (o código retornado pela API TITULOS_PAGAR).\n2. Para buscar um único título original, informe tituloPagarCodigo.\n3. Quando um código é informado, as datas não são obrigatórias e, se enviadas, são ignoradas.video_1280.mp4"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Produtos - Obrigatoriedade do CBS/IBS",
+  "pergunta": "Como funciona a integração «API de Integração: Produtos - Obrigatoriedade do CBS/IBS» com o webPosto?",
+  "resposta": "Objetivo: orientar o envio dos dados de CBS/IBS na inclusão e na alteração de produtos pela API de Integração. Nos endpoints POST e PUT /INTEGRACAO/V1/PRODUTOS, o bloco tributoCbsIbs e todos os seus campos são obrigatórios.\nQuando utilizar: ao integrar um sistema externo que inclui ou altera produtos no webPosto, ou ao receber da API uma mensagem de erro sobre os campos de CBS/IBS."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Produtos - Obrigatoriedade do CBS/IBS",
+  "pergunta": "Quais são os benefícios de «API de Integração: Produtos - Obrigatoriedade do CBS/IBS»?",
+  "resposta": "- Os produtos incluídos ou alterados pela integração já ficam com a tributação de CBS/IBS preenchida.\n- A API recusa dados ausentes ou diferentes da classificação tributária cadastrada, antes de gravar o produto.\n- As mensagens de retorno indicam qual campo precisa ser corrigido."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Produtos - Obrigatoriedade do CBS/IBS",
+  "pergunta": "Quais são os pré-requisitos de «API de Integração: Produtos - Obrigatoriedade do CBS/IBS»?",
+  "resposta": "- Contrato da API de Integração ativo e chave de integração gerada no webPosto.\n- CST e classificação tributária de CBS/IBS cadastrados na rede, em Fiscal > Configurações > CBS/IBS.\n- Grupo de produto e demais cadastros usados na requisição já existentes no webPosto.\n- Versão mínima: 26.12.1.4."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Produtos - Obrigatoriedade do CBS/IBS",
+  "pergunta": "Como acessar «API de Integração: Produtos - Obrigatoriedade do CBS/IBS»?",
+  "resposta": "Menu no sistema: Administração > Integrações > Integração (geração da chave)\nLink de acesso: Swagger da API de Integração\nPerfil necessário: chave de integração vinculada a um usuário com permissão de inclusão, para o POST, e de alteração, para o PUT.\nObservação: o uso da API depende da contratação da API de Integração, tratada com o setor comercial da Quality antes da geração da chave. A obrigatoriedade do CBS/IBS não depende de liberação interna."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Produtos - Obrigatoriedade do CBS/IBS",
+  "pergunta": "Qual é o resumo rápido para usar «API de Integração: Produtos - Obrigatoriedade do CBS/IBS»?",
+  "resposta": "Fluxo resumido:\n[Conferir a classificação no webPosto] > [Montar o bloco tributoCbsIbs] > [Enviar POST ou PUT] > [Conferir o retorno]\n- 1: Ação: Consultar o CST, a classificação tributária e os percentuais em Fiscal > Configurações > CBS/IBS.; Resultado esperado: Valores a enviar na requisição identificados.\n- 2: Ação: Preencher os 6 campos do bloco tributoCbsIbs.; Resultado esperado: Bloco completo, com os mesmos valores do cadastro.\n- 3: Ação: Enviar POST /INTEGRACAO/V1/PRODUTOS para incluir.; Resultado esperado: Retorno 201 com o código do produto.\n- 4: Ação: Enviar PUT /INTEGRACAO/V1/PRODUTOS/{id} para alterar.; Resultado esperado: Retorno 204, sem conteúdo.\n- 5: Ação: Se o retorno for 400, 404 ou 412, corrigir o campo indicado e reenviar.; Resultado esperado: Produto gravado com a tributação de CBS/IBS."
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Produtos - Obrigatoriedade do CBS/IBS",
+  "pergunta": "Como funciona «Montar o bloco de CBS/IBS» em «API de Integração: Produtos - Obrigatoriedade do CBS/IBS»?",
+  "resposta": "1. Acesse Fiscal > Configurações > CBS/IBS e localize a classificação tributária do produto.\n2. Anote o CST, a classificação tributária e os percentuais cadastrados.\n3. Inclua no corpo da requisição o bloco tributoCbsIbs, com os 6 campos preenchidos. Quando não houver redução, envie 0.\n4. Para conferir a tributação de um produto já cadastrado, acesse Cadastros > Produtos, abra o produto e consulte Tributos > CBS/IBS. A tela mostra a alíquota efetiva. Na requisição, envie a alíquota e a redução cadastradas na classificação.\n\"tributoCbsIbs\": { \"cst\": \"000\", \"classificacaoTributaria\": \"000001\", \"percentualCbs\": 0.9, \"percentualReducaoCbs\": 0, \"percentualIbs\": 0.1, \"percentualReducaoIbs\": 0 }\nPrint da tela:"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Produtos - Obrigatoriedade do CBS/IBS",
+  "pergunta": "Como funciona «Incluir um produto (POST)» em «API de Integração: Produtos - Obrigatoriedade do CBS/IBS»?",
+  "resposta": "1. Envie a requisição para POST /INTEGRACAO/V1/PRODUTOS, com a chave de integração, os dados do produto e o bloco tributoCbsIbs.\n2. Confira o retorno 201 Created, com o código gerado em codProduto.\n3. Guarde o codProduto: ele é usado na alteração do produto.\n4. Confira o produto em Cadastros > Produtos. A coluna Ref. mostra a referência do produto, que é diferente do codProduto.\nPrint da tela:"
+ },
+ {
+  "modulo": "APIs webPosto",
+  "assunto": "",
+  "pagina": "API de Integração: Produtos - Obrigatoriedade do CBS/IBS",
+  "pergunta": "Como funciona «Alterar um produto (PUT)» em «API de Integração: Produtos - Obrigatoriedade do CBS/IBS»?",
+  "resposta": "1. Envie a requisição para PUT /INTEGRACAO/V1/PRODUTOS/{id}, com o código do produto no lugar de {id}.\n2. Envie também o bloco tributoCbsIbs completo, mesmo que a alteração seja só de descrição ou de preço.\n3. Confira o retorno 204 No Content.\n4. Confira os novos dados do produto em Cadastros > Produtos.\nPrint da tela:"
+ }
+]

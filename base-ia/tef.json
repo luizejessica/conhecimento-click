@@ -1,0 +1,219 @@
+[
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "TEF",
+  "pergunta": "O que é «TEF» e como funciona?",
+  "resposta": "- Cadastro e Configuração (TEF)\n- Instalação VPN Gsurf para TEF hospedado\n- Configuração de TEF Móvel\n- Adquirentes e Cartões (TEF)\n- Pix / TEF - Bancos e Dados para Configuração\n- TEF de Terceiros\n- Revenda / TEF"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Cadastro e Configuração (TEF)",
+  "pergunta": "Como fazer o cadastro e Configuração?",
+  "resposta": "Primeiro, necessário enviar e-mail para tef@webposto.com.br\nPode entrar em contato com o comercial da QUALITY (27) 3062-5275 solicitando informações do contrato TEF.\nou dependendo da localidade, pode entrar em contato com a revenda da sua região. ( O contato será passado pelo comercial).\nCom o contrato fechado, o comercial da quality vai passar uma planilha para preencher com as seguintes informações\n- Razão Social;\n- CNPJ;\n- Endereço Completo do Cliente;\n- Email;\n- Adquirente que o cliente irá utilizar;\n- Número Lógico ou número do estabelecimento das adquirentes;\n- Informar multibandeira (que bandeira vai passar na adquirente);\n- Quantidade de Pinpads para quantidades de OTP(contando com aparelhos que vão utilizar WebpostoPay).\nOBSERVAÇÂO: É extremamente importante informar se o cliente utiliza algum sistema de TEF (Transferência Eletrônica de Fundos) de outra empresa no estabelecimento.\nÉ essencial considerar esta informação ao prestar suporte ou realizar qualquer tipo de integração ou manutenção nos sistemas do cliente.\nPontos a serem observados:\nCompatibilidade: Verificar a compatibilidade entre nossos sistemas e o TEF da empresa utilizada pelo cliente.\nDuplicação de cnpj: autorizando a duplicação do cnpj em nosso servidor sitef ( Prazo de até 2 dias úteis para a liberação).\nSuporte Técnico: Quaisquer questões técnicas relacionadas ao TEF devem ser direcionadas ao suporte da empresa fornecedora do TEF.\nImagem da planilha\nSe alguma adquirente solicitar algumas informações sobre o tef da Quality, informe os dados abaixo.\nEmpresa: Quality Automação\nSistema: WebPosto\nTEF: Sitef Software Express\nComunicação: Via VPN\nhttps://youtu.be/_CltL35-fXk\nConfiguração utilizando os dados recebidos do email\nDepois de receber o email do solicitante com os dados do tef, com o nome, adquirente e quantidade de terminais (pinpad), vai ser criado pelo setor responsável, um cadastro na sitef para inserir esses dados de adquirentes e cartões que o solicitante informou e vai ser criado as OTP com base na quantidade de pinpad."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Cadastro e Configuração (TEF)",
+  "pergunta": "Como configurar «Cadastro e Configuração»?",
+  "resposta": "A seguir, quais chaves de configuração são necessárias para o TEF funcionar.\nO Número da Loja e o Número do Estabelecimento são informados pela Quality depois do Cadastro da empresa no TEF.\nO Número do Terminal deve ser preenchido sequencial com 8 dígitos, EX: PDV 001 = 00000001, PDV 002 = 00000002 e PDV 012 = 00000012."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Cadastro e Configuração (TEF)",
+  "pergunta": "Como funciona «Principais chaves para o Sistema do TEF se comunicar com o PDV» em «Cadastro e Configuração»?",
+  "resposta": "PDV-Utiliza TEF: Sim TEF-Número da Loja: 00001234 - ( Via email pelo comercial Quality) TEF-Número da Estabelecimento: 00001234 - ( Via email pelo comercial Quality ) TEF-Número do Terminal: 00000001 TEF-Tipo de Gerenciador TEF: SITEF TEF-Porta TCP do Servidor: 4096 ( Padrão) TEF-Ip do Servidor: 127.0.0.1 (Padrão)\nhttps://www.youtube.com/watch?v=cU3jtMXh824"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Cadastro e Configuração (TEF)",
+  "pergunta": "Como funciona «Instalação do TEF» em «Cadastro e Configuração»?",
+  "resposta": "Deve ser instalado a VPN da Gsurf para cada computador que for utilizar o TEF.Instalação VPN Gsurf para TEF hospedado\nTelefones de contato da GSurf (48) 3254-8700 / (48) 3181-0033\nNo PDV deve ser instalado o PINPAD. Primeiro é preciso baixar as DLLs e o Clisitef.ini que estão no FTP\nOBS: Sempre utilize as DLLS atualizadas, até o momento, a mais nova é a clisitef-7.0.117.93.r3-Producao-Win32\nAs DLLS baixadas devem ser extraídas para a pasta C:\\Quality\\interface\\. Depois, é necessário alterar o arquivo C:\\Quality\\interface\\CliSiTef.ini e colocar o código da [porta COM] que foi instalado o PINPAD."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Cadastro e Configuração (TEF)",
+  "pergunta": "Como funciona «Testando a Conexão do TEF» em «Cadastro e Configuração»?",
+  "resposta": "No PDV, basta entrar no Menu - [Alt]+[A] (Funções TEF) e fazer um teste de comunicação e dar carga nas tabelas.\nhttps://youtu.be/S-F_owWOHko"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Instalação VPN Gsurf para TEF hospedado",
+  "pergunta": "Como fazer a instalação VPN Gsurf para TEF hospedado?",
+  "resposta": "Primeiro passo é fazer o download de 2 arquivos:\n- certificado.zip - https://gsurf.com.br/lib/win/certificado.zip\n- gsclient.zip - https://gsurf.com.br/lib/win/gsclient.zip\nCada arquivo possui seu próprio manual de como instalar."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Instalação VPN Gsurf para TEF hospedado",
+  "pergunta": "Como funciona «Instalar o certificado» em «Instalação VPN Gsurf para TEF hospedado»?",
+  "resposta": "Executar o arquivo InstaladorGSurf.exe, esse arquivo irá abrir o prompt de comando do Windows, solicitando as informações a seguir:\n- [Usuário]: disponibilizado pela Quality - mesmo usuário usado para entrar no site da GSurf;\n- [Senha]: essa senha é disponibilizada pela Quality, é a mesma senha usada para entrar no site da GSurf;\n- [Chave OTP]: Necessário entrar no site da GSurf e pesquisar o cliente que irá instalar o TEF.\napós digitar cada etapa citada acima pressionar ENTER.\nPesquisando cliente no site da GSurf:\nPegando a chave OTP no site da GSurf, válido somente para Terminais Ativos e do Tipo Windows/Linux:\nApós digitar a chave OTP - (Hospedado Windows/Linux) pressionar [ENTER], e irá aparecer a mensagem:\nInstalação do Certificado Efetuada com sucesso...\nPronto certificado instalado!!!"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Instalação VPN Gsurf para TEF hospedado",
+  "pergunta": "Como funciona «Instalando o GSClient» em «Instalação VPN Gsurf para TEF hospedado»?",
+  "resposta": "Executar o arquivo Setup.exe dentro da pasta GSClient:\nApós executar o arquivo setup.exe, avançar até a tela de Configuração de Conexão e preencher somente o campo Serviço com a informação sitef:\n[IP] - Endereço IP do servidor onde está sendo executado o software GSServer. Se você não possui este serviço instalado em sua rede, deixar EM BRANCO\n[Serviço] - O nome do serviço a ser utilizado (informado pela GSURF) - usar \"sitef\"(Em Minúsculo e sem Aspas).\n[Porta] - Porta aberta localmente. Deixando em branco irá assumir a porta padrão 4096.\nAo término da configuração de conexão preenchendo somente o serviço com SITEF, clicar em avançar até finalizar a instalação. Quando finalizar a instalação será necessário iniciar o Serviço da GSurf:\nDois processos serão iniciados e podem ser vistos pelo \"Gerenciador de Tarefas do Windows\":\nGSCliCom.exe- Responsável comunicação segura GSCliSvc.exe - Responsável pelo serviço\nApós toda instalação da GSurf será criado uma pasta em C:\\GSurfSSL, contendo todos os arquivos da instalação. Instalação concluída, agora basta prosseguir com a configuração do TEF no WebpostoPDV."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Configuração de TEF Móvel",
+  "pergunta": "Como fazer a configuração de TEF Móvel?",
+  "resposta": "Para utilizar o TEF Móvel, é necessário possuir a maquininha de modelo POS GPOS700, 720 da REDE ou fornecida diretamente pela Gertec, que é própria para TEF, ela não possui sistema de pagamento direto sendo necessário ter instalado o webPostoPay.\nConfigurações no Cadastro de PDV necessárias para o funcionamento:\n[PDV-Utiliza TEF] = SIM [TEF-Chave OTP conexão] = OTP da gsurf ( obs: no site da gsurf tem que está Hospedado para Android). [TEF-Ip do Servidor] = 127.0.0.1 [TEF-Número da Estabelecimento] = código loja Sitef [TEF-Número da Loja] = código loja Sitef [TEF-Número do Terminal] = sequência de sete 0's + numero do pdv (EX: PDV1 = 00000001) [TEF-Porta TCP do Servidor] = 4096 [TEF-Tipo da VPN utilizada] = GSURF [TEF-Tipo de Gerenciador TEF] = SITEF\nFeito as configurações, acesse a maquininha e carregue as configurações.\nCarregado as configurações logue, no Pay, vá em opções e selecione o menu Tef\nApós isso selecione TESTE DE COMUNICAÇÃO > em seguida CARGA FORÇADA DE TABELAS NO PINPAD. finalizando a configuração."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Adquirentes e Cartões (TEF)",
+  "pergunta": "O que é «Adquirentes e Cartões» e como funciona?",
+  "resposta": "Esse informativo é para orientar sobre os principais cartões utilizados no TEF da sitef express.\nVai apresentar nome do cartão, o código e como é a imagem do cadastro na sitef express\nMulti-bandeira - são módulos que passam bandeiras como Master, elo, visa etc\nEssas informações serão atualizadas ao passar do tempo.\nVEJA O VÍDEO ABAIXO DE APRESENTAÇÃO DA PAGINA\nhttps://youtu.be/dXOuK2pdePk\nEsses códigos são fornecidos pelas autorizadoras dos cartões para o cliente.\nQuando o cliente entra em contato com alguma adquirente de cartão, e informa que vai utilizar tef, ( no nosso caso é o TEF da Sitef soft express), é combinado qual o cnpj, valor e conta bancaria.\nCom essas informações, é passado um código lógico para o cliente encaminhar para empresa, que é responsável do suporte do TEF ( Nesse caso a Quality).\nOBS: Cada adquirente tem um jeito de passar o código para o cliente, pode ser por portal, email, WhatsApp.\nE quando é configurado no portal da SITEF, não tem cadastro de valores, não seleciona conta bancaria e nem visualiza em qual cnpj ou a conta que está caindo as transações.\nConfiguração no portal SITEF é para cadastro de números lógicos, roteamento de bandeiras, associação de produtos.\nImportante\nQuando for solicitar um tipo de cartão, pergunte a autorizadora do cartão em qual módulo ele transaciona no TEF da SITEF SOFTEXPRESS."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Adquirentes e Cartões (TEF)",
+  "pergunta": "Como funciona «ADIQ ( Multi-bandeira, Inovepay)» em «Adquirentes e Cartões»?",
+  "resposta": "Associação de Combustível: Não\nMulti-bandeira (Crédito / Débito): Sim\nAtualmente ele transaciona os cartões: Multi-bandeira, Inovepay\nDados e códigos Solicitados ( CÓD. ESTABELECIMENTO e ID CHECKOUT (E-COMMERCE))\nEXEMPLO\nCÓD. ESTABELECIMENTO = 017006491031080\nID CHECKOUT (E-COMMERCE) = Não precisa preencher\nImagem abaixo como é inserido na sitef"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Adquirentes e Cartões (TEF)",
+  "pergunta": "Como funciona «BIN ( Multi-Bandeira, Sicredi)» em «Adquirentes e Cartões»?",
+  "resposta": "Associação de Combustível: Não\nMulti-bandeira (Crédito / Débito): Sim\nAtualmente ele transaciona os cartões: Multi-bandeira, Sicredi\nDados e códigos Solicitados ( CÓD. ESTABELECIMENTO e TERMINAL VIRTUAL)\nEXEMPLO\nCÓD. ESTABELECIMENTO = 91750372\nTERMINAL VIRTUAL = TFl13595\nImagem abaixo como é inserido na sitef"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Adquirentes e Cartões (TEF)",
+  "pergunta": "Como funciona «CARDSE ( Ticket log/GoodCard, PIX, PicPay, Senff, GreenCard, Wizeo e Pluxee, TruckPag, Flex Frota ETC…)» em «Adquirentes e Cartões»?",
+  "resposta": "Obs: Este módulo contém varias autorizadoras\nhttps://youtu.be/o75uXhMUP5I\nAssociação de Combustível: Sim\nMulti-bandeira (Crédito / Débito): Não\nCartão Especifico no Multi-bandeira: Sim ( GoodCard, Greencard, Verocard, Senff, Megavale, Volus, PicPay Adquirencia)\nAtualmente ele transaciona os cartões:\nAccentiv, Aspeb, Ticket Log, Goldi Card, Fleet Card, Day Card, Green Card Frota, Verde Card, Good Card, JGV, RVCards, Rede Use, SoftLab, NuCash, Veloe, IzPay, Banco Pan, Wizeo, Pluxee, Valorem, Vee PassePag LivCard Mercado Pago MoneyPag BorbaNet Soul Pay Zoop Sled Tecpay Linx iti(itau) SocialPay RedePay JCN Verocard Fancard http://Pag.Ai Sub CredPag XPago TruckPag FixPay ConPay BeeVale PulsarPay Audax BrinksPay SiapNet PicPay CD Mooz Wenov Acqio ABM Cash PagSeguro-PagBank Meu Vale Vegascard Bk Bank Oro Card Ideal Uauh ConnectyPay Brasil Cash ZoomPay Ebanx AME Digital 008 Card Lift SC3 PayNet UpBrasil Bamex BelloCard Sem Parar > CTF Frota ViaSoft Cash Berti ComproPay PayGo Zema Nova Era Wynk Pay Face Sysprocard SenffMultibandeira Senff SomaPay Rappi Banco 24 Horas Bracov Valecon Card Famili Card Hello Conductor Cornershop FastPay Ticket Convenix Infocards BsCash http://Pag.Ai Adquirente Bitz Gopoints Compusis Intellisys BigCard CSE Volus Mury…\nDados e códigos Solicitados\nAlguns códigos de estabelecimentos, são preenchidos automaticamente, outros são preenchidos com Zero + CNPJ, e outros, são uma quantidade de caracteres e completando o espaço com Zeros.\nAlguns cartões que passam dentro de autorizadoras\nPLUXEE passa dentro do WIZEO\nONECARD passa dentro do COMPUSIS\nFLEX FROTA passa dentro do REDE USE\nNUTRICARD passa dentro do BONUSCRED-NUTRICARD\nVELOZCARD passa dentro do ORGPAY\nROTACARD passa dentro do GREEN CARD"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Adquirentes e Cartões (TEF)",
+  "pergunta": "Como funciona «CIELO ( Multi-bandeira, Alelo e Veloe Go, Visa Flex Card)» em «Adquirentes e Cartões»?",
+  "resposta": "https://youtu.be/98xWzmCE_HQ\nAssociação de Combustível: Não\nMulti-bandeira (Crédito / Débito): Sim\nCartão Especifico no Multi-bandeira: Sim ( ALELO)\nAtualmente ele transaciona os cartões: Multi-bandeira, Alelo Auto, Alelo Alimentação, Alelo Beneficio, Alelo Refeição, Flex car visa vale, Sodexo, VR\nDados e códigos Solicitados ( TERMINAL LÓGICO)\nEXEMPLO\nOs números fornecidos pela Cielo “ TERMINAL LÓGICO”, tem um padrão para utilizar no tef.\nEle sempre começa com 41 ou 42, e vem entre 8 a 9 caracteres, fora isso é para POS\n41121489 ou 41121489-3\n42121489 ou 41121489-8\nImagem abaixo como é inserido na sitef\nObservações Importantes\nAté o momento, no tef, os cartões ALELOS só transacionam no modulo da CIELO na sitef express.\nPrecisa solicitar uma carga full da cielo.\nPara solicitar, precisa preencher os dados abaixo, e abrir um chamado na quality no setor TEF.\nPara utilizar o tef da quality com adquirente cielo, certifique-se que o cliente não tenha um tef com adquirente cielo ativo, porque no momento que solicitar a carga full para cielo, o antigo tef vai parar de funcionar.\nEXEMPLO DOS DADOS DO EMAIL\nDados do cliente\nRazão social: Empresa Fulanos\nCnpj: 01.123.456/0001-78\nEstado: ES\nNúmero lógico: 41121489-3\nIntegradora: ( Sitef Software express)\nEmail: edson.fulano@hotmail.com.\nAo encaminhar o email para o suporte da quality, para enviar para cielo, se os dados estiverem todos corretos, irá receber esse retorno da cielo:\nRecebendo esse email, solicite o setor da quality para dar uma carga no módulo da cielo na sitef.\nOBSERVAÇÃO: Se no cliente, estiver funcionando um TEF (terceiros) com adquirente CIELO funcionando, no momento que solicitar a carga full para cielo, os cartões da cielo do outro tef vão parar de funcionar.\nEntão, é importante informar isso para os clientes e revendas."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Adquirentes e Cartões (TEF)",
+  "pergunta": "Como funciona «COMPROCARD» em «Adquirentes e Cartões»?",
+  "resposta": "Associação de Combustível: Não\nMulti-bandeira (Crédito / Débito): Não\nAtualmente ele transaciona os cartões:\nDados e códigos Solicitados ( CÓDIGO ESTABELECIMENTO)\nEXEMPLO\nCÓDIGO ESTABELECIMENTO = 182742\nImagem abaixo como é inserido na sitef"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Adquirentes e Cartões (TEF)",
+  "pergunta": "Como funciona «CTF FROTA ( Sem parar)» em «Adquirentes e Cartões»?",
+  "resposta": "Associação de Combustível: Sim.\nMulti-bandeira (Crédito / Débito): Não\nAtualmente ele transaciona os cartões: Sem parar.\nDados e códigos Solicitados ( CÓDIGO ESTABELECIMENTO)\nEXEMPLO\nCÓDIGO ESTABELECIMENTO = 101554010437403"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Adquirentes e Cartões (TEF)",
+  "pergunta": "Como funciona «FITCARD ( Neo, Prime, Link)» em «Adquirentes e Cartões»?",
+  "resposta": "https://youtu.be/meELZIrHoTc\nAssociação de Combustível: Sim.\nMulti-bandeira (Crédito / Débito): Não\nAtualmente ele transaciona os cartões: Fitcard, Link frota, Neo, Prime combustível.\nDados e códigos solicitados ( CÓDIGO ESTABELECIMENTO)\nEXEMPLO\nCÓDIGO ESTABELECIMENTO = 1302184166\nImagem abaixo como é inserido na sitef\nOBSERVAÇÃO: Poucas vezes, o código vem diferente, mas, maioria dos códigos de estabelecimento do módulo Fitcard começam com 130."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Pix / TEF - Bancos e Dados para Configuração",
+  "pergunta": "O que é «Pix / TEF - Bancos e Dados para Configuração» e como funciona?",
+  "resposta": "Abaixo, estão os bancos homologados na Sitef ( FEPAS) até o momento.\nAtualizado: 01/02/2025\nhttps://youtu.be/WOxricJ2AR8\nAlguns bancos empregam diferentes tipos de dados e procedimentos específicos. Enquanto alguns requerem apenas a chave PIX, outros necessitam validar o CNPJ, alguns exigem o CLIENT ID e CLIENT SECRET, e há aqueles que demandam autorização no portal do banco. Após o preenchimento dos dados no sitef, é realizado um teste de validação do PSP. Nesse estágio, ocorre a comunicação entre o sitef e o banco para validar o PSP.\nDADOS DOS BANCOS HOMOLOGADOS NA SITEF\nPara auxiliar o cliente na solicitação dos dados bancários, fornecemos as seguintes informações:"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Pix / TEF - Bancos e Dados para Configuração",
+  "pergunta": "Como funciona «Itaú Unibanco S.A» em «Pix / TEF - Bancos e Dados para Configuração»?",
+  "resposta": "Dados Solicitados\nObservação: O cliente precisa liberar no portal do banco Itaú, quando selecionar o parceiros, precisa Encontrar ou escrever FISERV"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Pix / TEF - Bancos e Dados para Configuração",
+  "pergunta": "Como funciona «Sicoob S.A» em «Pix / TEF - Bancos e Dados para Configuração»?",
+  "resposta": "Dados Solicitados\nObservação: Para validar um CNPJ, é necessário solicitar os dados CLIENT ID e CLIENT SECRET."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Pix / TEF - Bancos e Dados para Configuração",
+  "pergunta": "Como funciona «Sicredi» em «Pix / TEF - Bancos e Dados para Configuração»?",
+  "resposta": "Dados Solicitados\nOBS: O que precisa validar cnpj, pode solicitar os dados CLIENT ID e CLIENT SECRET"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "TEF de Terceiros",
+  "pergunta": "O que é «TEF de Terceiros» e como funciona?",
+  "resposta": "Esta página destina-se a fornecer informações sobre alguns TEF que possuem integração com o webPosto.\nÉ necessário entrar em contato com o setor comercial para solicitar o contrato do TEF para terceiros.\nO suporte da Quality está disponível para orientar sobre o local onde a configuração deve ser realizada, a fim de permitir que o TEF de terceiros se conecte ao WebPosto PDV.\nA responsabilidade de fornecer as informações necessárias para preencher os campos de configuração no retaguarda, é da empresa responsável pelo TEF.\nAté o momento, esses são os TEF que tem integração com o webPosto.\n- SITEF\n- CAPPTA\n- AUTTAR\n- PAYGO\n- D-TEF\nNa chave TEF-TIPO DE GERENCIADOR TEF, vai encontrar as gerenciadoras SITEF, CAPPTA, AUTTAR E PAYGO. a única que não vai aparecer é o DTEF, para aparecer, precisa inserir no banco local para aparecer no retaguarda.\nAbaixo, está a select para inserir o DTEF no banco local para aparecer no retaguarda.\nselect * from configpista c where c.descricao like '%gerenciador%' and grupo = 'TEF'\nLocalize o PDV aonde estará o DTEF “ codpdv'\nValor_ configuracao e escreva DTEF integracaoweb e coloque N\nE depois de salvar, feche o Retaguarda e abra, e selecione o pdv e na chave TEF-TIPO DE GERENCIADOR TEF, vai está aparecendo DTEF.\nNa imagem abaixo, são apresentadas as chaves TEF no RETAGUARDA.\nNo RETAGUARDA, em CADASTRO> PDV>, e selecione o pdv que vai utilizar o TEF.\nABA CONFIGURAÇÃO DO PDV\nFiltra ou pesquisa por “TEF” e utiliza a barra de rolagem para visualizar todas as chaves TEF.\nPosteriormente, o técnico terceirizado preencherá os campos necessários com os dados em sua posse.\nE em alguns tef de terceiros, a configuração é no PDV onde vai está o pinpad."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Revenda / TEF",
+  "pergunta": "O que é «Revenda / TEF» e como funciona?",
+  "resposta": "Esta página foi criada especialmente para você, nosso parceiro, com o objetivo de facilitar a consulta e orientação na nossa base de conhecimento no setor TEF da Quality Automação. Utilize este espaço dedicado para acessar informações importantes e obter suporte de forma rápida e eficiente. Estamos aqui para ajudar você a alcançar o sucesso!"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Revenda / TEF",
+  "pergunta": "Como funciona «SUPORTE SETOR TEF» em «Revenda / TEF»?",
+  "resposta": "Voltar para o Índice\nO suporte ao cliente da nossa empresa está aqui para ajudar você! O SETOR TEF, criou um processo simples e eficaz para você, de como iniciar o chat e encontrar informações necessárias acessando a nossa base de conhecimento CONFLUENCE CONTEÚDO TEF\nA comunicação do TEF entre o computador e o pinpad depende de uma conexão estável e configurada corretamente. Para garantir um ótimo desempenho, é essencial que o computador esteja funcionando adequadamente, com sistema operacional atualizado e sem erros; que o pinpad esteja conectado corretamente e em bom estado; e que a rede de internet seja estável, sem interrupções. Além disso, é importante que o software do TEF esteja configurado e atualizado, evitando falhas de comunicação ou lentidão no processamento das transações."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Revenda / TEF",
+  "pergunta": "Como funciona «Nosso Suporte Técnico» em «Revenda / TEF»?",
+  "resposta": "Nosso suporte técnico é moldado para atender cada chamado de forma personalizada, seja por ligação, chat ou acesso remoto. Caso o cliente não compreenda completamente no chat, realizamos uma ligação para garantir maior clareza. Importante ressaltar que não fornecemos suporte para equipamentos como pinpads, computadores, internet, sistemas operacionais ou TEF de terceiros. Trabalhamos com uma tolerância de 15 minutos aguardando a comunicação do cliente. Se não houver retorno nesse período, realizamos uma tentativa de contato por telefone. Caso ainda não obtenhamos resposta, o chamado será finalizado. Nosso compromisso é oferecer um atendimento eficiente e direcionado.\nIniciando o Chat no Setor TEF\nAntes de abrir o chat: Por favor, verifique se o problema é temporário. Por exemplo, se algo apresentou falhas pela manhã e depois voltou ao normal. Além disso, explore nossa lista de exemplos de problemas e soluções. Muitas vezes, você pode encontrar a resposta rapidamente, sem precisar aguardar atendimento.\nAo iniciar o chat: Para agilizar o atendimento, siga estas orientações:\n1. Informe seu nome, a empresa onde trabalha e o CNPJ do estabelecimento.\n2. Explique a situação com clareza, indicando:\n  - Se é uma instalação nova ou um sistema que já funcionava e parou.\n  - Se o pinpad está ligado ou tela de modo de configuração\n  - Se o problema ocorre em todos os terminais TEF ou apenas em alguns.\n  - Se houve alguma alteração recente no PDV, como formatação, troca de máquina, queda de energia, entre outros.\n  - Quando o problema começou e com qual frequência ocorre.\n3. Sempre que possível, compartilhe detalhes adicionais, como fotos, vídeos e áudios. Esses materiais são essenciais para entendermos melhor o cenário.\nTodo o material enviado será analisado com cuidado para garantir uma solução eficiente e rápida para o problema."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Revenda / TEF",
+  "pergunta": "Como funciona «Política de Conduta no Atendimento ao Suporte» em «Revenda / TEF»?",
+  "resposta": "No atendimento ao suporte, não é tolerado nenhum tipo de desrespeito, seja por parte do cliente ou do atendente. Nosso objetivo é manter uma comunicação clara, respeitosa e profissional. Em situações de desrespeito, advertimos a parte envolvida e, se o comportamento inadequado persistir, o chamado poderá ser imediatamente finalizado. Ações que podem levar ao encerramento do atendimento incluem linguagem ofensiva, ameaças, recusa em colaborar ou seguir orientações, e qualquer outra conduta que comprometa o respeito mútuo e o andamento do suporte. Valorizamos a cordialidade como base para uma solução eficiente.\nSolicitamos que sigam todas as instruções com atenção, mesmo que pareçam repetitivas ou extensas. Cada etapa é essencial para assegurar que o atendimento seja concluído com sucesso. Sua colaboração é fundamental para podermos ajudá-los da melhor maneira possível.\nAgradecemos pela compreensão e confiança em nosso suporte!"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Revenda / TEF",
+  "pergunta": "Como funciona «Solicitação de TEF da Quality» em «Revenda / TEF»?",
+  "resposta": "Voltar para o Índice\nOBSERVAÇÂO: É extremamente importante informar se o cliente utiliza algum sistema de TEF (Transferência Eletrônica de Fundos) de outra empresa no estabelecimento.\nÉ essencial considerar esta informação para realizar qualquer tipo de integração no sistema do cliente.\nPontos a serem observados:\nCompatibilidade: Verificar a compatibilidade entre nossos sistemas e o TEF da empresa utilizada pelo cliente.\nDuplicação de cnpj: autorizando a duplicação do cnpj em nosso servidor sitef ( Prazo de até 2 dias úteis para a liberação).\nSuporte Técnico: Quaisquer questões técnicas relacionadas ao TEF devem ser direcionadas ao suporte da empresa fornecedora do TEF.\nPara solicitar o TEF da Quality Automação, por favor, enviem um e-mail para tef@webposto.com.br com a planilha preenchida corretamente e com todos os dados necessários.\nA planilha deve conter as seguintes informações:\n- Dados completos do cliente\n- Informações das adquirentes\n- Indicação de Multi-bandeiras\n- Quantidade de terminais ( Pinpad - equivalente a quantidade de OTP)\nCertifiquem-se de que todos os campos estejam preenchidos corretamente para agilizar o processamento da sua solicitação. Estamos à disposição para ajudar com qualquer dúvida.\nAtenciosamente, Equipe Quality Automação"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Revenda / TEF",
+  "pergunta": "Como Preencher a Planilha?",
+  "resposta": "Imagem da planilha ( Solicite ao comercial da Quality)\nPara obter esta planilha, você pode solicitá-la por e-mail para o setor comercial ou baixá-la clicando no botão ao lado. Clique Aqui\n\"Informamos que a obtenção de códigos lógicos, códigos de estabelecimentos e quaisquer dados necessários relacionados as adquirentes de cartões para utilização no sistema TEF é de total responsabilidade do cliente final. A empresa Quality é responsável apenas pelo cadastro dos dados fornecidos.\"\nhttps://www.youtube.com/watch?v=_CltL35-fXk\nSe alguma adquirente solicitar algumas informações sobre o tef da Quality, informe os dados abaixo.\nEmpresa: Quality Automação\nTelefone: (27) 3062-5275\nEmail: suporte@webposto.com.br\nSistema: WebPosto\nIntegradora TEF: Sitef Software Express\nComunicação: Via VPN ( não tendo essa opção, informe Comunicação IP)"
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Revenda / TEF",
+  "pergunta": "Como funciona «Informações Sobre Virada de Sistema / TEF» em «Revenda / TEF»?",
+  "resposta": "Voltar para o Índice\nGostaríamos de destacar alguns cuidados e precauções importantes a serem observados durante a transição de sistema TEF, a fim de garantir uma migração tranquila e bem-sucedida:\n1. Verifique a Utilização de TEF\n  - Confirme se o cliente utiliza um sistema de TEF. Caso afirmativo, verifique se ele continuará com o mesmo TEF após a migração. Além disso, confirme se o sistema de TEF utilizado é homologado pelo WEBPOSTO.\n2. TEF de Terceiros\n  - Caso o cliente mantenha um TEF de terceiros, é importante informar que a Quality não tem acesso aos dados de comunicação durante a instalação, nem oferece suporte após a implementação. Isso inclui atividades como carga de tabela, atualização de DLL, inclusão de número lógico no adquirente e visualização de vendas ou movimentos.\n3. Mudança para o TEF da Quality ou adquirindo pela primeira vez\n  - Se o cliente desejar mudar o sistema de TEF ou adquirir um novo, solicite todos os dados necessários com antecedência, preferencialmente algumas semanas antes da virada de sistema. Preencha a planilha correspondente e envie para o e-mail tef@webposto.com.br. Aguarde o retorno com o número da loja e OTP, confirmando que o cadastro do cliente foi criado no SiTef.\nEsses cuidados são fundamentais para garantir uma transição eficiente e sem contratempos.\nAbaixo, imagem do email das informações\nDuplicação de CNPJ: Nesse caso, Ao realizar o cadastro na Sitef, há informação que este CNPJ pertence a carteira de outro integrador: Sendo assim, é necessário que o cliente nos envie um e-mail autorizando a duplicação do cnpj em nosso servidor sitef Segue texto de exemplo: ” Eu, \"fulano de tal\" responsável pelo cnpj \"00.000.000/0000-00\" autorizo a duplicação do cnpj pela empresa Quality Automação Ltda.”. OBS: autorizando a duplicação do cnpj em nosso servidor sitef ( Prazo de até 2 dias úteis para a liberação )."
+ },
+ {
+  "modulo": "TEF",
+  "assunto": "",
+  "pagina": "Revenda / TEF",
+  "pergunta": "Como configurar «Revenda / TEF»?",
+  "resposta": "Voltar para o Índice\nA instalação completa do sistema TEF consiste em 3 etapas, configuração no portal da SITEF, configuração no retaguarda e a i nstalação no pdv onde vai ter o pinpad conectado.\nSeguindo e configurando essas 3 etapas corretamente, o processo de configuração e instalação do sistema tef no WebPosto, será finalizado com sucesso.\n1º - Configuração no portal da sitef ( Suporte da Quality que faz a configuração na Sitef)\nEssa configuração é feita com base nos dados da planilha preenchida, com as informações corretas, vai ser preenchido os dados das adquirentes e cartões nos módulos na sitef.\nNas configurações no portal da sitef, não é feito nada relacionado a valores como desconto e ajuste de preço.\nTodas as negociações de valores, contas, bancos e taxas, já são ajustadas entre cliente e adquirente.\nVídeo do 1º processo de configuração de conforme feito no portal da SITEF ( processo é feito pelo pessoal da Quality ou revendas que tiveram treinamento e possuem usuário no portal).\nhttps://youtu.be/1aBBiGGVHkw\nCadastro do cliente criado na sitef\nCadastro do código de estabelecimento da adquirente no modulo informado\nSe for liberado associação de produtos da adquirente solicitada.\nAplicar Carga de Tabelas no modulo solicitado\nVerificar se aparece os bins dos cartões ( Os cartões) no visualizador de tabelas\nRotear o Multi-bandeiras para adquirentes solicitadas\nEssa primeira etapa foi finalizada com sucesso. Foi feito a criação do cadastro, número lógico no modulo, carga de tabela e confirmado no visualizador de tabelas e roteamento do Multi-bandeiras.\nEssas configurações no portal da sitef, são feitas pelo setor do TEF da Quality e também é disponível para Revendas, depois de um treinamento.\n2º - Configuração no Retaguarda\nNessa etapa, é feita a configuração no retaguarda do Webposto, será preenchido alguns campos no configPDV no pdv que vai utilizar o pinpad."
+ }
+]

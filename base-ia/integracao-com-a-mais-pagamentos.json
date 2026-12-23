@@ -1,0 +1,170 @@
+[
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Integração com a Mais Pagamentos",
+  "pergunta": "Como funciona a integração «Integração com a Mais Pagamentos» com o webPosto?",
+  "resposta": "- Mais Pagamentos\n- PIX Integrado\n- Operações PIX\n- PIX Cobrança\n- PIX SaqPay"
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Mais Pagamentos",
+  "pergunta": "Como funciona a integração «Mais Pagamentos» com o webPosto?",
+  "resposta": "A Mais Pagamentos é uma empresa de tecnologia financeira (fintech), por meio de suas integrações e APIs, a Mais Pagamentos possibilita que empresas realizem e acompanhem transações de forma automatizada, facilitando processos como recebimento, conciliação e gestão dos pagamentos."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Mais Pagamentos",
+  "pergunta": "Como funciona «Aplicativo» em «Mais Pagamentos»?",
+  "resposta": "A Mais Pagamentos tem algum aplicativo? Quais informações ele oferece? Como tenho acesso?\nO aplicativo PagPixStore está disponível somente para visualização das 10 últimas transações e cobranças.\nPara registrar:\nNo Portal Mais Pagamentos: Vai na *aba Contas* / Clicar no *QrCode* / Vai gerar o QrCode na tela.\nNo Aplicativo: Na página inicial do APP / Clicar no QrCode / Vai abrir a câmera / Apontar para o QrCode da tela do computador."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Mais Pagamentos",
+  "pergunta": "Como funciona «Relação de Bancos e Adquirentes Homologados para Transacionar PIX via Mais Pagamentos» em «Mais Pagamentos»?",
+  "resposta": "- Banco do Brasil\n- Cielo\n- Itaú\n- Getnet\n- Sicredi\n- Saqpay\n- Santander"
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Integrado",
+  "pergunta": "Como funciona a integração «PIX Integrado» com o webPosto?",
+  "resposta": "Atenção!\nPara utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Integrado",
+  "pergunta": "Como funciona «Copiar ID Conta» em «PIX Integrado»?",
+  "resposta": "Após o contato com o setor comercial e com a conta aberta, acesse o site para copiar o ID Conta para ser utilizado no cadastro de conta no webPosto.\nSolicite ao suporte mais pagametos o ID da conta."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Integrado",
+  "pergunta": "Como funciona «Cadastro de Conta» em «PIX Integrado»?",
+  "resposta": "Para vincular o webPosto à conta da Mais Pagamentos, cole o ID Conta copiado em ID Mais Pagamentos em Cadastro > Movimento > Contas.Marque os campos Conta Bancária, Recebe Transferência e Ativo, essenciais para a integração."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Integrado",
+  "pergunta": "Como funciona «Chave PIX» em «PIX Integrado»?",
+  "resposta": "Solicite ao setor comercial do Mais Pagamentos a chave PIX para vincular ao PDV.\nA chave Pix fica disponível no portal Mais Pagamentos, ao qual somente o Mais Pagamentos tem acesso."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Integrado",
+  "pergunta": "Como configurar «PIX Integrado»?",
+  "resposta": "Vincular a chave PIX e o ID Conta aos PDV’s que irão utilizar o PIX integrado, com o Grupo PIX filtrado, colar a ID Conta em [PIX-Conta] e chave PIX em [PIX-Chave] em Cadastro > Setores > PDV > Seleciona o PDV > Configurações > Filtra o grupo PIX.Também é possível configurar o valor mínimo da transação PIX na chave\n[PIX-Valor Mínimo]."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Integrado",
+  "pergunta": "Como funciona «Cadastro de Prazos» em «PIX Integrado»?",
+  "resposta": "Caso o cliente não tenha o prazo Transferência Bancária criado, é necessário criar e após isso, vincular clientes que utilizarão o PIX em Cadastro > Movimento > Prazos."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Integrado",
+  "pergunta": "Como configurar «PIX Integrado» (Configuração dos Planos de Contas em Transações Financeiras)?",
+  "resposta": "É necessário configurar a Taxa de Transferência conforme a imagem abaixo.\n1 - Configurações;\n2 - Transações Financeiras;\n3 - Inserir os planos de conta referente a Taxa de Transferência;\n4 - Transferência Bancária."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Operações PIX",
+  "pergunta": "Como funciona a integração «Operações PIX» com o webPosto?",
+  "resposta": "Atenção! Para utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração.\nCom as configurações realizadas conforma acima, o webPostoPDV já está habilitado para receber pagamentos via QRCode do webPostoPIX.\nNa tela irá aparecer um QRCode para pagamento e clicando em F6 - Copia e Cola, é possível copiar e colar o link do pagamento."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Operações PIX",
+  "pergunta": "Como funciona «PIX Pré-Pago / Pré-venda» em «Operações PIX»?",
+  "resposta": "Essa opção permite ao usuário realizar um PIX antes da venda, pois o sistema irá enviar um SMS ou emitir um cupom com os dados para realizar a operação."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Operações PIX",
+  "pergunta": "Como funciona «Cadastro de Funcionário» em «Operações PIX»?",
+  "resposta": "Verificar as permissões associadas ao PIX Pré-Venda no cadastro de função ou funcionário.\nAo consultar clique em PIX Pré-Venda.\nPreencha a descrição e insira o valor desejado e clique em [Incluir]\nApós incluso, é possível enviar um SMS, enviar por e-mail, reimprimir, ou copiar e colar o link para quem for realizar o PIX.\nFeito isso, assim que o pagamento for realizado será marcada flag \"Pago\" e basta clicar em [Incluir]\nVoltando para a tela de vendas em \"Forma de Pagamento\", selecionar [PIX Pré-Pago]\nApós selecionado a opção [2] - PIX Pré-Pago clique em confirmar e será exibida a linha, então é só selecionar e clicar em utilizar.\nPronto, lançamento realizado! Agora é só clicar em [Confirmar]"
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Operações PIX",
+  "pergunta": "Como funciona «PIX - Últimas Transações» em «Operações PIX»?",
+  "resposta": "Nesta tela no Menu Outros-[F5] é possível visualizar as 10 últimas transações que caíram na mais Pagamentos.\nTambém poderá reimprimir o comprovante."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Operações PIX",
+  "pergunta": "Como funciona «Visualizar em Mov. Conta» em «Operações PIX»?",
+  "resposta": "Em Movimentação de Conta é possível visualizar os pagamentos realizados via PIX."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "Operações PIX",
+  "pergunta": "Como funciona «PIX Copia e Cola» em «Operações PIX»?",
+  "resposta": "Existe a opção para copiar e colar o PIX (PIX Copia e Cola) na tela do QRCode do webPostoPIX e na tela de PIX Pré-Venda. Basta clicar na Opção e copiada a chave."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Cobrança",
+  "pergunta": "Como funciona a integração «PIX Cobrança» com o webPosto?",
+  "resposta": "O PIX Cobrança representa uma alternativa inovadora para receber uma Fatura no webPosto (originada de uma Duplicata em Títulos a Receber > Duplicatas). Esse processo resultará na geração de um QR Code tanto na Fatura Financeira quanto no DANFE. Para realizar essa ação, basta seguir as etapas de configuração a seguir.\nAtenção!\nPara utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração.\nEm Cadastro do Cliente para gerar o QRCode, Juros, Multa, Redução e Desconto, configuração vinculada com o Cadastro de Conta e ao selecionar a Conta preencher as informações de ID PagPixBank e o tipo de juros, valores de juros, multa, redução e desconto em Dados.\nE em Clientes, vincular clientes na aba de PagPixBank no cadastro de Contas.\nA implementação só será possível se a Duplicata e/ou NFe vinculada a uma Duplicata não esteja vencida, caso esteja vencida será exibida uma mensagem para o usuário informando ao mesmo que não é possível gerar cobrança Pix de duplicata vencida."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Cobrança",
+  "pergunta": "Como funciona «PIX Cobrança na Fatura Financeira» em «PIX Cobrança»?",
+  "resposta": "Após o pagamento do PIX a duplicata a receber será baixada com o status “Recebida”."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX Cobrança",
+  "pergunta": "Como funciona «Realizar Cobrança em Lote» em «PIX Cobrança»?",
+  "resposta": "No módulo de cobrança do painel do cliente, foi adicionado uma funcionalidade para gerar cobrança em lote, realizando o upload de um CSV com os dados das cobranças, contendo também um botão para download de um modelo CSV para preenchimento do cliente."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "PIX Cobrança",
+  "pagina": "Erro ao gerar o QRcode do PagPix Cobrança",
+  "pergunta": "Como resolver «Erro ao gerar o QRcode do PagPix Cobrança»?",
+  "resposta": "Solução: o endereço do cliente precisa estar devidamente configurado, onde por vezes está com o CEP sem o tamanho completo (Ex: 00.000-000)\nObservação: o campo número pode estar preenchido como \"SN\""
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX SaqPay",
+  "pergunta": "Como funciona a integração «PIX SaqPay» com o webPosto?",
+  "resposta": "Este manual orienta a configuração e uso da integração entre o PIX da SaqPay e o Mais Pagamentos no webPosto, habilitando o recebimento via PIX com QR Code na tela de Troca de Valores do PDV e o saque do caixa em Dinheiro após a confirmação do pagamento.\nNecessário entrar em contato com o comercial informando os dados: CNPJ, ClientId e ClientSecret"
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX SaqPay",
+  "pergunta": "Como configurar «PIX SaqPay»?",
+  "resposta": "O SaqPay não possui chave PIX sendo necessário preencher com um “.”.\nPIX-ATIVO: SIM\nPIX-Chave:."
+ },
+ {
+  "modulo": "Integração com a Mais Pagamentos",
+  "assunto": "",
+  "pagina": "PIX SaqPay",
+  "pergunta": "Como funciona «Fluxo de funcionamento no webPostoPDV na tela de Troca de Valores» em «PIX SaqPay»?",
+  "resposta": "Acesse a tela de Troca de Valores (Ctrl + Alt + T) e ao clicar em F12 - Transferência Bancária na tela de Troca de Valores para Entradas, o sistema agora:\n1. Exibe a tela de seleção de prazo (caso haja mais de um configurado para transferência bancária)\n2. Apresenta 3 opções de tipo de transferência:\n  - PIX – Gera QR Code com base nas configurações do Mais Pagamentos.\n  - PIX Pré-pago – Utiliza crédito PIX disponível\n  - Lançamento Manual (PIX/TED/DOC) – Permite informar dados manualmente, sem QR Code\n3. O usuário poderá registrar a saída com Dinheiro ou qualquer outra forma disponível.\nQualityPDV_PAF_QP_t4o55JDdjc.mp4"
+ }
+]

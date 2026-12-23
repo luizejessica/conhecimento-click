@@ -1,0 +1,58 @@
+[
+ {
+  "modulo": "Portal Contábil",
+  "assunto": "",
+  "pagina": "Portal Contábil",
+  "pergunta": "O que é «Portal Contábil» e como funciona?",
+  "resposta": "Acesse o Portal Contábil\n- Acessando o Portal Contábil"
+ },
+ {
+  "modulo": "Portal Contábil",
+  "assunto": "",
+  "pagina": "Acessando o Portal Contábil",
+  "pergunta": "O que é «Acessando o Portal Contábil» e como funciona?",
+  "resposta": "O Portal Contábil oferece autonomia à contabilidade que presta serviços aos postos que utilizam o sistema webPosto. Isso permite visualizar relatórios fiscais, gerar e baixar documentos, eliminando a necessidade da contabilidade solicitar periodicamente o envio de relatórios, documentos e arquivos fiscais. Para acessar o Portal, clique no link: https://qualityautomacao.com.br/contabil/\nAtenção! Para utilizar é necessário entrar em contato com o setor comercial para liberar o contrato de integração.\nEm Administração > Integrações > Integração após o time do comercial liberar o contrato será exibida a linha do Portal Contábil."
+ },
+ {
+  "modulo": "Portal Contábil",
+  "assunto": "",
+  "pagina": "Acessando o Portal Contábil",
+  "pergunta": "Como funciona «Cadastro do Acesso ao Portal» em «Acessando o Portal Contábil»?",
+  "resposta": "Para o Contador criar o acesso ao portal acesse o site e vá em Criar Conta napágina de login\nPreencha as todas as informações da contabilidade e do contador conforme abaixo e clique em Criar.\nPara acessar preencha o CPF e a senha criada e clique em Entrar.\nApós logar irá aparecer a tela inicial conforme abaixo:"
+ },
+ {
+  "modulo": "Portal Contábil",
+  "assunto": "",
+  "pagina": "Acessando o Portal Contábil",
+  "pergunta": "Como funciona «Vincular o Token a Filial» em «Acessando o Portal Contábil»?",
+  "resposta": "No canto superior direto próximo ao Usuário do Contador clique na seta e após em Copiar Token.\nNo sistema webPosto (Retaguarda) vá em Administração > Contadore cole o Token em Contabilidade, clique em [ … ] e depois emSalvar."
+ },
+ {
+  "modulo": "Portal Contábil",
+  "assunto": "",
+  "pagina": "Acessando o Portal Contábil",
+  "pergunta": "Como funciona «Cadastro de Colaborador» em «Acessando o Portal Contábil»?",
+  "resposta": "Se houver a necessidade de mais um Colaborador ter acesso ao Portal Contábil basta ir em Administração > Colaborador > Cadastrare realizar o cadastro deste Colaborador."
+ },
+ {
+  "modulo": "Portal Contábil",
+  "assunto": "",
+  "pagina": "Acessando o Portal Contábil",
+  "pergunta": "Como funciona «Arquivos Fiscais» em «Acessando o Portal Contábil»?",
+  "resposta": "Para gerar o SPED Fiscal por exemplo, vá em Arquivos Fiscais > SPED Fiscal,configure os filtros necessários e clique em Gerar. Após isso, o Arquivo irá aparecer em Home > Arquivos Gerados, abaixo na lista."
+ },
+ {
+  "modulo": "Portal Contábil",
+  "assunto": "",
+  "pagina": "Acessando o Portal Contábil",
+  "pergunta": "Como funciona «Documentos» em «Acessando o Portal Contábil»?",
+  "resposta": "Para baixar o arquivo com os Documentos Fiscais (Notas de Saída, Entrada, NFCe, SAT e etc) basta ir em Documentosselecionar os filtros e depois clicar em Gerar. Conforme o exemplo abaixo:"
+ },
+ {
+  "modulo": "Portal Contábil",
+  "assunto": "",
+  "pagina": "Acessando o Portal Contábil",
+  "pergunta": "Como funciona «Relatórios» em «Acessando o Portal Contábil»?",
+  "resposta": "Vá em Relatórios selecione os filtros e clique em Gerar, assim o sistema irá baixar um PDF do Relatório, conforme abaixo:"
+ }
+]

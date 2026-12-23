@@ -1,0 +1,331 @@
+[
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Cadastros WP Restaurante",
+  "pergunta": "Como fazer o cadastros WP Restaurante?",
+  "resposta": "Primeiro passo é acessar o menu Cadastro > PDV >Inserir. o PDV restaurante pode ser configurado como PDV principal ou auxiliar, dependendo da forma de negócio do cliente. Nesta tela o mais importante é cadastrá-lo como do tipo \"Conveniência\", as outras configurações desta tela estão de acordo com a necessidade do cliente.\nAgora basta acessar a aba de configurações para modificar as chaves pertinentes ao PDV restaurante. Para facilitar a configuração, filtre o grupo por restaurante. Todas as chaves mostradas são configuráveis do PDV restaurante, para o funcionamento é necessário ativar a chave [RES-Utiliza Restaurante]. As demais configurações são sobre a quantidade de mesas, comissão e couvert artístico que vão ser preenchidas de acordo com a necessidade do cliente.\nAinda nessa tela, é possível configurar a recolhedora de comandas (catraca), caso o cliente faça uso. Basta, na barra de pesquisa, procurar por ‘recolhedora’. Outras chaves pertinentes ao uso do PDV precisam ser configuradas, de acordo com a necessidade."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Cadastros WP Restaurante",
+  "pergunta": "Como funciona «Cadastros de Comanda» em «Cadastros WP Restaurante»?",
+  "resposta": "Se o restaurante faz controle de comandas, é necessário fazer o cadastro comandas no sistema. Acessando o menu Cadastro>Comanda, é possível fazer o cadastro uma por uma, ou inserir em lote. Caso tenha uma comanda de cortesia, ou comanda extraviada, basta selecionar a comanda e clicar em alterar para mudar o tipo de comanda."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Cadastros WP Restaurante",
+  "pergunta": "Como funciona «Cadastros de Complementos» em «Cadastros WP Restaurante»?",
+  "resposta": "Os complementos são cadastrados e podem ser adicionados aos produtos que serão vendidos no restaurante. Basta clicar em inserir, colocar uma descrição, vincular esses complementos ao produto que vai ser dado baixa no estoque e a quantidade, adicionar este complemento, e o valor dele."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Cadastros WP Restaurante",
+  "pergunta": "Que cuidados devo ter com «Cadastros WP Restaurante»?",
+  "resposta": "Observações de preparo diz respeito à forma de preparo dos pratos do restaurante, no menu webPosto > Cadastro > Observações de Preparo, clicando inserir, basta preencher com as informações da observação, não é necessário vincular a um produto."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Cadastros WP Restaurante",
+  "pergunta": "Como funciona «Cadastros Impressora de disparo» em «Cadastros WP Restaurante»?",
+  "resposta": "Caso o restaurante tenha impressora de pedidos na cozinha, é aqui onde ela é cadastrada e configurada. Basta clicar em inserir e preencher com informações do modelo e porta da impressora."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Cadastros WP Restaurante",
+  "pergunta": "Como funciona «Cadastro e produto» em «Cadastros WP Restaurante»?",
+  "resposta": "No cadastro de produto, ao cadastrá-lo sendo tipo “Kit”, a aba “Insumo” será habilitada. Nessa aba será habilitado os produtos que farão parte da composição deste kit, além de vincular complementos e observações de preparo previamente cadastrados."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Cadastros WP Restaurante",
+  "pergunta": "Como funciona «PDV Restaurante» em «Cadastros WP Restaurante»?",
+  "resposta": "Após fazer o cadastro do PDV e dos produtos referentes ao restaurante, basta instalar o PDV, procedimento é o mesmo que instalação do PDV pista ou conveniência. Ao abrir o PDV, ele estará com aparência do PDV restaurante."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Acessando e conhecendo PDV Restaurante",
+  "pergunta": "O que é «Acessando e conhecendo PDV Restaurante» e como funciona?",
+  "resposta": "- Tela inicial Restaurante\n- Conferência Restaurante\n- Fechamento de mesa no PDV Restaurante\n- Receber mesa Restaurante\n- NFCe/SAT Restaurante\n- Transferência de itens\n- Transferência de mesa\n- Desbloquear mesa Restaurante\n- Cancelar mesa no PDV Restaurante"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Acessando e conhecendo PDV Restaurante",
+  "pergunta": "Como funciona «Tela inicial» em «Acessando e conhecendo PDV Restaurante»?",
+  "resposta": "Após feita a configuração, acessando o PDV ele estará em modo restaurante, onde aparecerá as mesas.\nAo acessar uma mesa os itens da lista são exibidos"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Acessando e conhecendo PDV Restaurante",
+  "pergunta": "Como funciona «Abertura de mesa» em «Acessando e conhecendo PDV Restaurante»?",
+  "resposta": "Para abrir outra mesa basta digitar o número da mesa no campo e confirmar a operação.\nDepois basta inserir os itens pelo código ou descrição do produto e adicionar"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Acessando e conhecendo PDV Restaurante",
+  "pergunta": "Como funciona «Fechamento de mesa» em «Acessando e conhecendo PDV Restaurante»?",
+  "resposta": "Caso queira fechar a mesa para não inserir mais itens nela basta clicar em fechamento e colocar a quantidade de pessoas que irão pagar na hora do recebimento.\nAo clicar em Receber [F12], irá para a tela de pagamento, bastando selecionar o meio.\nAo confirmar o método de pagamento e o recebimento, a mesa será liberada, e sairá da tela.\nO PDV restaurante é somente uma tela sobreposta ao PDV conveniência, ao clicar em sair, o PDV restaurante será fechado direcionando para o PDV conveniência. Para retornar do PDV conveniência para o PDV restaurante, para usar o atalho [CTRL] + [ALT] + [R]\nhttps://youtu.be/-5-4EJx7fb0"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Tela inicial Restaurante",
+  "pergunta": "O que é «Tela inicial Restaurante» e como funciona?",
+  "resposta": "No PDV, o login pode ser feito de duas maneiras:\n- Digitando código de usuário e senha.\n- Usando a biometria.\nEssas congurações são feitas no Cadastro de funcionário no webPosto.\nApós o login e senha será aberto a tela inicial do Restaurante, onde mostrará as mesas."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Tela inicial Restaurante",
+  "pergunta": "Como funciona «Informações do PDVRestaurante» em «Tela inicial Restaurante»?",
+  "resposta": "1. Mesa - Campo de preenchimento com número da mesa a ser criada ou visualizada;\n2. Conferência - Impressão dos itens da mesa, com valor dos itens, couvert e comissão já inclusos se configurados;\n3. Fechamento - Fecha a mesa, bloqueando a adição de novos itens, e preparando para o recebimento;\n4. Receber - Dá baixa nos itens da mesa, perguntando o valor da comissão do garçom (se houve) e encaminha direto para os meios de pagamento;\n5. NFCe/SAT - Todas as notas fiscais do PDV, havendo filtragem e seleção;\n6. Conta - Ao preencher a numeração da mesa, a conta serve para selecioná-la ou cria-la;\n7. Transf. Itens - Transfere os itens de uma mesa a outra;\n8. Transf. Mesa - Transfere a mesa para outra já aberta;\n9. Desbloquear - Desbloquear mesa, antes bloqueada por fechamento;\n10. Cancelar - Cancela todos os pedidos da mesa;\n11. Campo - Local onde aparecerá as mesas existentes e seus respectivos valores."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Conferência Restaurante",
+  "pergunta": "O que é «Conferência Restaurante» e como funciona?",
+  "resposta": "Selecionando a mesa e clicando em conferência, o sistema irá imprimir a comprovante com os itens e valores adicionados à mesa.\nImpressão dos produtos da mesa com seu preço, e valor do couvert e comissão inclusos"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Fechamento de mesa no PDV Restaurante",
+  "pergunta": "O que é «Fechamento de mesa no PDV Restaurante» e como funciona?",
+  "resposta": "Em fechamento, o sistema irá bloquear a mesa e abrir a tela de fechamento parcial, onde pode ser selecionado a quantidade de pessoas na mesa, para dividir o valor, e ao confirmar irá imprimir o comprovante de consumo\nApós o fechamento aparecerá uma tela com os totais referentes a couvert, comissão e consumo da mesa, além de possibilitar saber o garçom responsável por ela, e a divisão da conta por pessoas.\nFechamento sem divisão de valores\nFechamento com divisão de valores\nApós a confirmar [F10] o sistema irá perguntar se deseja imprimir o comprovante de consumo"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Fechamento de mesa no PDV Restaurante",
+  "pergunta": "Como funciona «Importar mesa na tela principal no webPostoPDV» em «Fechamento de mesa no PDV Restaurante»?",
+  "resposta": "Para importar uma mesa, pressione o atalho Ctrl + Alt + M e, em seguida, insira o número ou o código de barras da mesa desejada. Os produtos serão automaticamente carregados na tela de venda."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Receber mesa Restaurante",
+  "pergunta": "O que é «Receber mesa Restaurante» e como funciona?",
+  "resposta": "Selecionando a mesa e clicando em receber, o sistema irá bloquear, efetuar o fechamento e imprimir o comprovante da mesa. Logo em seguida a tela de fechar venda será aberta para finalizar esta venda.\nSelecionando-o aparecerá a confirmação da mesa, e depois o valor da comissão.\nConfirmando a tela anterior, abrirá a tela de pagamento onde será selecionado a forma de pagamento e a confirmação dele."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Receber mesa Restaurante",
+  "pergunta": "Como funciona «Recebendo mesa com cliente a prazo no Restaurante» em «Receber mesa Restaurante»?",
+  "resposta": "Para ser possível identificar o cliente e receber com nota a prazo no restaurante é necessário alterar para “SIM” a seguinte chave na configuração do PDV: “PDV-Sempre Mostra Tela de Agregados”.\nAssim, ao clicar em “Receber” para fechar a mesa, o sistema vai abrir a tela de identificação do cliente, sendo possível selecionar um cliente cadastrado ou identificar um novo.\nPalavra chave e Link encurtado\nhttps://bit.ly/3KFNGlf\nRestaurante, PDV, prazo, cliente\n/"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "NFCe/SAT Restaurante",
+  "pergunta": "O que é «NFCe/SAT Restaurante» e como funciona?",
+  "resposta": "O NFCe/SAT mostra todas as notas do sistema webPosto, sendo possível filtrá-las.\nNo NFCe/SAT vemos alguns filtros ao início.\n1 - Seleção de data inicial e final; 2 - Filtragem por número da nota; 3 - Seleção entre notas autorizadas[F1] e em contingência[F2];\n4 - Seleção entre notas com erro[F3] e canceladas [F4]; 5 - Seleção entre notas com inutilizadas/denegadas[F5] e todas[F4]; 6 - Resultado das filtragens e pesquisa.\nLogo mais abaixo existem ações possíveis para a NFCe\n1 - Reimprimir a nota; 2 - Enviar nota selecionada; 3 - Enviar todas as notas; 4 - Corrigir todas as notas; 5 - Corrigir nota selecionada; 6 - Imprimir vale brinde para cliente; 7 - Sair do sistema NFCe/SAT;\n8 - Visualizar nota; 9 - Enviar por E-mail da NFCe/SAT; 10 - Corrigir cliente na nota; 11 - Itens Presentes na nota; 12 - Cancelar NFCe; 13 - Inutilizar NFCe; 14 - Imprimir Promissória."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Transferência de itens",
+  "pergunta": "Como fazer a transferência de itens?",
+  "resposta": "Transferência de itens permite eu passar itens de uma mesa para outra.\nSelecionando a mesa de destino e a transferência de itens, aparecerá a tela de movimentação, onde será necessário identificar a mesa de origem e os itens a serem realocados.\nApós a seleção basta clicar em Transferir para concluir a operação."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Transferência de mesa",
+  "pergunta": "Como fazer a transferência de mesa?",
+  "resposta": "A transferência de mesa permite mesclar mesas e mudar de numeração com os itens contidos nela.\nAo ir em transferência de mesa, será necessário estar selecionada a mesa de origem e logo após a de destino.\nDepois de selecionada a de destino, basta somente Transferir Mesa [F10] e terminará a ação"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Desbloquear mesa Restaurante",
+  "pergunta": "Como desbloquear mesa Restaurante?",
+  "resposta": "Desbloquear a mesa, permite que após o fechamento seja desfeita a ação e será possível adicionar itens ou remover.\nSelecionando a mesa e desbloqueando, aparecerá a mensagem de confirmação.\nApós confirmado a mesa está pronta para receber mais itens."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "Acessando e conhecendo PDV Restaurante",
+  "pagina": "Cancelar mesa no PDV Restaurante",
+  "pergunta": "Como cancelar mesa no PDV Restaurante?",
+  "resposta": "Cancelamento da mesa e dos itens vinculados. Ao clicar em Cancelar, a mesa e todos os itens associados a ela serão excluídos.\nDepois de confirmar o cancelamento a mesa será eliminada da tela."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração de Impressora de Disparo",
+  "pergunta": "Como fazer a configuração de Impressora de Disparo?",
+  "resposta": "Caso o Restaurante tenha impressora de pedidos na cozinha, é aqui onde ela é cadastrada e configurada. Basta clicar em inserir e preencher com informações do modelo e porta da impressora. A velocidade da porta e se Corta Papel ou não."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração de Impressora de Disparo",
+  "pergunta": "Como funciona «Vínculo dos Produtos» em «Configuração de Impressora de Disparo»?",
+  "resposta": "Na aba Produto poderá ser configurar os Produtos em Lote."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração de Impressora de Disparo",
+  "pergunta": "Como funciona «Cadastro de Produto» em «Configuração de Impressora de Disparo»?",
+  "resposta": "Deverá marcar a opção Envia Pedido Cozinha,e configurar a Impressora de Disparo (ou em lote conforme acima) conforme a imagem abaixo."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração de Impressora de Disparo",
+  "pergunta": "Como funciona «Faça o download do arquivo no SetupServiços» em «Configuração de Impressora de Disparo»?",
+  "resposta": "Crie a pasta webPostoImpressoraDisparona pasta Services, na máquina onde está instalado o PDV, e cole o arquivo no caminho C:\\Quality\\Services\\webPostoImpressoraDisparo conforme a imagem abaixo:"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração de Impressora de Disparo",
+  "pergunta": "Como funciona «Crie o atalho do Configurador do Serviço» em «Configuração de Impressora de Disparo»?",
+  "resposta": "Envie para a área de TrabalhowebPostoImpressoraDisparodepois insira CONFIGno destino, dentro de Propriedades no Atalho, clique em [Aplicar] e após [OK]\nAbra o atalho depois clique em Instalar Serviço e após Iniciar Serviço.\nApós configurado é possível imprimir os pedidos de cozinha conforme o exemplo abaixo:"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração de Impressora de Disparo",
+  "pergunta": "Como funciona «Cadastro de Impressora de Disparo para Abastecimento» em «Configuração de Impressora de Disparo»?",
+  "resposta": "O primeiro passo é cadastrar a Impressora de Disparo com o Modelo, Porta, Velocidade e se Corta Papel ou não."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração de Impressora de Disparo",
+  "pergunta": "Como funciona «Cadastro de Bico» em «Configuração de Impressora de Disparo»?",
+  "resposta": "No cadastro de Bico é necessário vincular a Impressora de Disparo em todos os bicos que se deseja utilizar a função.\nApós essas configurações é necessário realizar a instalação do serviço como consta em Serviço."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração de Impressora de Disparo",
+  "pergunta": "Como funciona «Cadastro para PDV Android, Auto atendimento e webpostopay no celular» em «Configuração de Impressora de Disparo»?",
+  "resposta": "Configurações necessárias para configurar a impressora de disparo para os dispositivos PDV Android e Auto atendimento, webpostopay no celular."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Recolhedora de Comandas",
+  "pergunta": "O que é «Recolhedora de Comandas» e como funciona?",
+  "resposta": "Atualmente o webPosto está homologado com as recolhedoras G7, TECNIBRA, MN, HENRY e MORPHEUS. A comunicação com o equipamento é feita via troca de arquivos XML ou comunicação direta."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Recolhedora de Comandas",
+  "pergunta": "Como configurar «Recolhedora de Comandas»?",
+  "resposta": "Configure as chaves destacadas abaixo:\n- Usa Recolhedora de Comandas = SIM\n- Tipo da Recolhedora de Comandas = G7 (para TECNIBRA utilizar o mesmo tipo)\n- Caminho dos Arquivos para Recolhedora de Comandas = C:\\[Pasta de XMLs da catraca]"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Recolhedora de Comandas",
+  "pergunta": "Como funciona «Catraca Recolhedora Morpheus (Proansi/Argus)» em «Recolhedora de Comandas»?",
+  "resposta": "Ao utilizar a catraca com o protocolo MORPHEUS não é necessário cadastrar as comandas no retaguarda, pois toda comanda impressa na entrada da catraca é gerado um XML no mesmo diretório que o PDV edita o XML para bloquear/desbloquear a comanda;\nAo passar pela entrada da catraca recolhedora, a mesma grava um XML com o prefixo W na pasta compartilhada com o PDV:\nExemplo do arquivo gerado pela catraca:\nO PDV, ao efetuar a leitura de uma comanda (impressa pela catraca), irá validar se a mesma está presente na pasta compartilha.\nSe a catraca não gerar o XML nesta pasta o PDV irá procurar a comanda na tabela comanda. Se caso não possuir cadastro irá apresentar uma notificação de Comanda inexistente.\nExemplo do XML lançado pela catraca:\nLembrando que este diretório será o mesmo configurado na chave de pista PDV-Caminho dos Arquivos para Recolhedora de Comanda;\nAtenção: a pasta compartilha deverá ficar visível e editável para todos os dispositivos. Pois todos os PDV’s e catraca irão comunicar-se por uma única pasta.\nO PDV ao inserir um consumo na comanda, irá ALTERAR o XML da comanda lida na pasta compartilhada que ficará com o prefixo A, e o evento igual a C (bloqueio):\nCaso a comanda seja finalizada via (pagamento ou cancelamento) o XML com terá seu evento alterado para “L”(livre);"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Recolhedora de Comandas",
+  "pergunta": "Como funciona «Chaves de PDV» em «Recolhedora de Comandas»?",
+  "resposta": "[PDV] PDV-Caminho dos Arquivos para Recolhedora de Comandas - IP da recolhedora com a porta [PDV] PDV-Tipo da Recolhedora de Comandas - Henry [PDV] PDV-Usa Recolhedora de Comandas - SIM"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Recolhedora de Comandas",
+  "pergunta": "Como funciona «Instalação do serviço» em «Recolhedora de Comandas»?",
+  "resposta": "Instalar o serviço nas versões do PDV\nAo baixar o serviço é necessário enviar o serviço para a área de trabalho e alterar o nome do arquivo adicionando CONFIG ao final do nome.\nAo salvar é necessário configurar o serviço com o banco de dados e instalar o serviço"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Recolhedora de Comandas",
+  "pergunta": "Como configurar «Recolhedora de Comandas» (Configuração no Retaguarda)?",
+  "resposta": "É necessário cadastrar as comandas enviadas pela henry informando o código de referencia da comanda e o código de barras para que o serviço possa ler."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Recolhedora de Comandas",
+  "pergunta": "Como configurar «Recolhedora de Comandas» (Configuração dentro do site do IP da catraca)?",
+  "resposta": "Ao abrir o IP da catraca no navegador será necessário certificar que a catraca esteja com o “Tipo de validação” Online.\nAo adicionar o cartão na catraca é necessário preencher os campos matricula podendo ser o número do cartão ou o código de barras, Referencia (Caso preencha a matricula com o código de barras não será necessário preencher a matricula), Tipo de usuário (Visitante) e Nível de controle (Sempre bloqueado)."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração para imprimir Ficha de Expedição",
+  "pergunta": "Como fazer a configuração para imprimir Ficha de Expedição?",
+  "resposta": "Para imprimir ficha de expedição no webConveniência, webPostoRestaurante e webPostoPay são necessárias algumas configurações."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração para imprimir Ficha de Expedição",
+  "pergunta": "Como configurar «Configuração para imprimir Ficha de Expedição»?",
+  "resposta": "É possível configurar o texto da ficha de expedição."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração para imprimir Ficha de Expedição",
+  "pergunta": "Como funciona «Fluxo no webPostoRestaurante e webConveniência» em «Configuração para imprimir Ficha de Expedição»?",
+  "resposta": "Ao incluir um produto (F11) no PDV (que tem a impressora de disparo configurada) e concluir a venda emitindo o cupom irá imprimir a ficha de expedição.\nAo receber uma Mesa ou Comanda será impressa a quantidade de fichas conforme os itens vendidos."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configuração para imprimir Ficha de Expedição",
+  "pergunta": "Como funciona «Ficha de Expedição no webPostoPay» em «Configuração para imprimir Ficha de Expedição»?",
+  "resposta": "Para imprimir as fichas no webPostoPay basta marcar o parâmetro Imprimir Ficha de Expedição no cadastro de produto e o fluxos de venda sem e com o Pay Restaurante, acontecerão conforme os vídeos abaixo: Observação: também é possível editar o texto da ficha conforme a Configuração do Texto da Ficha de Expedição.\nvideo_1280.mp4\nvideo_1280 (1).mp4\nhttps://bit.ly/4aZ8rTN"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configurações PDV (Restaurante)",
+  "pergunta": "O que é «Configurações PDV (Restaurante)» e como funciona?",
+  "resposta": "Para incluir uma mesa digite o número referente ou leia o código de barras em caso de comanda no campo “Mesa” e tecle [ENTER], na tela seguinte é possível inserir uma descrição.\ntWdUshfaS9.mp4"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Configurações PDV (Restaurante)",
+  "pergunta": "Como funciona «Chave para Habilitar Descontos» em «Configurações PDV (Restaurante)»?",
+  "resposta": "Para ativar ele precisa ir ao Retaguarda, em “Cadastro”, depois em PDV, abrir as configurações do PDV, ir na guia “Configuração”, pesquisar por “PDV - Relatório vendas por clientes” e trocar o valor para “SIM”. Esse relatório mostra o desconto, porém não mostra o nome do cliente, somente o código do cliente.\nwebPosto > Cadastros > PDV > Configurações\nQualityPosto_1_(1)_gK4N79RudR.mp4"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Operações do Restaurante no WP Pay",
+  "pergunta": "O que é «Operações do Restaurante no WP Pay» e como funciona?",
+  "resposta": "Neste documento você poderá verificar o básico da operação do Restaurante no webPostoPay.\nhttps://qualityautomacao.atlassian.net/wiki/x/GQD-AQ"
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Operações do Restaurante no WP Pay",
+  "pergunta": "Como abrir uma mesa no Pay?",
+  "resposta": "Para abrir uma nova mesa siga os passos:\n1. toque no botão Mesas\n2. Toque no botão “+”\n3. Escolha a opção para informar o número a mesa ou ler o código de barras da comanda\nEm seguida informe o número da mesa, a quantidade de pessoas, que poderá ser utilizada para rateio da conta no momento do fechamento, escreva uma observação caso seja necessário, então toque em OK para concluir a abertura da mesa."
+ },
+ {
+  "modulo": "WP Restaurante",
+  "assunto": "",
+  "pagina": "Operações do Restaurante no WP Pay",
+  "pergunta": "Como adicionar itens a mesa?",
+  "resposta": "Siga os passos abaixo para inserir itens. 1. Acesse a mesa para inserir o item, você pode fazer isso de três formas: Tocando diretamente na mesa na tela, pesquisando por ela utilizando o ícone de lupa ou lendo o código de barras acessando pelo ícone ao lado da lupa. 2. Toque no ícone “+” no canto inferior direito para escolher os itens. 3. Selecione o item navegando pelos grupos de produtos, utilizando a lupa para pesquisar ou lendo seu código de barras.\nNa tela seguinte informe a quantidade e alguma observação, caso necessário. Então toque em Finalizar Pedido para concluir este item."
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "modulo": "WP Mobile",
+  "assunto": "",
+  "pagina": "WP Mobile",
+  "pergunta": "O que é «WP Mobile» e como funciona?",
+  "resposta": "aixe o aplicativo\n- Acessando o aplicativo WP Mobile\n- Funcionalidades (Mobile)"
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "",
+  "pagina": "Acessando o aplicativo WP Mobile",
+  "pergunta": "O que é «Acessando o aplicativo WP Mobile» e como funciona?",
+  "resposta": "Na tela de Login você irá acessar o webPostoMobile pelo mesmo usuário e senha utilizados no Retaguarda.\nNo primeiro acesso, será necessário a liberação.\nApós a liberação será mostrado a tela principal do aplicativo."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "",
+  "pagina": "Funcionalidades (Mobile)",
+  "pergunta": "O que é «Funcionalidades» e como funciona?",
+  "resposta": "- Dashboard (Mobile)\n- Vendas (Mobile)\n- Comparativo\n- Tanques (Mobile)\n- Financeiro (Mobile)\n- Troca preço\n- Clientes\n- Fornecedores (Mobile)\n- Produtos (Mobile)\n- Cartão Preço\n- Relatórios (Mobile)\n- Filiais\n- Controle de Acesso de Dispositivos\n- Ajustes\n- Autorizações PDV (Mobile)\n- Autorizar Títulos a Pagar (Mobile)"
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Dashboard (Mobile)",
+  "pergunta": "O que é «Dashboard» e como funciona?",
+  "resposta": "A opção Promoções (:gray_star:) no menu foi criado para divulgar parcerias, como anúncios de promoções em conjunto com adquirentes, entre outros."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Vendas (Mobile)",
+  "pergunta": "O que é «Vendas» e como funciona?",
+  "resposta": "Demonstrativo de vendas\nVisualizar vendas totais ou por segmentos.\n1 - Visualização das vendas de combustíveis;\n2 - Lucro bruto e ticket médio;\n3 - Detalhamento das vendas de combustíveis;\n4 - Visualização de vendas de produtos;\n5- Lucro bruto e ticket médio;\n6 - Detalhamento de venda dos produtos.\nDetalhamento dos combustíveis e produtos."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Comparativo",
+  "pergunta": "O que é «Comparativo» e como funciona?",
+  "resposta": "Comparativo de vendas.\nComparação de vendas por período.\n1 - A comparação pode ser diária ou mensal;\n2 - Seleção do primeiro período;\n3 - Seleção do segundo período;\n4 - Quantidade do primeiro período;\n5 - Quantidade do segundo período;\n6 - Diferença em percentual;\n7 - Valores, Lucro e Quantidade do primeiro período;\n8 - Valores, Lucro e Quantidade do segundo período.\nAlternando as páginas a direita é possível ver os comparativos em quantidade, valor e lucro bruto."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Tanques (Mobile)",
+  "pergunta": "O que é «Tanques» e como funciona?",
+  "resposta": "Integração com tanques de combustíveis.\nVisualizar situação dos tanques\n1 - Visualização por tanques de combustíveis;\n2 - Visualização por tipo de combustíveis;\n3 - Visualização da situação do tanque, volume em litros, previsão de término e última entrada.\nSelecionando um dos tanques é possível visualizar detalhes, como:\n- Fornecedores;\n- Número da nota;\n- Quantidade;\n- Custo;\n- Data de entrada."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Financeiro (Mobile)",
+  "pergunta": "O que é «Financeiro» e como funciona?",
+  "resposta": "Gerenciamento Financeiro\nVisualização do sistema financeiro de forma prática e resumida"
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Financeiro (Mobile)",
+  "pergunta": "Como funciona «Contas a receber» em «Financeiro»?",
+  "resposta": "1 - Valor total a receber;\n2 - Filtro por dias;\n3 - Tipos de pagamentos a receber."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Financeiro (Mobile)",
+  "pergunta": "Como funciona «Contas a pagar» em «Financeiro»?",
+  "resposta": "1 - Valor total a pagar;\n2 - Filtro por dias;\n3 - Tipos de pagamentos a Pagar."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Financeiro (Mobile)",
+  "pergunta": "Como funciona «Relatório» em «Financeiro»?",
+  "resposta": "Em relatório é possível ver com maiores detalhes o saldo econômico, e também os ganhos e gastos."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Troca preço",
+  "pergunta": "O que é «Troca preço» e como funciona?",
+  "resposta": "Troca de preços pelo Aplicativo.\nAlterando preço da bomba de qualquer lugar.\nAcessando a troca de preço e selecionando os produtos para a troca.\nAlterando os preços, confirmando troca de preço e recebendo a confirmação."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Clientes",
+  "pergunta": "O que é «Clientes» e como funciona?",
+  "resposta": "Acesso ao cadastro de clientes\nVisualização da lista de clientes e detalhe de informações.\n1 - Informações do cliente;\n2 - Endereço do cliente;\n3 - Informações de limites;\n4 - Dados de contato;\n5 - Títulos financeiro;\n6 - Tabela de preço;\n7 - Rota de localização."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Configurações: Vínculos",
+  "pergunta": "O que é «Configurações: Vínculos» e como funciona?",
+  "resposta": "No menu configurações, é possível vincular informações entre Filiais. Esse processo envia dados como Cliente, Produto, Fornecedor, Centro de custo e Usuário de uma Filial de origem para uma Filial de destino. Nesta página, você entenderá como funciona o vínculo entre Filiais da mesma rede."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Configurações: Vínculos",
+  "pergunta": "Como funciona «Setas de movimentação» em «Configurações: Vínculos»?",
+  "resposta": "- Seta para direita:: Realiza o vínculo de um item selecionado.\n- Seta para esquerda:: Remove o vínculo do item selecionado.\n- Seta dupla para direita:: Realiza o vínculo de todos os itens disponíveis.\n- Seta dupla para esquerda:: Remove o vínculo de todos os itens vinculados."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Configurações: Vínculos",
+  "pergunta": "Como funciona «Vínculo de Cliente» em «Configurações: Vínculos»?",
+  "resposta": "O vínculo de clientes tem como objetivo definir quais clientes cadastrados na Rede estarão disponíveis para utilização em uma Filial específica.\nO cadastro de clientes no sistema é realizado por Rede, ou seja, todos os clientes cadastrados pertencem à origem da Rede inteira. O processo de vínculo permite selecionar quais destes clientes poderão ser utilizados na Filial destino selecionada.\n1. Acesse o menu Configurações > Clientes.\n2. Selecione a Filial destino desejada.\n3. Caso necessário, utilize o filtro Grupo Cliente para localizar clientes específicos.\n4. Utilize os filtros de Pessoa Física, Jurídica ou Ambos conforme necessidade.\n5. Localize o Cliente desejado na lista de clientes disponíveis.\n6. Caso necessário, utilize o campo de pesquisa para localizar pelo nome, referência, CNPJ ou CPF.\n7. Selecione o cliente desejado.\n8. Clique na seta para a direita para realizar o vínculo. Dica: para fazer o vínculo em massa, use a seta dupla para a direita (vincula todos os disponíveis).\n9. Clique em Salvar para confirmar o vínculo."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Configurações: Vínculos",
+  "pergunta": "Como remover o Vínculo?",
+  "resposta": "1. Selecione o Cliente na lista de clientes vinculados.\n2. Clique na seta à esquerda ou na dupla seta para desvincular todos.\n3. O Cliente retornará para a lista de clientes disponíveis.\nNão será possível remover o vínculo se houver movimentação com o Cliente.\nsem capa víncul de clientes.mp4"
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Configurações: Vínculos",
+  "pergunta": "Como funciona «Vínculo de Produto» em «Configurações: Vínculos»?",
+  "resposta": "O vínculo de produtos é usado em Redes com várias Filiais. Como o webPosto não permite código de barras duplicado, esse recurso transfere um produto de uma Filial para outra.\n1. Acesse o menu Configurações > Produtos.\n2. No campo Filial, selecione a Filial de destino para a qual deseja enviar o produto.\n3. No campo Filiais Origem, selecione a Filial de origem (ou deixe como \"Nenhum\" para listar todas).\n4. Use os filtros disponíveis ( Grupo, Situação: Todos / Ativo / Inativo) para localizar os produtos desejados.\n5. Na lista Disponíveis (lado esquerdo), localize o produto que deseja vincular.\n6. Selecione o produto e clique na seta para movê-lo para a lista Vinculados (lado direito). Dica: para fazer o vínculo em massa, use a seta dupla para a direita (vincula todos os disponíveis).\n7. Confira os produtos selecionados na lista de Vinculados.\n8. Clique em Salvar para confirmar o vínculo.\nO limite de vínculo é 1000 produtos por vez. Para vínculos em massa acima de mil produtos, recomenda-se realizar o vínculo em etapas. Uma forma otimizada para muitos produtos é vincular um grupo de produto por vez."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Configurações: Vínculos",
+  "pergunta": "Como remover o Vínculo (Como remover o Vínculo)?",
+  "resposta": "1. Selecione o produto na lista de produtos vinculados.\n2. Clique na seta à esquerda ou na dupla seta para desvincular todos.\n3. O produto retornará para a lista de produtos disponíveis.\nProdutos com movimentação ou vínculo cadastral não podem ser desvinculados ou excluídos. Nesses casos, só é possível inativar o produto.\nvínculo de produtos comcapa.mp4"
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Configurações: Vínculos",
+  "pergunta": "Como funciona «Vínculo de Fornecedor» em «Configurações: Vínculos»?",
+  "resposta": "O vínculo de Fornecedores tem como objetivo definir quais Fornecedores cadastrados na Rede estarão disponíveis para utilização em uma Filial específica.\nO cadastro de Fornecedores no sistema é realizado por Rede, ou seja, todos os Fornecedores cadastrados pertencem à origem da Rede inteira. O processo de vínculo permite selecionar quais Fornecedores poderão ser utilizados na Filial destino selecionada.\nCaminho: Configurações > Fornecedor\n1. Selecione a Filial destino desejada.\n2. Localize o Fornecedor desejado na lista de Fornecedores disponíveis.\n3. Caso necessário, utilize o campo de pesquisa para localizar pelo nome, CNPJ ou CPF.\n4. Selecione o Fornecedor desejado.\n5. Clique na seta para a direita para realizar o vínculo. Dica: para fazer o vínculo em massa, use a seta dupla para a direita (vincula todos os disponíveis).\n6. O Fornecedor será movido para a lista de Fornecedores vinculados.\n7. Clique em Salvar para confirmar o vínculo."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Configurações: Vínculos",
+  "pergunta": "Como funciona «Vínculo de Usuário» em «Configurações: Vínculos»?",
+  "resposta": "O vínculo de usuários tem como objetivo permitir que um mesmo usuário tenha acesso a diferentes Filiais pertencentes à mesma Rede.\nAo realizar o vínculo, o usuário poderá utilizar o mesmo login e senha para acessar múltiplas Filiais, tornando o acesso mais centralizado, prático e otimizado para operações que necessitam transitar entre diferentes unidades da empresa.\nEsse processo é muito utilizado para gerentes, administradores, suporte interno e usuários que precisam atuar em mais de uma Filial da mesma rede.\n1. Acesse o menu Configurações > Usuário.\n2. Selecione a Filial destino desejada.\n3. Localize o usuário desejado na lista de usuários disponíveis.\n4. Caso necessário, utilize o campo de pesquisa para localizar o usuário.\n5. Selecione o usuário desejado.\n6. Clique na seta para a direita para realizar o vínculo. Dica: para fazer o vínculo em massa, use a seta dupla para a direita (vincula todos os disponíveis).\n7. O usuário será movido para a lista de usuários vinculados.\n8. Clique em Salvar para confirmar o vínculo."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Fornecedores (Mobile)",
+  "pergunta": "O que é «Fornecedores» e como funciona?",
+  "resposta": "Acesso ao cadastro de fornecedores.\nVisualização da lista de fornecedores e detalhe de informações.\n1 - Informações do fornecedor;\n2 - Endereço do fornecedor;\n3 - Informações de notas;\n4 - Dados de contato."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Produtos (Mobile)",
+  "pergunta": "O que é «Produtos» e como funciona?",
+  "resposta": "Acesso a cadastro de produtos.\nVisualização da lista de produtos, detalhes e troca de preço\n1 - Alteração de preço;\n2 - Transferência entre estoques;\n3 - Informações gerais."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Cartão Preço",
+  "pergunta": "O que é «Cartão Preço» e como funciona?",
+  "resposta": "Consultar e alterar cartões de preço\nVisualizar ou efetuar alterações nos cartões de preço cadastrados.\nCartões de preço são utilizados para efetuar troca de preço em abastecimentos individuais."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Relatórios (Mobile)",
+  "pergunta": "O que mostra o relatório «Relatórios» e como gerá-lo?",
+  "resposta": "Acesso aos relatórios.\nFácil acesso aos relatórios, indispensáveis para a gestão e maior análise das informações.\n1 - Histórico de consumo;\n2 - Projeção de Abastecimentos;\n3 - Relatório de produtividade;\n4 - Relatório de vendas de combustível;\n5 - Gráfico de margem.\n1) Histórico de consumo\nI - Seleção do tipo de data;\nII - Filtros de período início e fim;\nIII - Seleção de filiais e clientes;\nIV - Seleção de placas e produtos.\n2) Projeção de abastecimentos\nI - Seleção da data inicial e final;\nII - Seleção de filiais e outras opções de períodos.\n- Cálculo da Coluna “Mix de Aditivada” realizado sobe os valores de venda: [Gasolina Aditivada / (Gasolina Aditivada + Comum) *100)], ou seja, a porcentagem de Gasolina Aditivada vendida em relação ao total de Gasolina.\n3) Relatório de produtividade\nI - Filtro por dia ou mês;\nII - Informações de produtividade por funcionário;\nIII - Media de litros e de valor.\n4) Vendas combustível\nI - Filtro por mês;\nII - Filtro de Filial;\nIII - Informações por combustível e data.\n5) Gráfico de margem\nI - Seleção da data final (período automático de 30 dias);\nII - Filtro da filial;\nIII - Filtro do combustível;\nIV - Análise de custo, venda e lucro."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Filiais",
+  "pergunta": "O que é «Filiais» e como funciona?",
+  "resposta": "Selecionar filiais padrões.\nAtivar ou desativar filial a ser exibida para a análise dos dados."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Controle de Acesso de Dispositivos",
+  "pergunta": "O que é «Controle de Acesso de Dispositivos» e como funciona?",
+  "resposta": "Tela disponível no WebPosto Gerencial para controlar o acesso de dispositivos ao sistema.\nAdministração > Dispositivos"
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Controle de Acesso de Dispositivos",
+  "pergunta": "Como funciona «Retaguarda» em «Controle de Acesso de Dispositivos»?",
+  "resposta": "Ao acessar a tela, todos os dispositivos serão exibidos, independentemente do status — liberados, pendentes ou bloqueados. Para alterar o status de um dispositivo, clique com o botão direito sobre ele e selecione a opção desejada: Liberar ou Bloquear."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Controle de Acesso de Dispositivos",
+  "pergunta": "Como funciona «Mobile» em «Controle de Acesso de Dispositivos»?",
+  "resposta": "Página inicial do aplicativo > Dispositivos\nNa tela de dispositivos, aparecerão todos os dispositivos liberados e os pendentes de liberação ou bloqueio. Clique em \"Liberado\" ou \"Bloqueado\" para definir o status do dispositivo."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Ajustes",
+  "pergunta": "O que é «Ajustes» e como funciona?",
+  "resposta": "Ajuste de preferências\nPermite consultar a versão do aplicativo e configurar a opção de manter data das consultas anteriores."
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Autorizações PDV (Mobile)",
+  "pergunta": "O que é «Autorizações PDV» e como funciona?",
+  "resposta": "Ao realizar uma operação no webPosto PDV que o funcionário não tem a permissão para realizar, é possível Solicitar a Aprovação. Após o funcionário solicitar, irá aparecer no Mobile para o Usuário autorizar a operação. Mais informações sobre permissões, usuários e funcionários em Perfil, Permissões, Usuários e Dispositivos.\nQualityPDV_PAF_uy3XeAaCjm.mp4\n- Ao Solicitar Aprovação a tela do webPosto PDV fica congelada, conforme o exemplo acima, até que o Usuário do Mobile autorize a operação, conforme demonstrado ao lado.\nRPReplay_Final1694623190.mp4"
+ },
+ {
+  "modulo": "WP Mobile",
+  "assunto": "Funcionalidades (Mobile)",
+  "pagina": "Autorizar Títulos a Pagar (Mobile)",
+  "pergunta": "O que é «Autorizar Títulos a Pagar» e como funciona?",
+  "resposta": "O primeiro passo é marcar a permissão Autorizar Título a Pagar para habilitar a função no Mobile.\n- Na tela inicial do webPostoMobile há a opção destacada abaixo de Autorizações de Títulos a Pagar;\n- Na tela é possível visualizar os títulos pendentes de autorização;\n- Na opção de filtro, é possível selecionar data de Vencimento ou Movimento;\n- Há como trocar a data inicial, data final e selecionar as Filiais;\n- Para autorizar um título basta selecionar e enviar a confirmação;"
+ }
+]
