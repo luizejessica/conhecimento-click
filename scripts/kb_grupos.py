@@ -58,3 +58,53 @@ json.dump(unica, open(OUT.replace(".json", "-unica.json"), "w", encoding="utf-8"
 for g in out:
     print(f"{len(g['faqs']):5}  {g['nome']}")
 print(f"{len(out)} bases, {sum(len(g['faqs']) for g in out)} perguntas -> {OUT}")
+
+# ---- pacotes: poucas bases maiores, para agentes que aceitam só uma base (respostas compactas)
+PACOTES = [
+    ("Pacote PDV", ["WP PDV - Geral", "WP PDV - Acessando e conhecendo o WP PDV",
+                    "WP PDV - Instalação e Configuração (WP PDV)", "TEF", "WP Pay", "WP Restaurante", "WP Mobile",
+                    "WP Android"]),
+    ("Pacote Retaguarda", ["WP Retaguarda - Geral", "WP Retaguarda - Cadastros", "WP Retaguarda - Movimentos",
+                           "WP Retaguarda - Financeiro", "WP Retaguarda - Utilitários"]),
+    ("Pacote Fiscal, Contábil e Configurações", ["WP Retaguarda - Fiscal", "WP Retaguarda - Contábil",
+                                  "WP Retaguarda - Configurações (Contábil)", "WP Retaguarda - TRR",
+                                  "WP Retaguarda - Configurações (Retaguarda)", "WP Retaguarda - Administração"]),
+    ("Pacote Relatórios", ["WP Retaguarda - Relatórios (Retaguarda)"]),
+    ("Pacote Integrações", ["WP PDV - Integrações (WP PDV)", "WP Retaguarda - Integrações (Retaguarda)",
+                            "APIs webPosto", "Parceiros", "Integração com a Mais Pagamentos"]),
+    ("Pacote Outros módulos", ["Outros módulos", "WP cotações", "WP IA", "WP Oil", "WP Frota",
+                               "BI (Business Intelligence)"]),
+]
+MAX_RESP_WORDS = 90
+
+
+def compacta(resp, n=MAX_RESP_WORDS):
+    out, total = [], 0
+    for line in resp.splitlines():
+        w = len(line.split())
+        if total and total + w > n:
+            out.append("(resumido)")
+            break
+        if not total and w > n:
+            out.append(" ".join(line.split()[:n]) + "…")
+            break
+        out.append(line); total += w
+    return "\n".join(out)
+
+
+por_nome = {g["nome"].replace("webPosto - ", "", 1): g for g in out}
+usados, pacotes = set(), []
+for nome, partes in PACOTES:
+    faqs = []
+    for p in partes:
+        if p in por_nome:
+            usados.add(p)
+            faqs += [{"pergunta": f["pergunta"], "resposta": compacta(f["resposta"])} for f in por_nome[p]["faqs"]]
+    pacotes.append({"nome": f"webPosto - {nome}", "descricao": f"{', '.join(partes)}. {len(faqs)} perguntas.",
+                    "faqs": faqs})
+faltou = set(por_nome) - usados
+assert not faltou, f"bases fora dos pacotes: {faltou}"
+json.dump(pacotes, open(OUT.replace(".json", "-pacotes.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+for g in pacotes:
+    t = sum(len(f["pergunta"]) + len(f["resposta"]) for f in g["faqs"]) // 4
+    print(f"pacote {len(g['faqs']):5} perguntas ~{t:6} tokens  {g['nome']}")

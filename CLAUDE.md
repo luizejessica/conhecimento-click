@@ -12,7 +12,7 @@
   em bases de conhecimento de IA (IntelliCall). Gerado com `scripts/manual_qa_pdf.py PASTA --texto`. O repositório é
   público, então os arquivos têm link raw.githubusercontent.com.
 - Importação no MongoDB do IntelliCall: `scripts/kb_grupos.py` gera `base-ia/importacao-mongo.json` (31 bases, ~3.000 perguntas, por
-  módulo/assunto) e `importacao-mongo-unica.json` (1 base com tudo, ~410 mil tokens), e `scripts/importar_kb_mongo.js` (mongosh) grava copiando a estrutura de uma base "MODELO" criada no
+  módulo/assunto) e `importacao-mongo-unica.json` (1 base com tudo, ~410 mil tokens) e `importacao-mongo-pacotes.json` (6 pacotes por área, respostas compactas em ~90 palavras, 30–65 mil tokens cada; o agente do IntelliCall aceita só UMA base), e `scripts/importar_kb_mongo.js` (mongosh) grava copiando a estrutura de uma base "MODELO" criada no
   painel. Esquema real conferido em 23/12/2026 (coleção knowledgebases: name, description, basicInfo,
   faqs[{question, answer, _id}], otherInfo, createdBy). Backup do usuário: /root/backup-antes-kb na VPS clickvirtual.
 - `guia/guia-autoajuda-webposto.pdf`: Guia Rápido de Autoajuda (11 páginas), gerado por `scripts/guia_pdf.py`
