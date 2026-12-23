@@ -23,12 +23,18 @@ const candidatas = db.getCollectionNames().filter(n => /knowledge|kb/i.test(n));
 if (!candidatas.length) fail('nenhuma coleção com "knowledge" no nome. Coleções: ' + db.getCollectionNames().join(', '));
 for (const n of candidatas) {
   for (const k of ['name', 'title', 'nome', 'kbName']) {
-    const d = db.getCollection(n).findOne({ [k]: NOME_MODELO });
+    const esc = NOME_MODELO.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const d = db.getCollection(n).findOne({ [k]: { $regex: '^\\s*' + esc + '\\s*$', $options: 'i' } });
     if (d) { coll = db.getCollection(n); modelo = d; campoNome = k; break; }
   }
   if (modelo) break;
 }
-if (!modelo) fail(`base "${NOME_MODELO}" não encontrada nas coleções ${candidatas.join(', ')}. Crie no painel uma base com esse nome e 1 pergunta.`);
+if (!modelo) {
+  print(`ERRO: base "${NOME_MODELO}" não encontrada. Bases que existem hoje:`);
+  for (const n of candidatas) db.getCollection(n).find({}, { name: 1, title: 1 }).forEach(d => print('  - ' + (d.name || d.title)));
+  print('Crie no painel uma base chamada MODELO com 1 pergunta, ou rode com MODELO="nome de uma base acima".');
+  quit(1);
+}
 
 // 2) acha o campo das perguntas: lista de objetos com dois textos
 let campoFaq = null, campoP = null, campoR = null, faqModelo = null;
