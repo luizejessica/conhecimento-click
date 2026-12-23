@@ -15,6 +15,9 @@
   módulo/assunto) e `importacao-mongo-unica.json` (1 base com tudo, ~410 mil tokens) e `importacao-mongo-pacotes.json` (6 pacotes por área, respostas compactas em ~90 palavras, 30–65 mil tokens cada; o agente do IntelliCall aceita só UMA base), e `scripts/importar_kb_mongo.js` (mongosh) grava copiando a estrutura de uma base "MODELO" criada no
   painel. Esquema real conferido em 23/12/2026 (coleção knowledgebases: name, description, basicInfo,
   faqs[{question, answer, _id}], otherInfo, createdBy). Backup do usuário: /root/backup-antes-kb na VPS clickvirtual.
+  23/12/2026: os 6 pacotes foram gravados (bases antigas apagadas). Para salvar bases grandes no painel, o limite do
+  Express foi aumentado para 10mb em /root/intellicall/backend/server.js (backup server.js.bak); uma atualização do
+  IntelliCall pode desfazer isso.
 - `guia/guia-autoajuda-webposto.pdf`: Guia Rápido de Autoajuda (11 páginas), gerado por `scripts/guia_pdf.py`
   (reportlab). O texto do guia está no próprio script.
 
