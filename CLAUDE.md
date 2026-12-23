@@ -11,6 +11,9 @@
 - `base-ia/`: as mesmas perguntas em texto puro (JSON, CSV com `;` e Markdown), completo e por módulo, para importar
   em bases de conhecimento de IA (IntelliCall). Gerado com `scripts/manual_qa_pdf.py PASTA --texto`. O repositório é
   público, então os arquivos têm link raw.githubusercontent.com.
+- Importação no MongoDB do IntelliCall: `scripts/kb_grupos.py` gera `base-ia/importacao-mongo.json` (31 bases por
+  módulo/assunto) e `scripts/importar_kb_mongo.js` (mongosh) grava copiando a estrutura de uma base "MODELO" criada no
+  painel. Testado só com banco simulado; o esquema real do IntelliCall ainda não foi visto.
 - `guia/guia-autoajuda-webposto.pdf`: Guia Rápido de Autoajuda (11 páginas), gerado por `scripts/guia_pdf.py`
   (reportlab). O texto do guia está no próprio script.
 
