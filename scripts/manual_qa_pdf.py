@@ -4,7 +4,8 @@ Uso:
   python3 scripts/manual_qa_pdf.py PASTA_COM_PAGINAS
     PASTA_COM_PAGINAS: arquivos p_*.json baixados da API do Confluence
     (GET /wiki/rest/api/content?spaceKey=webPosto&type=page&limit=100&start=N&expand=body.view,ancestors)
-  Saída: guia/manual-perguntas-respostas-webposto.pdf
+  Saída: guia/manual-perguntas-respostas-webposto.pdf (arquivo único)
+         guia/manual-por-modulo/NN-modulo.pdf (um arquivo por módulo)
 
 Cada página vira uma pergunta principal (a partir do título) e perguntas extras a partir das seções
 (Visão geral, Filtros, Colunas, Passo a passo...). Notas de atualização e seções internas são ignoradas.
@@ -27,6 +28,7 @@ from reportlab.platypus.tableofcontents import TableOfContents
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 OUT = f"{ROOT}/guia/manual-perguntas-respostas-webposto.pdf"
+OUT_DIR = f"{ROOT}/guia/manual-por-modulo"
 BASE = "https://qualityautomacao.atlassian.net/wiki"
 
 NAVY = colors.HexColor("#000B3D")
@@ -401,9 +403,9 @@ def cover(c, d):
     c.setFont("Helvetica-Bold", 30); c.drawString(M, H - 100 * mm, "Manual de Perguntas")
     c.drawString(M, H - 113 * mm, "e Respostas webPosto")
     c.setFont("Helvetica", 13); c.setFillColor(colors.HexColor("#C9D1EA"))
-    c.drawString(M, H - 128 * mm, "Retaguarda, PDV, Pay, BI, Mobile e demais módulos")
+    c.drawString(M, H - 128 * mm, d._sub)
     c.setFont("Helvetica", 11); c.setFillColor(colors.white)
-    c.drawString(M, H * 0.38 - 20 * mm, f"{d._stats[0]} perguntas e respostas organizadas por módulo")
+    c.drawString(M, H * 0.38 - 20 * mm, f"{d._stats[0]} perguntas e respostas organizadas por assunto")
     c.drawString(M, H * 0.38 - 28 * mm, "Conteúdo baseado na base de conhecimento oficial do webPosto")
     c.restoreState()
 
@@ -412,17 +414,16 @@ def page_deco(c, d):
     c.saveState()
     c.setFillColor(NAVY); c.rect(0, H - 9 * mm, W, 9 * mm, stroke=0, fill=1)
     c.setFillColor(colors.white); c.setFont("Helvetica-Bold", 8.5)
-    c.drawString(M, H - 6 * mm, "Manual de Perguntas e Respostas webPosto")
+    c.drawString(M, H - 6 * mm, d._head)
     c.setFillColor(GREY); c.setFont("Helvetica", 8)
     c.drawRightString(W - M, 9 * mm, f"Página {d.page}")
     c.restoreState()
 
 
-def build(folder):
-    ordered = load(folder)
-    story_body, nq = [], 0
-    cur_mod, cur_sec = None, None
-    for p in ordered:
+def collect(folder):
+    """Agrupa as perguntas por módulo: [(módulo, [(seção, página, qas), ...]), ...]"""
+    mods = []
+    for p in load(folder):
         path = [a["title"] for a in p["ancestors"][1:]]
         if any(any(k in x.lower() for k in SKIP_ANCESTORS) for x in path + [p["title"]]):
             continue
@@ -435,53 +436,62 @@ def build(folder):
             continue
         mod = clean(path[0]) if path else clean(p["title"])
         sec = clean(path[1]) if len(path) > 1 else None
-        if mod != cur_mod:
-            story_body += [PageBreak(), Paragraph(escape(mod), S["h1"]),
-                           Paragraph("Perguntas e respostas deste módulo.", S["lead"])]
-            cur_mod, cur_sec = mod, None
-        if sec and sec != cur_sec:
-            story_body += [CondPageBreak(40 * mm), Paragraph(escape(sec), S["h2"])]
-            cur_sec = sec
-        block = [Paragraph(escape(clean(p["title"])), S["pt"])]
-        for q, ans in qas:
-            nq += 1
-            qp = Paragraph(f'<font color="#E30A0A">P{nq}.</font> {escape(q)}', S["q"])
-            parts, n_ol = [], {}
-            for st, m in ans:
-                if isinstance(st, tuple):
-                    kind, depth = st
-                    if kind == "ol":
-                        n_ol[depth] = n_ol.get(depth, 0) + 1
-                        bullet = f"{n_ol[depth]}."
-                    else:
-                        bullet = "•" if depth == 0 else "–"
-                    parts.append(Paragraph(m, li_style(kind, depth), bulletText=bullet))
-                else:
-                    n_ol = {}
-                    parts.append(Paragraph(m, S[st]))
-            # mantém a pergunta junto com o início da resposta
-            block.append(KeepTogether([qp] + parts[:2]))
-            block += parts[2:]
-            story_body += block
-            block = []
-        url = BASE + p["_links"]["webui"] if p.get("_links", {}).get("webui") else ""
-        if url:
-            story_body.append(Paragraph(f'Fonte: <link href="{escape(url)}">{escape(clean(p["title"]))}</link>', S["src"]))
+        if not mods or mods[-1][0] != mod:
+            mods.append((mod, []))
+        mods[-1][1].append((sec, p, qas))
+    return mods
 
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    doc = Doc(OUT, pagesize=A4, leftMargin=M, rightMargin=M, topMargin=16 * mm, bottomMargin=16 * mm,
-              title="Manual de Perguntas e Respostas webPosto", author="Click Sistemas")
-    doc._stats = (nq,)
+
+def render(mods, out, subtitle, head):
+    story_body, nq = [], 0
+    for mod, items in mods:
+        story_body += [PageBreak(), Paragraph(escape(mod), S["h1"]),
+                       Paragraph("Perguntas e respostas deste módulo.", S["lead"])]
+        cur_sec = None
+        for sec, p, qas in items:
+            if sec and sec != cur_sec:
+                story_body += [CondPageBreak(40 * mm), Paragraph(escape(sec), S["h2"])]
+                cur_sec = sec
+            story_body.append(Paragraph(escape(clean(p["title"])), S["pt"]))
+            for q, ans in qas:
+                nq += 1
+                qp = Paragraph(f'<font color="#E30A0A">P{nq}.</font> {escape(q)}', S["q"])
+                parts, n_ol = [], {}
+                for st, m in ans:
+                    if isinstance(st, tuple):
+                        kind, depth = st
+                        if kind == "ol":
+                            n_ol[depth] = n_ol.get(depth, 0) + 1
+                            bullet = f"{n_ol[depth]}."
+                        else:
+                            bullet = "•" if depth == 0 else "–"
+                        parts.append(Paragraph(m, li_style(kind, depth), bulletText=bullet))
+                    else:
+                        n_ol = {}
+                        parts.append(Paragraph(m, S[st]))
+                # mantém a pergunta junto com o início da resposta
+                story_body.append(KeepTogether([qp] + parts[:2]))
+                story_body += parts[2:]
+            url = BASE + p["_links"]["webui"] if p.get("_links", {}).get("webui") else ""
+            if url:
+                story_body.append(Paragraph(f'Fonte: <link href="{escape(url)}">{escape(clean(p["title"]))}</link>',
+                                            S["src"]))
+
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    doc = Doc(out, pagesize=A4, leftMargin=M, rightMargin=M, topMargin=16 * mm, bottomMargin=16 * mm,
+              title=head, author="Click Sistemas")
+    doc._stats, doc._sub, doc._head = (nq,), subtitle, head
     fr = Frame(M, 16 * mm, W - 2 * M, H - 32 * mm, id="f")
     doc.addPageTemplates([PageTemplate("cover", [Frame(0, 0, W, H)], onPage=cover),
                           PageTemplate("body", [fr], onPage=page_deco)])
     toc = TableOfContents(levelStyles=[S["toc1"], S["toc2"]], dotsMinLevel=0)
+    names = ", ".join(m for m, _ in mods[:4]) + (" e outros" if len(mods) > 4 else "")
     intro = [
         NextPageTemplate("body"), PageBreak(),
         Paragraph("Como usar este manual", S["h1i"]),
         Paragraph("Este manual reúne, em formato de perguntas e respostas, o conteúdo da base de conhecimento do "
-                  "webPosto. As perguntas estão organizadas por módulo (WP Retaguarda, WP PDV, WP Pay, BI e outros) "
-                  "e, dentro de cada módulo, por assunto.", S["body"]),
+                  f"webPosto. As perguntas estão organizadas por módulo ({escape(names)}) e, dentro de cada módulo, "
+                  "por assunto.", S["body"]),
         Paragraph("<b>Para encontrar uma resposta:</b> use o sumário a seguir, os marcadores do leitor de PDF ou a "
                   "busca (Ctrl+F) com uma palavra-chave, como <i>NFC-e</i>, <i>LMC</i>, <i>caixa</i> ou "
                   "<i>sangria</i>.", S["body"]),
@@ -494,8 +504,28 @@ def build(folder):
     return nq
 
 
+def slug(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+MIN_QUESTIONS = 40   # módulos menores que isso vão juntos em "Outros módulos"
+
 if __name__ == "__main__":
     if len(sys.argv) != 2:
         sys.exit(__doc__)
-    n = build(sys.argv[1])
+    mods = collect(sys.argv[1])
+    # 1) arquivo único
+    n = render(mods, OUT, "Retaguarda, PDV, Pay, BI, Mobile e demais módulos",
+               "Manual de Perguntas e Respostas webPosto")
     print(f"{OUT}: {n} perguntas")
+    # 2) um arquivo por módulo
+    big = [m for m in mods if sum(len(q) for _, _, q in m[1]) >= MIN_QUESTIONS]
+    small = [m for m in mods if m not in big]
+    groups = [([m], m[0]) for m in big] + ([(small, "Outros módulos")] if small else [])
+    for i, (ms, name) in enumerate(groups, 1):
+        out = f"{OUT_DIR}/{i:02d}-{slug(name)}.pdf"
+        sub = name if len(ms) == 1 else ", ".join(m for m, _ in ms)[:70] + ("…" if len(", ".join(m for m, _ in ms)) > 70 else "")
+        n = render(ms, out, sub, f"Perguntas e Respostas webPosto - {name}")
+        print(f"{out}: {n} perguntas")

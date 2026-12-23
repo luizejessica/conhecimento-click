@@ -6,7 +6,8 @@
   conhecimento oficial fica em https://conhecimento.click/knowledge-base (mantida pelo usuário).
 - `guia/manual-perguntas-respostas-webposto.pdf`: Manual de Perguntas e Respostas (~3.100 perguntas, ~608 páginas),
   gerado por `scripts/manual_qa_pdf.py` a partir das páginas do espaço webPosto baixadas da API do Confluence
-  (pedido explícito do usuário em 23/12/2026).
+  (pedido explícito do usuário em 23/12/2026). O mesmo script gera também `guia/manual-por-modulo/NN-modulo.pdf`
+  (um PDF por módulo; módulos com menos de 40 perguntas vão juntos em "Outros módulos") e o zip `guia/manual-por-modulo.zip`.
 - `guia/guia-autoajuda-webposto.pdf`: Guia Rápido de Autoajuda (11 páginas), gerado por `scripts/guia_pdf.py`
   (reportlab). O texto do guia está no próprio script.
 
